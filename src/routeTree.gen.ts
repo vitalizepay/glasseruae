@@ -18,6 +18,7 @@ import { Route as AreasWeServeRouteImport } from './routes/areas-we-serve'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CurvedGlassPartitionsBendGlassRouteImport } from './routes/curved-glass-partitions-bend-glass'
 import { Route as GlassDoorInstallationDubaiRouteImport } from './routes/glass-door-installation-dubai'
 import { Route as GlassFacadeDubaiRouteImport } from './routes/glass-facade-dubai'
 import { Route as GlassPartitionAjmanRouteImport } from './routes/glass-partition-ajman'
@@ -29,6 +30,7 @@ import { Route as GlassPartitionDubaiRouteImport } from './routes/glass-partitio
 import { Route as GlassPartitionDubaiMarinaRouteImport } from './routes/glass-partition-dubai-marina'
 import { Route as GlassPartitionJvcRouteImport } from './routes/glass-partition-jvc'
 import { Route as GlassPartitionSharjahRouteImport } from './routes/glass-partition-sharjah'
+import { Route as GlassPartitionsEnhanceOfficeAestheticsEasilyRouteImport } from './routes/glass-partitions-enhance-office-aesthetics-easily'
 import { Route as GlassRailingDubaiRouteImport } from './routes/glass-railing-dubai'
 import { Route as GlassServicesRouteImport } from './routes/glass-services'
 import { Route as GlassShopfrontDubaiRouteImport } from './routes/glass-shopfront-dubai'
@@ -132,6 +134,12 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CurvedGlassPartitionsBendGlassRoute =
+  CurvedGlassPartitionsBendGlassRouteImport.update({
+    id: '/curved-glass-partitions-bend-glass',
+    path: '/curved-glass-partitions-bend-glass',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const GlassDoorInstallationDubaiRoute =
   GlassDoorInstallationDubaiRouteImport.update({
     id: '/glass-door-installation-dubai',
@@ -190,6 +198,12 @@ const GlassPartitionSharjahRoute = GlassPartitionSharjahRouteImport.update({
   path: '/glass-partition-sharjah',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GlassPartitionsEnhanceOfficeAestheticsEasilyRoute =
+  GlassPartitionsEnhanceOfficeAestheticsEasilyRouteImport.update({
+    id: '/glass-partitions-enhance-office-aesthetics-easily',
+    path: '/glass-partitions-enhance-office-aesthetics-easily',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const GlassRailingDubaiRoute = GlassRailingDubaiRouteImport.update({
   id: '/glass-railing-dubai',
   path: '/glass-railing-dubai',
@@ -520,6 +534,7 @@ export interface FileRoutesByFullPath {
   '/auth': typeof AuthRoute
   '/blog': typeof BlogRouteWithChildren
   '/contact': typeof ContactRoute
+  '/curved-glass-partitions-bend-glass': typeof CurvedGlassPartitionsBendGlassRoute
   '/glass-door-installation-dubai': typeof GlassDoorInstallationDubaiRoute
   '/glass-facade-dubai': typeof GlassFacadeDubaiRoute
   '/glass-partition-ajman': typeof GlassPartitionAjmanRoute
@@ -531,6 +546,7 @@ export interface FileRoutesByFullPath {
   '/glass-partition-dubai-marina': typeof GlassPartitionDubaiMarinaRoute
   '/glass-partition-jvc': typeof GlassPartitionJvcRoute
   '/glass-partition-sharjah': typeof GlassPartitionSharjahRoute
+  '/glass-partitions-enhance-office-aesthetics-easily': typeof GlassPartitionsEnhanceOfficeAestheticsEasilyRoute
   '/glass-railing-dubai': typeof GlassRailingDubaiRoute
   '/glass-services': typeof GlassServicesRoute
   '/glass-shopfront-dubai': typeof GlassShopfrontDubaiRoute
@@ -597,6 +613,7 @@ export interface FileRoutesByTo {
   '/areas-we-serve': typeof AreasWeServeRoute
   '/auth': typeof AuthRoute
   '/contact': typeof ContactRoute
+  '/curved-glass-partitions-bend-glass': typeof CurvedGlassPartitionsBendGlassRoute
   '/glass-door-installation-dubai': typeof GlassDoorInstallationDubaiRoute
   '/glass-facade-dubai': typeof GlassFacadeDubaiRoute
   '/glass-partition-ajman': typeof GlassPartitionAjmanRoute
@@ -608,6 +625,7 @@ export interface FileRoutesByTo {
   '/glass-partition-dubai-marina': typeof GlassPartitionDubaiMarinaRoute
   '/glass-partition-jvc': typeof GlassPartitionJvcRoute
   '/glass-partition-sharjah': typeof GlassPartitionSharjahRoute
+  '/glass-partitions-enhance-office-aesthetics-easily': typeof GlassPartitionsEnhanceOfficeAestheticsEasilyRoute
   '/glass-railing-dubai': typeof GlassRailingDubaiRoute
   '/glass-services': typeof GlassServicesRoute
   '/glass-shopfront-dubai': typeof GlassShopfrontDubaiRoute
@@ -675,6 +693,7 @@ export interface FileRoutesById {
   '/auth': typeof AuthRoute
   '/blog': typeof BlogRouteWithChildren
   '/contact': typeof ContactRoute
+  '/curved-glass-partitions-bend-glass': typeof CurvedGlassPartitionsBendGlassRoute
   '/glass-door-installation-dubai': typeof GlassDoorInstallationDubaiRoute
   '/glass-facade-dubai': typeof GlassFacadeDubaiRoute
   '/glass-partition-ajman': typeof GlassPartitionAjmanRoute
@@ -686,6 +705,7 @@ export interface FileRoutesById {
   '/glass-partition-dubai-marina': typeof GlassPartitionDubaiMarinaRoute
   '/glass-partition-jvc': typeof GlassPartitionJvcRoute
   '/glass-partition-sharjah': typeof GlassPartitionSharjahRoute
+  '/glass-partitions-enhance-office-aesthetics-easily': typeof GlassPartitionsEnhanceOfficeAestheticsEasilyRoute
   '/glass-railing-dubai': typeof GlassRailingDubaiRoute
   '/glass-services': typeof GlassServicesRoute
   '/glass-shopfront-dubai': typeof GlassShopfrontDubaiRoute
@@ -755,6 +775,7 @@ export interface FileRouteTypes {
     | '/auth'
     | '/blog'
     | '/contact'
+    | '/curved-glass-partitions-bend-glass'
     | '/glass-door-installation-dubai'
     | '/glass-facade-dubai'
     | '/glass-partition-ajman'
@@ -766,6 +787,7 @@ export interface FileRouteTypes {
     | '/glass-partition-dubai-marina'
     | '/glass-partition-jvc'
     | '/glass-partition-sharjah'
+    | '/glass-partitions-enhance-office-aesthetics-easily'
     | '/glass-railing-dubai'
     | '/glass-services'
     | '/glass-shopfront-dubai'
@@ -832,6 +854,7 @@ export interface FileRouteTypes {
     | '/areas-we-serve'
     | '/auth'
     | '/contact'
+    | '/curved-glass-partitions-bend-glass'
     | '/glass-door-installation-dubai'
     | '/glass-facade-dubai'
     | '/glass-partition-ajman'
@@ -843,6 +866,7 @@ export interface FileRouteTypes {
     | '/glass-partition-dubai-marina'
     | '/glass-partition-jvc'
     | '/glass-partition-sharjah'
+    | '/glass-partitions-enhance-office-aesthetics-easily'
     | '/glass-railing-dubai'
     | '/glass-services'
     | '/glass-shopfront-dubai'
@@ -909,6 +933,7 @@ export interface FileRouteTypes {
     | '/auth'
     | '/blog'
     | '/contact'
+    | '/curved-glass-partitions-bend-glass'
     | '/glass-door-installation-dubai'
     | '/glass-facade-dubai'
     | '/glass-partition-ajman'
@@ -920,6 +945,7 @@ export interface FileRouteTypes {
     | '/glass-partition-dubai-marina'
     | '/glass-partition-jvc'
     | '/glass-partition-sharjah'
+    | '/glass-partitions-enhance-office-aesthetics-easily'
     | '/glass-railing-dubai'
     | '/glass-services'
     | '/glass-shopfront-dubai'
@@ -989,6 +1015,7 @@ export interface RootRouteChildren {
   AuthRoute: typeof AuthRoute
   BlogRoute: typeof BlogRouteWithChildren
   ContactRoute: typeof ContactRoute
+  CurvedGlassPartitionsBendGlassRoute: typeof CurvedGlassPartitionsBendGlassRoute
   GlassDoorInstallationDubaiRoute: typeof GlassDoorInstallationDubaiRoute
   GlassFacadeDubaiRoute: typeof GlassFacadeDubaiRoute
   GlassPartitionAjmanRoute: typeof GlassPartitionAjmanRoute
@@ -1000,6 +1027,7 @@ export interface RootRouteChildren {
   GlassPartitionDubaiMarinaRoute: typeof GlassPartitionDubaiMarinaRoute
   GlassPartitionJvcRoute: typeof GlassPartitionJvcRoute
   GlassPartitionSharjahRoute: typeof GlassPartitionSharjahRoute
+  GlassPartitionsEnhanceOfficeAestheticsEasilyRoute: typeof GlassPartitionsEnhanceOfficeAestheticsEasilyRoute
   GlassRailingDubaiRoute: typeof GlassRailingDubaiRoute
   GlassServicesRoute: typeof GlassServicesRoute
   GlassShopfrontDubaiRoute: typeof GlassShopfrontDubaiRoute
@@ -1083,6 +1111,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/curved-glass-partitions-bend-glass': {
+      id: '/curved-glass-partitions-bend-glass'
+      path: '/curved-glass-partitions-bend-glass'
+      fullPath: '/curved-glass-partitions-bend-glass'
+      preLoaderRoute: typeof CurvedGlassPartitionsBendGlassRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/glass-door-installation-dubai': {
       id: '/glass-door-installation-dubai'
       path: '/glass-door-installation-dubai'
@@ -1158,6 +1193,13 @@ declare module '@tanstack/react-router' {
       path: '/glass-partition-sharjah'
       fullPath: '/glass-partition-sharjah'
       preLoaderRoute: typeof GlassPartitionSharjahRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/glass-partitions-enhance-office-aesthetics-easily': {
+      id: '/glass-partitions-enhance-office-aesthetics-easily'
+      path: '/glass-partitions-enhance-office-aesthetics-easily'
+      fullPath: '/glass-partitions-enhance-office-aesthetics-easily'
+      preLoaderRoute: typeof GlassPartitionsEnhanceOfficeAestheticsEasilyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/glass-railing-dubai': {
@@ -1712,6 +1754,7 @@ const rootRouteChildren: RootRouteChildren = {
   AuthRoute: AuthRoute,
   BlogRoute: BlogRouteWithChildren,
   ContactRoute: ContactRoute,
+  CurvedGlassPartitionsBendGlassRoute: CurvedGlassPartitionsBendGlassRoute,
   GlassDoorInstallationDubaiRoute: GlassDoorInstallationDubaiRoute,
   GlassFacadeDubaiRoute: GlassFacadeDubaiRoute,
   GlassPartitionAjmanRoute: GlassPartitionAjmanRoute,
@@ -1723,6 +1766,8 @@ const rootRouteChildren: RootRouteChildren = {
   GlassPartitionDubaiMarinaRoute: GlassPartitionDubaiMarinaRoute,
   GlassPartitionJvcRoute: GlassPartitionJvcRoute,
   GlassPartitionSharjahRoute: GlassPartitionSharjahRoute,
+  GlassPartitionsEnhanceOfficeAestheticsEasilyRoute:
+    GlassPartitionsEnhanceOfficeAestheticsEasilyRoute,
   GlassRailingDubaiRoute: GlassRailingDubaiRoute,
   GlassServicesRoute: GlassServicesRoute,
   GlassShopfrontDubaiRoute: GlassShopfrontDubaiRoute,

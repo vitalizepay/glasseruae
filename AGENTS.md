@@ -15,3 +15,4 @@
 - Use one shared enquiry form and validated server action across contact, service and location pages so every quote is saved before WhatsApp handoff.
 - Keep the supplied consent helper unchanged and coordinate optional event dispatch at the root; require explicit analytics acceptance and allowlisted event fields so private lead data never enters analytics.
 - Keep company permissions in protected user_roles and fetch/update leads through authenticated server functions and RLS; sign-in alone never grants company access.
+- Retire old public URLs with a server-handler 301 route file pointing at the closest current page; why: keeps visitors and search signals.
