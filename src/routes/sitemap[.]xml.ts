@@ -62,7 +62,7 @@ const PATHS: { path: string; priority: string; lastmod?: string }[] = [
   { path: "/blog/glass-shopfront-installation-guide", priority: "0.75" },
   { path: "/blog/aluminium-fabrication-services-dubai", priority: "0.75" },
   { path: "/blog/curved-glass-dubai", priority: "0.8" },
-  { path: "/blog/acoustic-glass-dubai", priority: "0.8" },
+  { path: "/blog/acoustic-glass-dubai", priority: "0.8", lastmod: "2026-12-05" },
   { path: "/blog/back-painted-glass-dubai", priority: "0.8" },
   { path: "/blog/mirror-suppliers-dubai", priority: "0.8" },
   { path: "/blog/curved-glass-partitions-dubai", priority: "0.8" },
