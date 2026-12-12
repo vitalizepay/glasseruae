@@ -21,6 +21,7 @@ const PATHS: { path: string; priority: string; lastmod?: string }[] = [
 
   { path: "/glass-partition-dubai", priority: "0.95" },
   { path: "/office-glass-partition-dubai", priority: "0.95" },
+  { path: "/glass-solutions-interior-fit-out-dubai", priority: "0.95", lastmod: "2026-12-12" },
   { path: "/aluminium-works-dubai", priority: "0.95" },
   { path: "/aluminium-fabrication-dubai", priority: "0.9" },
   { path: "/shower-glass-dubai", priority: "0.9" },

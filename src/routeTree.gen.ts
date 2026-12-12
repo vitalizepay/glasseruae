@@ -34,6 +34,7 @@ import { Route as GlassPartitionsEnhanceOfficeAestheticsEasilyRouteImport } from
 import { Route as GlassRailingDubaiRouteImport } from './routes/glass-railing-dubai'
 import { Route as GlassServicesRouteImport } from './routes/glass-services'
 import { Route as GlassShopfrontDubaiRouteImport } from './routes/glass-shopfront-dubai'
+import { Route as GlassSolutionsInteriorFitOutDubaiRouteImport } from './routes/glass-solutions-interior-fit-out-dubai'
 import { Route as HomeRouteImport } from './routes/home'
 import { Route as IndexDothtmlRouteImport } from './routes/index[.]html'
 import { Route as OfficeGlassPartitionDubaiRouteImport } from './routes/office-glass-partition-dubai'
@@ -219,6 +220,12 @@ const GlassShopfrontDubaiRoute = GlassShopfrontDubaiRouteImport.update({
   path: '/glass-shopfront-dubai',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GlassSolutionsInteriorFitOutDubaiRoute =
+  GlassSolutionsInteriorFitOutDubaiRouteImport.update({
+    id: '/glass-solutions-interior-fit-out-dubai',
+    path: '/glass-solutions-interior-fit-out-dubai',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const HomeRoute = HomeRouteImport.update({
   id: '/home',
   path: '/home',
@@ -550,6 +557,7 @@ export interface FileRoutesByFullPath {
   '/glass-railing-dubai': typeof GlassRailingDubaiRoute
   '/glass-services': typeof GlassServicesRoute
   '/glass-shopfront-dubai': typeof GlassShopfrontDubaiRoute
+  '/glass-solutions-interior-fit-out-dubai': typeof GlassSolutionsInteriorFitOutDubaiRoute
   '/home': typeof HomeRoute
   '/index.html': typeof IndexDothtmlRoute
   '/office-glass-partition-dubai': typeof OfficeGlassPartitionDubaiRoute
@@ -629,6 +637,7 @@ export interface FileRoutesByTo {
   '/glass-railing-dubai': typeof GlassRailingDubaiRoute
   '/glass-services': typeof GlassServicesRoute
   '/glass-shopfront-dubai': typeof GlassShopfrontDubaiRoute
+  '/glass-solutions-interior-fit-out-dubai': typeof GlassSolutionsInteriorFitOutDubaiRoute
   '/home': typeof HomeRoute
   '/index.html': typeof IndexDothtmlRoute
   '/office-glass-partition-dubai': typeof OfficeGlassPartitionDubaiRoute
@@ -709,6 +718,7 @@ export interface FileRoutesById {
   '/glass-railing-dubai': typeof GlassRailingDubaiRoute
   '/glass-services': typeof GlassServicesRoute
   '/glass-shopfront-dubai': typeof GlassShopfrontDubaiRoute
+  '/glass-solutions-interior-fit-out-dubai': typeof GlassSolutionsInteriorFitOutDubaiRoute
   '/home': typeof HomeRoute
   '/index.html': typeof IndexDothtmlRoute
   '/office-glass-partition-dubai': typeof OfficeGlassPartitionDubaiRoute
@@ -791,6 +801,7 @@ export interface FileRouteTypes {
     | '/glass-railing-dubai'
     | '/glass-services'
     | '/glass-shopfront-dubai'
+    | '/glass-solutions-interior-fit-out-dubai'
     | '/home'
     | '/index.html'
     | '/office-glass-partition-dubai'
@@ -870,6 +881,7 @@ export interface FileRouteTypes {
     | '/glass-railing-dubai'
     | '/glass-services'
     | '/glass-shopfront-dubai'
+    | '/glass-solutions-interior-fit-out-dubai'
     | '/home'
     | '/index.html'
     | '/office-glass-partition-dubai'
@@ -949,6 +961,7 @@ export interface FileRouteTypes {
     | '/glass-railing-dubai'
     | '/glass-services'
     | '/glass-shopfront-dubai'
+    | '/glass-solutions-interior-fit-out-dubai'
     | '/home'
     | '/index.html'
     | '/office-glass-partition-dubai'
@@ -1031,6 +1044,7 @@ export interface RootRouteChildren {
   GlassRailingDubaiRoute: typeof GlassRailingDubaiRoute
   GlassServicesRoute: typeof GlassServicesRoute
   GlassShopfrontDubaiRoute: typeof GlassShopfrontDubaiRoute
+  GlassSolutionsInteriorFitOutDubaiRoute: typeof GlassSolutionsInteriorFitOutDubaiRoute
   HomeRoute: typeof HomeRoute
   IndexDothtmlRoute: typeof IndexDothtmlRoute
   OfficeGlassPartitionDubaiRoute: typeof OfficeGlassPartitionDubaiRoute
@@ -1221,6 +1235,13 @@ declare module '@tanstack/react-router' {
       path: '/glass-shopfront-dubai'
       fullPath: '/glass-shopfront-dubai'
       preLoaderRoute: typeof GlassShopfrontDubaiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/glass-solutions-interior-fit-out-dubai': {
+      id: '/glass-solutions-interior-fit-out-dubai'
+      path: '/glass-solutions-interior-fit-out-dubai'
+      fullPath: '/glass-solutions-interior-fit-out-dubai'
+      preLoaderRoute: typeof GlassSolutionsInteriorFitOutDubaiRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/home': {
@@ -1771,6 +1792,8 @@ const rootRouteChildren: RootRouteChildren = {
   GlassRailingDubaiRoute: GlassRailingDubaiRoute,
   GlassServicesRoute: GlassServicesRoute,
   GlassShopfrontDubaiRoute: GlassShopfrontDubaiRoute,
+  GlassSolutionsInteriorFitOutDubaiRoute:
+    GlassSolutionsInteriorFitOutDubaiRoute,
   HomeRoute: HomeRoute,
   IndexDothtmlRoute: IndexDothtmlRoute,
   OfficeGlassPartitionDubaiRoute: OfficeGlassPartitionDubaiRoute,
