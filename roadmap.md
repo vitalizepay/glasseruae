@@ -1,3 +1,8 @@
+# Homepage video and section refinement
+- [x] Remove the expertise carousel and update links that point to it; preview checked.
+- [x] Generate two silent HD sunrise/sunset clips from the existing UAE opening image; verified alternating playback, offscreen pause, mobile cropping and reduced-motion fallback.
+- [x] Generate a people-free UAE-style glass workshop and place it beside “Built on trust, finished with precision”; desktop/mobile verified.
+
 # UAE homepage imagery
 - [x] Replace the opening and precision-section images with high-definition UAE architecture; verified cinematic motion, mobile cropping and reduced motion.
 

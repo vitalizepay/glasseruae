@@ -1933,16 +1933,18 @@ html:has(.reference-home) {
 .reference-home .jphoto:first-of-type {
   opacity: 1;
 }
-.reference-home .jphoto:first-of-type img {
-  animation: uaeOpeningDrift 18s ease-in-out infinite alternate;
+.reference-home .opening-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(1.06) contrast(1.04);
+  opacity: 0;
+  transition: opacity 450ms ease;
+  pointer-events: none;
 }
-.reference-home.scrolled .jphoto:first-of-type img {
-  animation-play-state: paused;
-}
-@keyframes uaeOpeningDrift {
-  from { scale: 1; translate: 0 0; }
-  to { scale: 1.045; translate: -0.6% 0.4%; }
-}
+.reference-home .opening-video.playing { opacity: 1; }
 .reference-home main,
 .reference-home footer {
   z-index: 2;
@@ -2217,9 +2219,7 @@ html:has(.reference-home) {
   .reference-home .jcap {
     transition: none;
   }
-  .reference-home .jphoto:first-of-type img {
-    animation: none;
-  }
+  .reference-home .opening-video { display: none; }
 }
 
 .reference-home {
