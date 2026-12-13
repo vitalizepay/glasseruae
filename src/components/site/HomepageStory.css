@@ -1941,7 +1941,7 @@ html:has(.reference-home) {
   object-fit: cover;
   filter: none;
   opacity: 0;
-  transition: opacity 450ms ease;
+  transition: opacity 800ms linear;
   pointer-events: none;
 }
 .reference-home .opening-video.playing { opacity: 1; }

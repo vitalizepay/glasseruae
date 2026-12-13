@@ -8,7 +8,7 @@
 - Keep supplied long-form contractor briefs as generated browser-safe content modules (structured blocks + FAQs) consumed by a dedicated blog route, so visible FAQs and FAQ schema share one source.
 - Keep the broad glass-and-aluminium solutions guide in one typed content module shared by its existing article and listing; refresh the established URL rather than adding a competing broad-intent article.
 - Keep the homepage as the imported scroll-driven photographic journey with scoped gold-theme styling; disable competing navigation and smooth-scroll widgets on that route, preserve reduced-motion readability, and retain the shared saved enquiry and footer links.
-- Alternate the two silent opening videos only in the first journey photograph; pause offscreen/hidden and show the high-priority still without video downloads for reduced motion, so the scroll journey stays readable.
+- Alternate stabilized silent opening videos with incoming-only overlapping fades and no opening parallax; pause offscreen/hidden and show the high-priority still without video downloads for reduced motion, to avoid shaking and poster flashes.
 - Keep the AI project advisor's service catalogue and input validation in a browser-safe module, with the gateway call in a server-only module behind a server function, so recommendations can only link to real service pages.
 - Keep trade-focused interior design editorial copy and FAQs in a browser-safe content module shared by its article and listing so visible content and search metadata agree.
 - Keep public enquiry inserts field-scoped and bounded by database RLS; visitors can submit quotes but cannot supply IDs/timestamps or read existing enquiries.

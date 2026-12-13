@@ -1,4 +1,5 @@
 # Homepage video and section refinement
+- [x] Change the top-right quote label; verify stabilized HD playback, four overlapping transitions without poster flashes on desktop/mobile, offscreen pause, reduced motion, 17 tests and clean build.
 - [x] Remove the expertise carousel and update links that point to it; preview checked.
 - [x] Generate two silent HD sunrise/sunset clips from the existing UAE opening image; verified alternating playback, offscreen pause, mobile cropping and reduced-motion fallback.
 - [x] Generate a people-free UAE-style glass workshop and place it beside “Built on trust, finished with precision”; desktop/mobile verified.

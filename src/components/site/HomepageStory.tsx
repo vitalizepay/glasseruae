@@ -12,8 +12,8 @@ import fitout from "@/assets/homepage-story/fitout.webp.asset.json";
 import aluminium from "@/assets/homepage-story/aluminium.jpg.asset.json";
 import uaeOpening from "@/assets/homepage-story/uae-skyscraper-opening.webp.asset.json";
 import uaeWorkshop from "@/assets/homepage-story/uae-workshop.webp.asset.json";
-import sunrise from "@/assets/homepage-story/uae-sunrise-hd.mp4.asset.json";
-import sunset from "@/assets/homepage-story/uae-sunset-hd.mp4.asset.json";
+import sunrise from "@/assets/homepage-story/uae-sunrise-steady.mp4.asset.json";
+import sunset from "@/assets/homepage-story/uae-sunset-steady.mp4.asset.json";
 import "./HomepageStory.css";
 
 const journey = [
@@ -60,7 +60,7 @@ const markup = `
 <div class="pill right">
  <span class="flag" aria-hidden="true"></span>
  <a class="phone" href="tel:+971568400838">+971 56 840 0838</a>
- <a class="btn" href="#contact">Get Free Quote</a>
+ <a class="btn" href="#contact">Get Quote</a>
 </div>
 <button class="close" id="closeMenu" aria-label="Close menu">✕</button>
 <nav class="menu" id="menu" aria-label="Main menu"><div class="wrap menu-in">
@@ -257,23 +257,37 @@ export function HomepageStory() {
         video.muted = true;
         if (index === activeClip && openingVisible()) {
           if (!video.src) { video.src = video.dataset["src"] || ""; video.load(); }
-          void video.play().catch(() => {});
+          if (video.paused) void video.play().catch(() => {});
         } else video.pause();
         if (motionPreference.matches) video.classList.remove("playing");
       });
     };
     openingVideos.forEach((video, index) => {
       video.addEventListener("playing", () => {
-        openingVideos.forEach((other) => other.classList.toggle("playing", other === video));
+        // Fade the incoming clip over the outgoing frame, never through the poster.
+        openingVideos.forEach((other) => { other.style.zIndex = other === video ? "2" : "1"; });
+        video.classList.add("playing");
         const upcoming = openingVideos[(index + 1) % openingVideos.length];
         if (upcoming && !upcoming.src) { upcoming.src = upcoming.dataset["src"] || ""; upcoming.preload = "auto"; upcoming.load(); }
       }, { signal });
-      video.addEventListener("ended", () => {
-        activeClip = (index + 1) % openingVideos.length;
-        const upcoming = openingVideos[activeClip];
-        if (upcoming) upcoming.currentTime = 0;
-        syncOpening();
+      video.addEventListener("transitionend", (event) => {
+        if (event.propertyName !== "opacity" || index !== activeClip) return;
+        openingVideos.forEach((other) => {
+          if (other !== video) { other.classList.remove("playing"); other.pause(); }
+        });
       }, { signal });
+      const advanceClip = () => {
+        if (index !== activeClip || !openingVisible()) return;
+        const next = openingVideos[(index + 1) % openingVideos.length];
+        if (!next || next.readyState < 3) return;
+        activeClip = (index + 1) % openingVideos.length;
+        next.currentTime = 0;
+        void next.play().catch(() => { activeClip = index; });
+      };
+      video.addEventListener("timeupdate", () => {
+        if (video.duration - video.currentTime <= 0.9) advanceClip();
+      }, { signal });
+      video.addEventListener("ended", advanceClip, { signal });
     });
     window.addEventListener("scroll", syncOpening, { passive: true, signal });
     document.addEventListener("visibilitychange", syncOpening, { signal });
@@ -304,7 +318,10 @@ export function HomepageStory() {
         photos.forEach((photo, index) => {
           const image = photo.firstElementChild as HTMLElement | null;
           photo.style.opacity = index === first ? "1" : index === first + 1 ? String(blend) : "0";
-          if (!reduced && image && (index === first || index === first + 1)) {
+          if (index === 0) {
+            // Keep the opening architecture locked; only the sky in the clips moves.
+            photo.querySelectorAll<HTMLElement>("img,video").forEach((media) => { media.style.transform = "none"; });
+          } else if (!reduced && image && (index === first || index === first + 1)) {
             const local = clamp(photoPosition - index + 0.5);
             const scale = 1.15 - 0.11 * local;
             const x = (index % 2 ? 1 : -1) * (local - 0.5) * 34;
