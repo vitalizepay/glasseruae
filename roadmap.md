@@ -1,3 +1,6 @@
+# UAE homepage imagery
+- [x] Replace the opening and precision-section images with high-definition UAE architecture; verified cinematic motion, mobile cropping and reduced motion.
+
 # Complete reference homepage import
 - [x] Record the pre-import backup at commit f72577f6662583d710cb7d5db7ec808f764e5902.
 - [x] Replace the entire homepage with the reference hero, scroll-tour animation and gold theme.

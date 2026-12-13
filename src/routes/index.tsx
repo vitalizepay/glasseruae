@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
 import { HomepageStory } from "@/components/site/HomepageStory";
-import facade from "@/assets/homepage-story/facade.webp.asset.json";
+import uaeOpening from "@/assets/homepage-story/uae-skyscraper-opening.webp.asset.json";
 
-const heroImage = facade.url;
+const heroImage = uaeOpening.url;
 const shareImage = heroImage.startsWith("https://") ? heroImage : `https://www.glasseruae.com${heroImage}`;
 
 const TITLE = "Glass Partition & Aluminium Works Dubai | Glasser UAE";
