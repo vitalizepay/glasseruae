@@ -1,10 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
-import { Hero } from "@/components/site/Hero";
 import { HomepageStory } from "@/components/site/HomepageStory";
-import heroPoster from "@/assets/landing/glasser-hero-loop-poster.jpg.asset.json";
+import facade from "@/assets/homepage-story/facade.webp.asset.json";
 
-const heroImage = heroPoster.url;
+const heroImage = facade.url;
 const shareImage = heroImage.startsWith("https://") ? heroImage : `https://www.glasseruae.com${heroImage}`;
 
 const TITLE = "Glass Partition & Aluminium Works Dubai | Glasser UAE";
@@ -31,6 +30,9 @@ export const Route = createFileRoute("/")({
     ],
     links: [
       { rel: "canonical", href: URL },
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" },
       { rel: "preload", as: "image", href: heroImage, fetchPriority: "high" },
     ],
     scripts: [
@@ -116,8 +118,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <Layout>
-      <Hero />
+    <Layout reference>
       <HomepageStory />
     </Layout>
   );

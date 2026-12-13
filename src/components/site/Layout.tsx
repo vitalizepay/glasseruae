@@ -6,7 +6,9 @@ import { SmoothScroll } from "./SmoothScroll";
 import { AutoReveal } from "./AutoReveal";
 import { ScrollProgress } from "./ScrollProgress";
 
-export function Layout({ children }: { children: ReactNode }) {
+export function Layout({ children, reference = false }: { children: ReactNode; reference?: boolean }) {
+  if (reference) return <>{children}</>;
+
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <SmoothScroll />

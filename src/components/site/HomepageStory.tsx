@@ -1,19 +1,7 @@
-import { useEffect, useRef, useState } from "react";
-import { Link } from "@tanstack/react-router";
-import {
-  ArrowLeft,
-  ArrowRight,
-  ArrowUpRight,
-  Clock,
-  LayoutGrid,
-  Mail,
-  MapPin,
-  Minus,
-  Phone,
-  Plus,
-  Star,
-} from "lucide-react";
+import { memo, useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { EnquiryForm } from "./EnquiryForm";
+import { Footer } from "./Footer";
 import facade from "@/assets/homepage-story/facade.webp.asset.json";
 import partition from "@/assets/homepage-story/partition.webp.asset.json";
 import balustrade from "@/assets/homepage-story/balustrade.webp.asset.json";
@@ -25,403 +13,355 @@ import aluminium from "@/assets/homepage-story/aluminium.jpg.asset.json";
 import workshop from "@/assets/homepage-story/workshop.jpg.asset.json";
 import "./HomepageStory.css";
 
-const services = [
-  {
-    image: partition,
-    title: "Glass partitions",
-    description: "Seamless office and residential partitions in crystal-clear tempered glass.",
-    to: "/services/frameless-glass-partitions-dubai",
-  },
-  {
-    image: balustrade,
-    title: "Railings & balustrades",
-    description: "Frameless staircase and balcony balustrades engineered for safety and clarity.",
-    to: "/glass-railing-dubai",
-  },
-  {
-    image: shower,
-    title: "Shower enclosures",
-    description: "Frameless luxury enclosures crafted to your bathroom dimensions.",
-    to: "/services/shower-enclosures-dubai",
-  },
-  {
-    image: mirror,
-    title: "Mirrors",
-    description: "Backlit mirrors and decorative mirror walls cut to the millimetre.",
-    to: "/services/custom-mirrors-dubai",
-  },
-  {
-    image: curved,
-    title: "Curved & acoustic glass",
-    description: "Curved, acoustic and soundproof glass for calm, sculptural spaces.",
-    to: "/blog/acoustic-glass-dubai",
-  },
-  {
-    image: facade,
-    title: "Façades & curtain walls",
-    description: "Glass façades and curtain wall systems for commercial developments.",
-    to: "/services/glass-facades-dubai",
-  },
-  {
-    image: fitout,
-    title: "Fit-out & branded glass",
-    description: "Fit-out partitions, branded glass and architectural graphics.",
-    to: "/glass-solutions-interior-fit-out-dubai",
-  },
-  {
-    image: aluminium,
-    title: "Aluminium systems",
-    description: "Windows, doors, façades and bespoke aluminium fabrication.",
-    to: "/aluminium-works-dubai",
-  },
+const journey = [
+  { image: facade, title: "Façades & curtain walls", place: "Commercial towers", description: "Glass façades and curtain-wall systems engineered for commercial developments — and for the UAE sun.", alt: "Glass curtain-wall façade of a commercial tower reflecting the sky", position: "center 42%", link: "#expertise", action: "Explore façades" },
+  { image: partition, title: "Glass partitions", place: "Offices & boardrooms", description: "Seamless office and residential partitions in crystal-clear tempered glass, measured and fitted to the millimetre.", alt: "Frameless glass partition around an office boardroom", position: "center", link: "#expertise", action: "Explore partitions" },
+  { image: balustrade, title: "Railings & balustrades", place: "Villa staircases", description: "Frameless staircase and balcony balustrades engineered for safety, clarity and an uninterrupted view.", alt: "Frameless glass balustrade along a villa staircase", position: "center", link: "#expertise", action: "Explore balustrades" },
+  { image: shower, title: "Shower enclosures", place: "Bathrooms", description: "Frameless luxury enclosures crafted to your bathroom dimensions, with hardware finished to match.", alt: "Frameless glass shower enclosure in a marble bathroom", position: "center", link: "#expertise", action: "Explore showers" },
+  { image: mirror, title: "Mirrors", place: "Vanities", description: "Backlit mirrors and decorative mirror walls cut to the millimetre — the finishing light of a room.", alt: "Backlit mirror above a stone vanity basin", position: "center", link: "#expertise", action: "Explore mirrors" },
+  { image: curved, title: "Curved & acoustic glass", place: "Meeting rooms", description: "Curved, acoustic and soundproof glass for calm, sculptural spaces that still feel open.", alt: "Curved glass meeting room in a bright office", position: "center", link: "#expertise", action: "Explore curved glass" },
+  { image: fitout, title: "Fit-out & branded glass", place: "Office fit-outs", description: "Fit-out partitions, branded glass and architectural graphics for retail and hospitality.", alt: "Glass fit-out partitions across an open-plan office floor", position: "center", link: "#expertise", action: "Explore fit-out" },
+  { image: aluminium, title: "Aluminium systems", place: "Staircases & handrails", description: "Windows, sliding doors, louvres, pergolas and bespoke aluminium fabrication, made to measure.", alt: "Glass staircase with aluminium handrail in a villa hallway", position: "center", link: "#contact", action: "Start your project" },
 ] as const;
 
+const services = [journey[1], journey[2], journey[3], journey[4], journey[5], journey[0], journey[6], journey[7]];
 const projects = [
-  {
-    image: aluminium,
-    title: "Frameless Staircase Balustrade",
-    category: "Railings · Palm Jumeirah · 2025",
-    to: "/projects/luxury-frameless-villa-glass-dubai",
-  },
-  {
-    image: partition,
-    title: "Branded Office Partition",
-    category: "Partitions · Jumeirah HQ · 2025",
-    to: "/projects/office-glass-partition-installation-dubai",
-  },
-  {
-    image: shower,
-    title: "Frameless Shower Enclosure",
-    category: "Showers · Emirates Hills · 2025",
-    to: "/projects/premium-waterfront-glass-palm-jumeirah",
-  },
-  {
-    image: mirror,
-    title: "Backlit LED Mirror Feature",
-    category: "Mirrors · Downtown Dubai · 2025",
-    to: "/projects/luxury-frameless-villa-glass-dubai",
-  },
-  {
-    image: balustrade,
-    title: "Skyline Glass Balustrade",
-    category: "Railings · Business Bay · 2025",
-    to: "/projects/premium-waterfront-glass-palm-jumeirah",
-  },
-  {
-    image: facade,
-    title: "Curtain Wall Aluminium System",
-    category: "Commercial · DIFC · 2025",
-    to: "/projects/office-glass-partition-installation-dubai",
-  },
+  { image: aluminium, category: "Railings · Palm Jumeirah · 2025", title: "Frameless Staircase Balustrade" },
+  { image: partition, category: "Partitions · Jumeirah HQ · 2025", title: "Branded Office Partition" },
+  { image: shower, category: "Showers · Emirates Hills · 2025", title: "Frameless Shower Enclosure" },
+  { image: mirror, category: "Mirrors · Downtown Dubai · 2025", title: "Backlit LED Mirror Feature" },
+  { image: balustrade, category: "Railings · Business Bay · 2025", title: "Skyline Glass Balustrade" },
+  { image: facade, category: "Commercial · DIFC · 2025", title: "Curtain Wall Aluminium System" },
+] as const;
+const reviews = [
+  ["Glasser transformed our entire ground floor with frameless glass partitions. Flawless finish, punctual delivery.", "Ahmed Al Mansoori", "Villa Owner · Emirates Hills"],
+  ["My go-to partner for premium residential projects in Dubai. Their attention to detail on mirror and shower installations is unmatched.", "Sarah Khan", "Interior Designer · Downtown"],
+  ["Office partition renovations across two floors. Clean installation, zero disruption, excellent value.", "Rajesh Patel", "Facility Manager · DIFC Tower"],
+  ["An exceptional partner for facade glazing — engineering-led, design-respectful, and consistent on quality.", "Layla Hassan", "Architect · Abu Dhabi"],
+  ["From initial sample boards to final installation, the Glasser team brought a calm, premium standard to our refit.", "Mark Reynolds", "GM · Boutique Hotel JBR"],
+  ["The shower enclosure is a piece of art. Perfectly engineered, beautifully installed.", "Fatima Al Suwaidi", "Homeowner · Palm Jumeirah"],
+] as const;
+const faqs = [
+  ["Which areas in the UAE does Glasser serve?", "We deliver and install across all seven Emirates — Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain — with most projects concentrated in Dubai and Abu Dhabi."],
+  ["Do you offer free site measurement and quotation?", "Yes. We offer a completely free site visit, measurement and detailed quotation for all glass and aluminium projects across the UAE."],
+  ["What kind of glass do you use?", "We use European-grade tempered and laminated safety glass, toughened to international standards and engineered for UAE climate conditions."],
+  ["Is your work warranted?", "Yes. All installations are covered by warranty. We also offer post-installation repair, replacement and maintenance services."],
 ] as const;
 
-const steps = [
-  {
-    number: "1",
-    title: "Consultation & site survey",
-    description: "We visit, measure and listen — translating your space into a precise brief. Completely free.",
-  },
-  {
-    number: "2",
-    title: "Design & bespoke quote",
-    description: "Shop drawings, glass specs and hardware finishes — signed off by you, quoted within 24 hours.",
-  },
-  {
-    number: "3",
-    title: "Fabrication & installation",
-    description: "Tempered, laminated and edge-polished to architectural tolerances. Clean, on-schedule install, aftercare included.",
-  },
-];
+const icon = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg>';
+const reviewMarkup = (hidden = false) => reviews.map(([text, name, role]) => `<article class="quote"${hidden ? ' aria-hidden="true"' : ""}><div class="stars">★★★★★</div><p>“${text}”</p><b>${name}</b><span>${role}</span></article>`).join("");
 
-const stats = [
-  ["2019", "Serving Dubai & the UAE since"],
-  ["7", "Emirates we deliver and install across"],
-  ["8", "Glass & aluminium disciplines, one team"],
-  ["24h", "To a free consultation & bespoke quote"],
-];
+const markup = `
+<header class="pill left">
+ <button class="burger" id="burger" aria-label="Open menu"><span></span></button>
+ <a class="logo" href="#top" aria-label="Glasser Technical Works LLC"><span class="mark">G</span><span><b>Glasser</b><small>TECHNICAL WORKS LLC</small></span></a>
+</header>
+<div class="pill right">
+ <span class="flag" aria-hidden="true"></span>
+ <a class="phone" href="tel:+971568400838">+971 56 840 0838</a>
+ <a class="btn" href="#contact">Get Free Quote</a>
+</div>
+<button class="close" id="closeMenu" aria-label="Close menu">✕</button>
+<nav class="menu" id="menu" aria-label="Main menu"><div class="wrap menu-in">
+ <a class="big" href="#journey"><i>01</i>The glass journey</a>
+ <a class="big" href="#about"><i>02</i>Who we are</a>
+ <a class="big" href="#process"><i>03</i>How we work</a>
+ <a class="big" href="#expertise"><i>04</i>Our expertise</a>
+ <a class="big" href="#projects"><i>05</i>Featured work</a>
+ <a class="big" href="#voices"><i>06</i>Client voices</a>
+ <a class="big" href="#faq"><i>07</i>FAQ</a>
+ <a class="big" href="#contact"><i>08</i>Start your project</a>
+ <div class="mfoot"><a href="tel:+971568400838">+971 56 840 0838</a><a href="mailto:sales@glasseruae.com">sales@glasseruae.com</a><span>Al Qusais, Dubai, UAE</span></div>
+</div></nav>
+<main id="top">
+<section class="journey" id="journey" aria-label="Glasser UAE — glass and aluminium work, in photographs">
+ <div class="jsticky">
+  ${journey.map((item, index) => `<figure class="jphoto" data-photo="${index}"><img src="${item.image.url}" alt="${item.alt}" style="object-position:${item.position}" decoding="async" ${index === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}></figure>`).join("")}
+  <div class="hero hero-overlay" id="heroOverlay"><div class="wrap">
+   <p class="eyebrow fadeup" style="animation-delay:.2s">Glasser Technical Works LLC</p>
+   <h1 id="heroTitle">Glass &amp; aluminium works in Dubai.</h1>
+   <p class="tag fadeup" style="animation-delay:.85s">Precision fabrication | Flawless installation | Built to last.</p>
+   <p class="sub fadeup" style="animation-delay:1s">Glass partitions, façades and bespoke aluminium systems for commercial spaces and private residences across the UAE.</p>
+   <div class="cta fadeup" style="animation-delay:1.15s"><a class="btn" href="#contact">Discuss your project ↗</a><a class="btn ghost" href="#projects">Explore our projects ↗</a></div>
+   <div class="scrollcue fadeup" style="animation-delay:1.3s"><i></i>Scroll — see the work</div>
+  </div></div>
+  ${journey.map((item, index) => `<article class="jcap" data-cap="${index}"><div class="jn">${String(index + 1).padStart(2, "0")}</div><h3>${item.title}</h3><p>${item.description}</p><span class="jplace">${item.place}</span><a href="${item.link}">${item.action} ↗</a></article>`).join("")}
+  <div class="jnav"><div class="jdots" role="group" aria-label="Journey photographs">
+   ${journey.map((item, index) => `<button class="jdot" data-go="${index}" aria-label="Photo ${index + 1}: ${item.title}"><i></i></button>`).join("")}
+  </div><div class="jbar" aria-hidden="true"><i id="jbarFill"></i></div><button class="jskip" id="jskip">Skip tour ↓</button></div>
+ </div>
+</section>
+<div class="sheet">
+<section id="about"><div class="wrap split">
+ <div class="ph clip"><img src="${fitout.url}" alt="Frameless glass partitions in a modern Dubai office" decoding="sync"></div>
+ <div><h2 class="rv r">Who we are</h2><p class="rv r d1">Glasser Technical Works LLC delivers premium architectural glass and aluminium solutions for luxury villas, corporate offices, hotels, retail spaces, restaurants and commercial developments across Dubai and the UAE — since 2019.</p><p class="rv r d2">Every project is custom-designed, precision-engineered and installed with exceptional craftsmanship, durability and modern architectural excellence. Practical answers, measured on site — not theory.</p><a class="btn" href="#expertise">Our expertise</a></div>
+</div></section>
+<section id="process" style="padding-top:20px"><div class="wrap">
+ <h2 class="rv">Working with us takes three steps</h2><p class="lead rv d1">No long proposals before anyone has spoken to you. Free site visit, measurement and quotation across the UAE.</p>
+ <div class="steps"><article class="step rv"><div class="n">1</div><h3>Consultation &amp; site survey</h3><p>We visit, measure and listen — translating your space into a precise brief. Completely free.</p></article><article class="step rv d1"><div class="n">2</div><h3>Design &amp; bespoke quote</h3><p>Shop drawings, glass specs and hardware finishes — signed off by you, quoted within 24 hours.</p></article><article class="step rv d2"><div class="n">3</div><h3>Fabrication &amp; installation</h3><p>Tempered, laminated and edge-polished to architectural tolerances. Clean, on-schedule install, aftercare included.</p></article></div>
+</div></section>
+<section class="expertise" id="expertise"><div class="wrap">
+ <div class="exp-head"><div><h2 class="rv">Our expertise</h2><p class="lead rv d1">Bespoke glass &amp; aluminium, end to end — from concept and engineering to delivery and installation.</p></div><div class="arrows"><button class="arrow" id="prev" aria-label="Previous services">←</button><button class="arrow" id="next" aria-label="Next services">→</button></div></div>
+ <div class="track" id="track">${services.map((item) => `<article class="card" tabindex="0"><img loading="lazy" src="${item.image.url}" alt="${item.title}" decoding="sync"><div class="cap">${icon}<h3>${item.title}</h3><p>${item.description}</p></div></article>`).join("")}</div>
+ <div class="progress"><i id="bar"></i></div><p class="hint">Drag, scroll or use the arrows — 8 services</p>
+</div></section>
+<section style="padding:84px 0"><div class="wrap stats" id="stats">
+ <div class="stat rv"><b><span class="count" data-to="2019">0</span></b><span>Serving Dubai &amp; the UAE since</span></div><div class="stat rv d1"><b><span class="count" data-to="7">0</span></b><span>Emirates we deliver and install across</span></div><div class="stat rv d2"><b><span class="count" data-to="8">0</span></b><span>Glass &amp; aluminium disciplines, one team</span></div><div class="stat rv d3"><b><span class="count" data-to="24">0</span>h</b><span>To a free consultation &amp; bespoke quote</span></div>
+</div></section>
+<section style="padding-top:20px"><div class="wrap"><p class="eyebrow rv">Client work · Across the UAE</p><h2 class="rv d1" style="max-width:820px">Projects shaping the UAE skyline</h2><p class="lead rv d2">A curated selection of luxury villas, offices and hospitality landmarks where craftsmanship meets architecture.</p><div class="proj" id="projects">${projects.map((project, index) => `<article class="pcard rv ${index % 3 === 1 ? "d1" : index % 3 === 2 ? "d2" : ""}"><img loading="lazy" src="${project.image.url}" alt="${project.title}" decoding="sync"><span class="go">↗</span><div class="cap"><small>${project.category}</small><h3>${project.title}</h3></div></article>`).join("")}</div></div></section>
+<section style="padding-top:20px"><div class="wrap split rev"><div><h2 class="rv l">Built on trust, finished with precision</h2><p class="rv l d1">We use European-grade tempered and laminated safety glass, toughened to international standards and engineered for UAE climate conditions.</p><p class="rv l d2">All installations are covered by warranty, with post-installation repair, replacement and maintenance. You will always know who is doing the work.</p><a class="btn rv l d3" href="#contact">Build with us</a></div><div class="ph clip"><img src="${workshop.url}" alt="Glasser craftsmen fabricating glass and aluminium systems" decoding="sync"></div></div></section>
+<section class="voices" id="voices"><div class="wrap"><p class="eyebrow rv">Client voices</p><h2 class="rv d1">Trusted across the Emirates</h2><p class="lead rv d2">Villa owners, designers, architects and facility teams on working with Glasser.</p></div><div class="marquee" id="marquee">${reviewMarkup()}${reviewMarkup(true)}</div></section>
+<section id="faq"><div class="wrap"><div style="text-align:center"><h2 class="rv">Questions, answered.</h2><p class="lead rv d1" style="margin-inline:auto">Everything you need to know before commissioning a glass or aluminium project in the UAE.</p></div><div class="faq" id="faqList">${faqs.map(([question, answer]) => `<div class="qa rv"><button aria-expanded="false">${question}<i>+</i></button><div class="a"><p>${answer}</p></div></div>`).join("")}</div></div></section>
+<section class="contact" id="contact"><div class="wrap"><p class="eyebrow rv">Start your project</p><h2 class="rv d1">Let's build something exceptional.</h2><p class="lead rv d2">Tell us about your space. We'll respond with a free consultation and bespoke quote within 24 hours.</p><div class="cgrid"><div class="rv l"><div class="cinfo"><a href="tel:+971568400838"><span class="ic" aria-hidden="true">☎</span><span><small>Call / WhatsApp</small>+971 56 840 0838</span></a><a href="mailto:sales@glasseruae.com"><span class="ic" aria-hidden="true">✉</span><span><small>Email</small>sales@glasseruae.com</span></a><div><span class="ic" aria-hidden="true">⌖</span><span><small>Address</small>Al Hilal Bldg, Al Nahda St, Al Qusais, Dubai, PO 235485, UAE</span></div><div><span class="ic" aria-hidden="true">◷</span><span><small>Hours</small>Saturday – Thursday · 8:00 AM – 7:00 PM</span></div></div></div><div id="reference-enquiry" class="reference-enquiry"></div></div></div></section>
+</div></main>
+<div id="reference-footer"></div>
+<a class="wa" href="https://wa.me/971568400838?text=Hello%20Glasser%2C%20I%27d%20like%20a%20free%20quote%20for%20my%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg></a>
+<button class="top" id="toTop" aria-label="Back to top"><svg class="ring" viewBox="0 0 48 48" aria-hidden="true"><circle class="bgc" cx="24" cy="24" r="21"/><circle class="fgc" id="ringFg" cx="24" cy="24" r="21"/></svg>↑</button>`;
 
-const reviews = [
-  {
-    name: "Ahmed Al Mansoori",
-    role: "Villa Owner · Emirates Hills",
-    text: "Glasser transformed our entire ground floor with frameless glass partitions. Flawless finish, punctual delivery.",
-  },
-  {
-    name: "Sarah Khan",
-    role: "Interior Designer · Downtown",
-    text: "My go-to partner for premium residential projects in Dubai. Their attention to detail on mirror and shower installations is unmatched.",
-  },
-  {
-    name: "Rajesh Patel",
-    role: "Facility Manager · DIFC Tower",
-    text: "Office partition renovations across two floors. Clean installation, zero disruption, excellent value.",
-  },
-  {
-    name: "Layla Hassan",
-    role: "Architect · Abu Dhabi",
-    text: "An exceptional partner for facade glazing — engineering-led, design-respectful, and consistent on quality.",
-  },
-  {
-    name: "Mark Reynolds",
-    role: "GM · Boutique Hotel JBR",
-    text: "From initial sample boards to final installation, the Glasser team brought a calm, premium standard to our refit.",
-  },
-  {
-    name: "Fatima Al Suwaidi",
-    role: "Homeowner · Palm Jumeirah",
-    text: "The shower enclosure is a piece of art. Perfectly engineered, beautifully installed.",
-  },
-];
-
-const faqs = [
-  {
-    question: "Which areas in the UAE does Glasser serve?",
-    answer: "We deliver and install across all seven Emirates — Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain — with most projects concentrated in Dubai and Abu Dhabi.",
-  },
-  {
-    question: "Do you offer free site measurement and quotation?",
-    answer: "Yes. We offer a completely free site visit, measurement and detailed quotation for all glass and aluminium projects across the UAE.",
-  },
-  {
-    question: "What kind of glass do you use?",
-    answer: "We use European-grade tempered and laminated safety glass, toughened to international standards and engineered for UAE climate conditions.",
-  },
-  {
-    question: "Is your work warranted?",
-    answer: "Yes. All installations are covered by warranty. We also offer post-installation repair, replacement and maintenance services.",
-  },
-];
-
-function Eyebrow({ children }: { children: string }) {
-  return <p className="story-eyebrow">{children}</p>;
-}
+const StaticHomepage = memo(function StaticHomepage() {
+  return <div dangerouslySetInnerHTML={{ __html: markup }} />;
+});
 
 export function HomepageStory() {
-  const track = useRef<HTMLDivElement | null>(null);
-  const [canGoBack, setCanGoBack] = useState(false);
-  const [canGoForward, setCanGoForward] = useState(true);
-  const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const rootRef = useRef<HTMLDivElement | null>(null);
+  const [enquiryMount, setEnquiryMount] = useState<HTMLElement | null>(null);
+  const [footerMount, setFooterMount] = useState<HTMLElement | null>(null);
 
   useEffect(() => {
-    const element = track.current;
-    if (!element) return;
-    const update = () => {
-      setCanGoBack(element.scrollLeft > 4);
-      setCanGoForward(element.scrollLeft + element.clientWidth < element.scrollWidth - 4);
+    const root = rootRef.current;
+    if (!root) return;
+    setEnquiryMount(root.querySelector<HTMLElement>("#reference-enquiry"));
+    setFooterMount(root.querySelector<HTMLElement>("#reference-footer"));
+
+    const abort = new AbortController();
+    const signal = abort.signal;
+    const timers = new Set<number>();
+    const observers: IntersectionObserver[] = [];
+    let active = true;
+    let menuCloseTimer = 0;
+    const later = (callback: () => void, delay: number) => {
+      const timer = window.setTimeout(() => { timers.delete(timer); if (active) callback(); }, delay);
+      timers.add(timer);
+      return timer;
     };
-    update();
-    element.addEventListener("scroll", update, { passive: true });
-    window.addEventListener("resize", update);
+    const $ = <T extends HTMLElement>(selector: string) => root.querySelector<T>(selector);
+    const $$ = <T extends HTMLElement>(selector: string) => Array.from(root.querySelectorAll<T>(selector));
+    const heroTitle = $("#heroTitle");
+    if (heroTitle?.textContent) {
+      heroTitle.innerHTML = heroTitle.textContent.trim().split(/\s+/).map((word, index) => `<span class="w"><span style="animation-delay:${0.25 + index * 0.11}s">${word}</span></span>`).join(" ");
+    }
+
+    const menu = $("#menu");
+    const setMenu = (open: boolean) => {
+      if (!menu) return;
+      window.clearTimeout(menuCloseTimer);
+      if (open) {
+        menu.classList.add("show");
+        requestAnimationFrame(() => requestAnimationFrame(() => { if (active) menu.classList.add("open"); }));
+      } else {
+        menu.classList.remove("open");
+        menuCloseTimer = later(() => menu.classList.remove("show"), 780);
+      }
+      root.classList.toggle("menuopen", open);
+      document.body.style.overflow = open ? "hidden" : "";
+      $$<HTMLAnchorElement>(".menu a.big").forEach((link, index) => { link.style.transitionDelay = open ? `${0.18 + index * 0.07}s` : "0s"; });
+    };
+    $("#burger")?.addEventListener("click", () => setMenu(true), { signal });
+    $("#closeMenu")?.addEventListener("click", () => setMenu(false), { signal });
+    $$(".menu a").forEach((link) => link.addEventListener("click", () => setMenu(false), { signal }));
+    document.addEventListener("keydown", (event) => { if (event.key === "Escape") setMenu(false); }, { signal });
+
+    $$(".qa").forEach((item) => {
+      const button = item.querySelector("button");
+      const answer = item.querySelector<HTMLElement>(".a");
+      if (!button || !answer) return;
+      button.addEventListener("click", () => {
+        const wasOpen = item.classList.contains("open");
+        $$(".qa").forEach((other) => {
+          other.classList.remove("open");
+          const otherAnswer = other.querySelector<HTMLElement>(".a");
+          if (otherAnswer) otherAnswer.style.maxHeight = "0";
+          other.querySelector("button")?.setAttribute("aria-expanded", "false");
+        });
+        if (!wasOpen) {
+          item.classList.add("open");
+          answer.style.maxHeight = `${answer.scrollHeight}px`;
+          button.setAttribute("aria-expanded", "true");
+        }
+      }, { signal });
+    });
+
+    const track = $("#track");
+    const bar = $("#bar");
+    const previous = $("#prev") as HTMLButtonElement | null;
+    const next = $("#next") as HTMLButtonElement | null;
+    const cardWidth = () => {
+      const card = track?.querySelector<HTMLElement>(".card");
+      return card ? card.offsetWidth + 24 : 360;
+    };
+    previous?.addEventListener("click", () => track?.scrollBy({ left: -cardWidth(), behavior: "smooth" }), { signal });
+    next?.addEventListener("click", () => track?.scrollBy({ left: cardWidth(), behavior: "smooth" }), { signal });
+    const updateTrack = () => {
+      if (!track || !bar) return;
+      const distance = track.scrollWidth - track.clientWidth;
+      const progress = distance > 0 ? track.scrollLeft / distance : 0;
+      bar.style.width = `${12 + progress * 88}%`;
+      if (previous) previous.disabled = track.scrollLeft < 10;
+      if (next) next.disabled = track.scrollLeft > distance - 10;
+    };
+    track?.addEventListener("scroll", updateTrack, { passive: true, signal });
+    updateTrack();
+    let dragging = false;
+    let dragX = 0;
+    let dragScroll = 0;
+    track?.addEventListener("pointerdown", (event) => {
+      if (event.pointerType === "touch" || !track) return;
+      dragging = true;
+      dragX = event.clientX;
+      dragScroll = track.scrollLeft;
+      track.classList.add("drag");
+    }, { signal });
+    window.addEventListener("pointermove", (event) => { if (dragging && track) track.scrollLeft = dragScroll - (event.clientX - dragX); }, { signal });
+    window.addEventListener("pointerup", () => { dragging = false; track?.classList.remove("drag"); }, { signal });
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("in"); revealObserver.unobserve(entry.target); } });
+    }, { threshold: 0.05, rootMargin: "0px 0px 120px 0px" });
+    observers.push(revealObserver);
+    $$(".rv,.ph.clip,.stat").forEach((element) => revealObserver.observe(element));
+    const revealVisible = () => {
+      $$(".rv:not(.in),.ph.clip:not(.in),.stat:not(.in)").forEach((element) => {
+        const bounds = element.getBoundingClientRect();
+        if (bounds.top < innerHeight * 0.94 && bounds.bottom > 0) element.classList.add("in");
+      });
+    };
+    window.addEventListener("scroll", revealVisible, { passive: true, signal });
+    window.addEventListener("resize", revealVisible, { signal });
+    later(revealVisible, 300);
+    const revealInterval = window.setInterval(revealVisible, 500);
+    later(() => {
+      $$(".rv:not(.in),.ph.clip:not(.in),.stat:not(.in)").forEach((element) => element.classList.add("in"));
+      $$(".count").forEach((element) => { if (!element.dataset.done) { element.dataset.done = "1"; element.textContent = element.dataset.to || "0"; } });
+      window.clearInterval(revealInterval);
+    }, 2200);
+
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const element = entry.target as HTMLElement;
+        countObserver.unobserve(element);
+        const target = Number(element.dataset.to || 0);
+        let start: number | null = null;
+        element.dataset.done = "1";
+        const tick = (time: number) => {
+          if (!active) return;
+          start ??= time;
+          const progress = Math.min((time - start) / 1600, 1);
+          element.textContent = String(Math.round(target * (1 - (1 - progress) ** 3)));
+          if (progress < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      });
+    }, { threshold: 0.5 });
+    observers.push(countObserver);
+    $$(".count").forEach((element) => countObserver.observe(element));
+
+    const toTop = $("#toTop");
+    const ring = $("#ringFg") as unknown as SVGCircleElement | null;
+    const circumference = 2 * Math.PI * 21;
+    if (ring) { ring.style.strokeDasharray = String(circumference); ring.style.strokeDashoffset = String(circumference); }
+    let pageFrame = false;
+    const updatePage = () => {
+      const y = window.scrollY;
+      root.classList.toggle("scrolled", y > 40);
+      toTop?.classList.toggle("show", y > 650);
+      const distance = document.documentElement.scrollHeight - innerHeight;
+      if (ring) ring.style.strokeDashoffset = String(circumference * (1 - (distance > 0 ? y / distance : 0)));
+      pageFrame = false;
+    };
+    window.addEventListener("scroll", () => { if (!pageFrame) { pageFrame = true; requestAnimationFrame(updatePage); } }, { passive: true, signal });
+    updatePage();
+    toTop?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }), { signal });
+    $$("img").forEach((image) => { if ("decode" in image) void (image as HTMLImageElement).decode().catch(() => {}); });
+
+    const section = $("#journey");
+    if (section) {
+      const photos = $$(".jphoto");
+      const captions = $$(".jcap");
+      const dots = $$(".jdot");
+      const overlay = $("#heroOverlay");
+      const fill = $("#jbarFill");
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const count = photos.length;
+      let current = -1;
+      let scheduled = false;
+      const clamp = (value: number) => Math.min(1, Math.max(0, value));
+      const smooth = (value: number) => value * value * (3 - 2 * value);
+      const renderJourney = () => {
+        scheduled = false;
+        const distance = Math.max(1, section.offsetHeight - window.innerHeight);
+        const progress = clamp(-section.getBoundingClientRect().top / distance);
+        const position = progress * count;
+        const photoPosition = Math.min(count - 1, Math.max(0, position - 1));
+        const first = Math.min(count - 2, Math.floor(photoPosition));
+        const blend = smooth(photoPosition - first);
+        photos.forEach((photo, index) => {
+          const image = photo.firstElementChild as HTMLElement | null;
+          photo.style.opacity = index === first ? "1" : index === first + 1 ? String(blend) : "0";
+          if (!reduced && image && (index === first || index === first + 1)) {
+            const local = clamp(photoPosition - index + 0.5);
+            const scale = 1.15 - 0.11 * local;
+            const x = (index % 2 ? 1 : -1) * (local - 0.5) * 34;
+            image.style.transform = `scale(${scale.toFixed(4)}) translate3d(${x.toFixed(1)}px,0,0)`;
+          }
+        });
+        if (overlay) {
+          const opacity = 1 - smooth(clamp((position - 0.06) / 0.44));
+          overlay.style.opacity = String(opacity);
+          overlay.style.transform = reduced ? "none" : `translate3d(0,${(-44 * (1 - opacity)).toFixed(1)}px,0)`;
+          overlay.style.pointerEvents = opacity > 0.5 ? "auto" : "none";
+          overlay.style.visibility = opacity <= 0.01 ? "hidden" : "visible";
+        }
+        const selected = Math.round(position) - 1;
+        if (selected !== current) {
+          current = selected;
+          captions.forEach((caption, index) => caption.classList.toggle("on", index === selected));
+          dots.forEach((dot, index) => dot.classList.toggle("on", index === selected));
+        }
+        if (fill) fill.style.width = `${progress * 100}%`;
+      };
+      const scheduleJourney = () => { if (!scheduled) { scheduled = true; requestAnimationFrame(renderJourney); } };
+      window.addEventListener("scroll", scheduleJourney, { passive: true, signal });
+      window.addEventListener("resize", scheduleJourney, { signal });
+      dots.forEach((dot, index) => dot.addEventListener("click", () => {
+        const distance = section.offsetHeight - window.innerHeight;
+        window.scrollTo({ top: section.offsetTop + (distance * (index + 1)) / count, behavior: reduced ? "auto" : "smooth" });
+      }, { signal }));
+      $("#jskip")?.addEventListener("click", () => {
+        const sheet = $(".sheet");
+        window.scrollTo({ top: sheet ? sheet.offsetTop : 0, behavior: reduced ? "auto" : "smooth" });
+      }, { signal });
+      renderJourney();
+    }
+
     return () => {
-      element.removeEventListener("scroll", update);
-      window.removeEventListener("resize", update);
+      active = false;
+      abort.abort();
+      window.clearTimeout(menuCloseTimer);
+      window.clearInterval(revealInterval);
+      timers.forEach((timer) => window.clearTimeout(timer));
+      observers.forEach((observer) => observer.disconnect());
+      document.body.style.overflow = "";
     };
   }, []);
 
-  function moveServices(direction: number) {
-    const element = track.current;
-    if (!element) return;
-    element.scrollBy({ left: direction * element.clientWidth * 0.78, behavior: "smooth" });
-  }
-
   return (
-    <div className="story-home" data-no-auto-reveal>
-      <section id="about" className="story-section">
-        <div className="story-wrap story-split">
-          <div className="story-photo story-frame">
-            <img src={fitout.url} alt="Frameless glass partitions in a modern Dubai office" />
-          </div>
-          <div className="story-split-copy">
-            <h2>Who we are</h2>
-            <p>
-              Glasser Technical Works LLC delivers premium architectural glass and aluminium solutions for luxury villas,
-              corporate offices, hotels, retail spaces, restaurants and commercial developments across Dubai and the UAE — since 2019.
-            </p>
-            <p>
-              Every project is custom-designed, precision-engineered and installed with exceptional craftsmanship, durability
-              and modern architectural excellence. Practical answers, measured on site — not theory.
-            </p>
-            <a className="story-button" href="#expertise">Our expertise</a>
-          </div>
-        </div>
-      </section>
-
-      <section id="process" className="story-section story-process">
-        <div className="story-wrap">
-          <h2>Working with us takes three steps</h2>
-          <p className="story-lead">No long proposals before anyone has spoken to you. Free site visit, measurement and quotation across the UAE.</p>
-          <div className="story-steps">
-            {steps.map((step) => (
-              <article className="story-step" key={step.number}>
-                <div className="story-step-number">{step.number}</div>
-                <h3>{step.title}</h3>
-                <p>{step.description}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="expertise" className="story-section story-expertise">
-        <div className="story-wrap">
-          <div className="story-section-head">
-            <div>
-              <h2>Our expertise</h2>
-              <p className="story-lead">Bespoke glass &amp; aluminium, end to end — from concept and engineering to delivery and installation.</p>
-            </div>
-            <div className="story-arrows">
-              <button type="button" onClick={() => moveServices(-1)} disabled={!canGoBack} aria-label="Previous services">
-                <ArrowLeft />
-              </button>
-              <button type="button" onClick={() => moveServices(1)} disabled={!canGoForward} aria-label="Next services">
-                <ArrowRight />
-              </button>
-            </div>
-          </div>
-          <div className="story-service-track no-scrollbar" ref={track}>
-            {services.map((service) => (
-              <Link to={service.to} className="story-service-card" key={service.title} aria-label={`Explore ${service.title}`}>
-                <img src={service.image.url} alt={service.title} loading="lazy" />
-                <div className="story-service-caption">
-                  <LayoutGrid aria-hidden="true" />
-                  <h3>{service.title}</h3>
-                  <p>{service.description}</p>
-                </div>
-              </Link>
-            ))}
-          </div>
-          <p className="story-drag-note">Drag, scroll or use the arrows — 8 services</p>
-        </div>
-      </section>
-
-      <section className="story-stats" aria-label="Company facts">
-        <div className="story-wrap story-stat-grid">
-          {stats.map(([value, label]) => (
-            <div className="story-stat" key={label}>
-              <strong>{value}</strong>
-              <span>{label}</span>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section id="projects" className="story-section story-projects">
-        <div className="story-wrap">
-          <Eyebrow>Client work · Across the UAE</Eyebrow>
-          <h2>Projects shaping the UAE skyline</h2>
-          <p className="story-lead">A curated selection of luxury villas, offices and hospitality landmarks where craftsmanship meets architecture.</p>
-          <div className="story-project-grid">
-            {projects.map((project) => (
-              <Link to={project.to} className="story-project-card" key={project.title}>
-                <img src={project.image.url} alt={project.title} loading="lazy" />
-                <span className="story-project-go" aria-hidden="true"><ArrowUpRight /></span>
-                <div className="story-project-caption">
-                  <small>{project.category}</small>
-                  <h3>{project.title}</h3>
-                </div>
-              </Link>
-            ))}
-          </div>
-          <div className="story-centred-link">
-            <Link to="/projects">View all projects <ArrowUpRight /></Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="story-section story-precision">
-        <div className="story-wrap story-split story-split-reverse">
-          <div className="story-split-copy">
-            <h2>Built on trust, finished with precision</h2>
-            <p>We use European-grade tempered and laminated safety glass, toughened to international standards and engineered for UAE climate conditions.</p>
-            <p>All installations are covered by warranty, with post-installation repair, replacement and maintenance. You will always know who is doing the work.</p>
-            <a className="story-button" href="#contact">Build with us</a>
-          </div>
-          <div className="story-photo story-frame">
-            <img src={workshop.url} alt="Glass fabrication workshop" loading="lazy" />
-          </div>
-        </div>
-      </section>
-
-      <section id="voices" className="story-section story-voices">
-        <div className="story-wrap">
-          <Eyebrow>Client voices</Eyebrow>
-          <h2>Trusted across the Emirates</h2>
-          <p className="story-lead">Villa owners, designers, architects and facility teams on working with Glasser.</p>
-        </div>
-        <div className="story-marquee">
-          <div className="story-review-track">
-            {[0, 1].map((copy) => (
-              <div className="story-review-set" key={copy} aria-hidden={copy === 1}>
-                {reviews.map((review) => (
-                  <article className="story-review" key={`${copy}-${review.name}`}>
-                    <div className="story-stars" aria-label="5 out of 5 stars">
-                      {Array.from({ length: 5 }).map((_, index) => <Star key={index} aria-hidden="true" />)}
-                    </div>
-                    <p>“{review.text}”</p>
-                    <strong>{review.name}</strong>
-                    <span>{review.role}</span>
-                  </article>
-                ))}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="faq" className="story-section story-faq">
-        <div className="story-wrap">
-          <div className="story-faq-heading">
-            <h2>Questions, answered.</h2>
-            <p className="story-lead">Everything you need to know before commissioning a glass or aluminium project in the UAE.</p>
-          </div>
-          <div className="story-faq-list">
-            {faqs.map((faq, index) => {
-              const open = openFaq === index;
-              const answerId = `story-faq-answer-${index}`;
-              return (
-                <div className="story-faq-item" key={faq.question}>
-                  <button type="button" aria-expanded={open} aria-controls={answerId} onClick={() => setOpenFaq(open ? null : index)}>
-                    <span>{faq.question}</span>
-                    <span className="story-faq-icon" aria-hidden="true">{open ? <Minus /> : <Plus />}</span>
-                  </button>
-                  <div id={answerId} className="story-faq-answer" hidden={!open}>
-                    <p>{faq.answer}</p>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" className="story-section story-contact">
-        <div className="story-wrap">
-          <Eyebrow>Start your project</Eyebrow>
-          <h2>Let&apos;s build something exceptional.</h2>
-          <p className="story-lead">Tell us about your space. We&apos;ll respond with a free consultation and bespoke quote within 24 hours.</p>
-          <div className="story-contact-grid">
-            <div className="story-contact-details">
-              <a href="tel:+971568400838" className="story-contact-card">
-                <Phone aria-hidden="true" />
-                <span><small>Call / WhatsApp</small>+971 56 840 0838</span>
-              </a>
-              <a href="mailto:sales@glasseruae.com" className="story-contact-card">
-                <Mail aria-hidden="true" />
-                <span><small>Email</small>sales@glasseruae.com</span>
-              </a>
-              <div className="story-contact-card">
-                <MapPin aria-hidden="true" />
-                <span><small>Address</small>Al Hilal Bldg, Al Nahda St, Al Qusais, Dubai, PO 235485, UAE</span>
-              </div>
-              <div className="story-contact-card">
-                <Clock aria-hidden="true" />
-                <span><small>Hours</small>Saturday – Thursday · 8:00 AM – 7:00 PM</span>
-              </div>
-            </div>
-            <EnquiryForm formType="main" />
-          </div>
-        </div>
-      </section>
-    </div>
+    <>
+      <div ref={rootRef} className="reference-home" data-no-auto-reveal>
+        <StaticHomepage />
+      </div>
+      {enquiryMount && createPortal(<EnquiryForm formType="main" />, enquiryMount)}
+      {footerMount && createPortal(<Footer />, footerMount)}
+    </>
   );
 }
