@@ -1,15 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
 import { Hero } from "@/components/site/Hero";
-import { About } from "@/components/site/About";
-import { Services } from "@/components/site/Services";
-import { Projects } from "@/components/site/Projects";
-import { Process } from "@/components/site/Process";
-import { WhyUs } from "@/components/site/WhyUs";
-import { Testimonials } from "@/components/site/Testimonials";
-import { FAQ } from "@/components/site/FAQ";
-import { CTA } from "@/components/site/CTA";
-import { ContactSection } from "@/components/site/ContactSection";
+import { HomepageStory } from "@/components/site/HomepageStory";
 import heroPoster from "@/assets/landing/glasser-hero-loop-poster.jpg.asset.json";
 
 const heroImage = heroPoster.url;
@@ -126,15 +118,7 @@ function Index() {
   return (
     <Layout>
       <Hero />
-      <About />
-      <Services />
-      <Projects />
-      <Process />
-      <WhyUs />
-      <Testimonials />
-      <FAQ />
-      <CTA />
-      <ContactSection />
+      <HomepageStory />
     </Layout>
   );
 }

@@ -1,3 +1,8 @@
+# Reference homepage import
+- [x] Record the pre-import backup at commit f72577f6662583d710cb7d5db7ec808f764e5902.
+- [x] Keep the existing video hero unchanged and import the reference homepage sections below it.
+- [x] Verify desktop/mobile layout, service/project links, FAQs, carousel controls and the saved enquiry handoff; remove temporary test enquiries.
+
 # Google Search Console setup
 - [x] Verify the published site's Google account access, add the verified property and submit its live same-origin sitemap; the existing live verification tag required no publication.
 
