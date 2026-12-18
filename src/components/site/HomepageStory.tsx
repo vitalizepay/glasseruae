@@ -12,8 +12,8 @@ import fitout from "@/assets/homepage-story/fitout.webp.asset.json";
 import aluminium from "@/assets/homepage-story/aluminium.jpg.asset.json";
 import uaeOpening from "@/assets/homepage-story/uae-skyscraper-opening.webp.asset.json";
 import uaeWorkshop from "@/assets/homepage-story/uae-workshop.webp.asset.json";
-import sunrise from "@/assets/homepage-story/uae-sunrise-steady.mp4.asset.json";
-import sunset from "@/assets/homepage-story/uae-sunset-steady.mp4.asset.json";
+import sunrise from "@/assets/homepage-story/uae-sunrise-locked.mp4.asset.json";
+import sunset from "@/assets/homepage-story/uae-sunset-locked.mp4.asset.json";
 import "./HomepageStory.css";
 
 const journey = [
