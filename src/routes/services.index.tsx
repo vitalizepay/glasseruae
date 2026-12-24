@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
 import { Services } from "@/components/site/Services";
 import { ServicesAccordion } from "@/components/site/ServicesAccordion";
@@ -33,6 +33,9 @@ export const Route = createFileRoute("/services/")({
         </h1>
         <Reveal as="p" className="mt-6 text-muted-foreground max-w-2xl mx-auto px-6 font-light" delay={0.3} y={40}>
           From bespoke partitions to full architectural facades — explore our complete range of services.
+        </Reveal>
+        <Reveal as="p" className="mt-4 text-muted-foreground max-w-2xl mx-auto px-6 font-light" delay={0.4} y={40}>
+          Planning a commercial interior? See our <Link to="/glass-solutions-interior-fit-out-dubai" className="text-navy underline underline-offset-4">glass and aluminium solutions for fit-out companies</Link>.
         </Reveal>
       </div>
       <Services />

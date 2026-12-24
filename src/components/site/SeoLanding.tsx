@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { Check, ArrowRight, MapPin, Star } from "lucide-react";
 import { Layout } from "@/components/site/Layout";
@@ -25,7 +26,7 @@ export interface SeoRelated {
 export interface SeoLandingProps {
   eyebrow: string;
   h1: string;
-  intro: string;
+  intro: ReactNode;
   crumbs: Crumb[];
   benefits: string[];
   process?: { step: string; detail: string }[];
@@ -37,6 +38,9 @@ export interface SeoLandingProps {
   defaultService?: string;
   defaultLocation?: string;
   gallery?: { src: string; alt: string }[];
+  primaryCtaLabel?: string;
+  whatsAppUrl?: string;
+  heroNote?: ReactNode;
 }
 
 export function SeoLanding(p: SeoLandingProps) {
@@ -49,10 +53,11 @@ export function SeoLanding(p: SeoLandingProps) {
           <h1 className="text-4xl md:text-6xl text-navy mt-4 font-light leading-tight">{p.h1}</h1>
           <p className="mt-6 text-lg text-muted-foreground leading-relaxed font-light max-w-3xl">{p.intro}</p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Button asChild size="lg"><a href="#project-enquiry">Request a quotation <ArrowRight size={14} /></a></Button>
+            <Button asChild size="lg"><a href="#project-enquiry">{p.primaryCtaLabel || "Request a quotation"} <ArrowRight size={14} /></a></Button>
             <Button asChild variant="outline" size="lg"><a href="tel:+971568400838">Call Glasser</a></Button>
-            <Button asChild variant="outline" size="lg"><a href={serviceWhatsAppUrl(p.defaultService || p.h1, p.defaultLocation || "UAE")} target="_blank" rel="noopener noreferrer">WhatsApp</a></Button>
+            <Button asChild variant="outline" size="lg"><a href={p.whatsAppUrl || serviceWhatsAppUrl(p.defaultService || p.h1, p.defaultLocation || "UAE")} target="_blank" rel="noopener noreferrer">WhatsApp</a></Button>
           </div>
+          {p.heroNote && <div className="mt-4 text-sm text-muted-foreground">{p.heroNote}</div>}
         </div>
       </section>
 
@@ -197,7 +202,7 @@ export function SeoLanding(p: SeoLandingProps) {
         </div>
       </section>
 
-      <StickyCTA />
+      <StickyCTA whatsAppUrl={p.whatsAppUrl} />
     </Layout>
   );
 }

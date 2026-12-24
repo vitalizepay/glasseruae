@@ -4,8 +4,9 @@ import { SERVICE_AREAS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 import officePhoto from "@/assets/projects/office-glass-partitions-corporate.jpg.asset.json";
 
-const T = "Glass Solutions for Interior Designers & Fit-Out Companies UAE | Glasser";
-const D = "Glass and aluminium package for interior designers and fit-out contractors in Dubai and across the UAE: partitions, doors, mirrors, shower glass and railings.";
+const T = "Glass Contractor for Interior Fit-Out Companies in Dubai | Glasser";
+const D = "Glass partitions, shower glass, mirrors and railings for Dubai fit-outs. Send drawings or a BOQ for an itemised quotation.";
+const FITOUT_WHATSAPP = "https://wa.me/971568400838?text=Hi%20Glasser%2C%20I%20have%20a%20fit-out%20project%20and%20would%20like%20a%20quotation.%20I%20can%20share%20drawings%20or%20a%20BOQ.";
 const URL = "https://www.glasseruae.com/glass-solutions-interior-fit-out-dubai";
 const FAQS = [
   { q: "Do you work as a subcontractor to fit-out companies?", a: "Yes. Glasser Technical Works LLC can price and deliver the glass and aluminium package within a wider fit-out. Agree the scope, interfaces and responsibilities with the main contractor before appointment." },
@@ -29,6 +30,9 @@ export const Route = createFileRoute("/glass-solutions-interior-fit-out-dubai")(
     intro="Glasser Technical Works LLC delivers the glass and aluminium package for interior fit-outs in Dubai and across the UAE. Send your drawings and specification to receive an itemised quotation, or speak to our team on WhatsApp."
     crumbs={crumbs}
     defaultService="Office Glass Partitions" defaultLocation="Dubai"
+    primaryCtaLabel="Send drawings or BOQ"
+    whatsAppUrl={FITOUT_WHATSAPP}
+    heroNote={<a href="mailto:sales@glasseruae.com?subject=Fit-out%20project%20quotation" className="text-navy underline underline-offset-4">Email drawings to sales@glasseruae.com</a>}
     benefits={["One contact for the full glass package", "Office partitions and meeting rooms", "Glass doors and coordinated hardware", "Back-painted glass and custom mirrors", "Shower enclosures for residential and hospitality", "Glass railings and balustrades", "Aluminium framing and finish selection", "Itemised quotations against your drawings"]}
     process={[{ step: "Send drawings", detail: "Plans, elevations, door schedule and finish references." }, { step: "Review", detail: "We check scope, interfaces and site constraints with your team." }, { step: "Quote", detail: "Itemised package with assumptions and exclusions." }, { step: "Deliver", detail: "Survey, approved shop details, fabrication and installation in your sequence." }]}
     sections={[

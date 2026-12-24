@@ -256,6 +256,9 @@ function ProjectsGrid() {
             to retail stores, restaurants, offices and hospitality spaces, each project showcases
             our commitment to precision, craftsmanship and premium architectural finishes.
           </p>
+          <p className="mt-4 text-muted-foreground font-light text-lg leading-relaxed">
+            Working on an interior fit-out? <Link to="/glass-solutions-interior-fit-out-dubai" className="text-navy underline underline-offset-4">See our glass and aluminium package for designers and fit-out contractors</Link>.
+          </p>
         </motion.div>
 
 

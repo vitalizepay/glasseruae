@@ -7,6 +7,7 @@ const links = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/services", label: "Services" },
+  { to: "/glass-solutions-interior-fit-out-dubai", label: "For Fit-Out Companies" },
   { to: "/glass-services", label: "Glass Services" },
   { to: "/projects", label: "Projects" },
   { to: "/blog", label: "Blog" },
@@ -108,12 +109,12 @@ export function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-1">
+        <nav className="hidden xl:flex items-center gap-1">
           {links.map((l) => (
             <Link
               key={l.to}
               to={l.to}
-              className="px-4 py-2 text-sm font-medium text-navy/70 hover:text-navy transition-colors relative group"
+              className="px-2 2xl:px-4 py-2 text-sm font-medium text-navy/70 hover:text-navy transition-colors relative group whitespace-nowrap"
               activeProps={{ className: "text-navy" }}
               activeOptions={{ exact: true }}
             >
@@ -127,7 +128,7 @@ export function Navbar() {
           href="https://wa.me/971568400838?text=Hi%20Glasser%2C%20I%27d%20like%20a%20free%20quote."
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden lg:inline-flex items-center px-5 py-2.5 rounded-full bg-navy text-navy-foreground text-sm font-medium hover:bg-navy/90 transition"
+          className="hidden xl:inline-flex items-center px-5 py-2.5 rounded-full bg-navy text-navy-foreground text-sm font-medium hover:bg-navy/90 transition whitespace-nowrap"
         >
           Get Free Quote
         </a>
@@ -135,7 +136,7 @@ export function Navbar() {
         <button
           ref={triggerRef}
           onClick={() => setOpen(true)}
-          className="lg:hidden p-2 text-navy"
+          className="xl:hidden p-2 text-navy"
           aria-label="Open menu"
           aria-expanded={open}
           aria-controls="mobile-nav"
@@ -146,7 +147,7 @@ export function Navbar() {
 
       {/* Mobile fullscreen drawer */}
       <div
-        className={`lg:hidden fixed inset-0 z-[60] transition-opacity duration-300 ${
+        className={`xl:hidden fixed inset-0 z-[60] transition-opacity duration-300 ${
           open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
         aria-hidden={!open}

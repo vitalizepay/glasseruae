@@ -1,3 +1,8 @@
+# Fit-out company referral paths (unpublished)
+- [x] Add the compact homepage fit-out section and desktop/mobile navigation and footer links.
+- [x] Add contextual links from the six requested service, project and editorial pages.
+- [x] Update fit-out quotation actions, email line, metadata and llms.txt; verify desktop/mobile, 17 tests and clean build without publishing.
+
 # Business-detail update (unpublished)
 - [x] Update address, hours, business metadata, legal/contact details, llms.txt and footer social links without changing design.
 - [x] Verify homepage, contact, privacy, coverage, location, service and blog previews, JSON-LD, accessible social links, unchanged phone/email, llms.txt and mobile footer; clean build. Kept unpublished.

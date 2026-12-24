@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/office-glass-partition-dubai")({
   component: () => <SeoLanding
     eyebrow="Office interiors · Dubai / UAE"
     h1="Office glass partitions in Dubai"
-    intro="Plan a coordinated glass and aluminium package for your office fit-out. Glasser Technical Works LLC works with interior designers, fit-out contractors and office owners on glazed meeting rooms, private offices, reception partitions and associated doors. Share the layout, finishes and site requirements to start a project-specific quotation."
+    intro={<>Plan a coordinated glass and aluminium package for your office fit-out. Glasser Technical Works LLC works with interior designers, fit-out contractors and office owners on glazed meeting rooms, private offices, reception partitions and associated doors. Share the layout, finishes and site requirements to start a project-specific quotation. You can also <Link to="/glass-solutions-interior-fit-out-dubai" className="text-navy underline underline-offset-4">send drawings or a BOQ for an itemised fit-out quotation</Link>.</>}
     crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Office Glass Partitions Dubai" }]}
     defaultService="Office Glass Partitions" defaultLocation="Dubai"
     benefits={["Framed and frameless partition layouts", "Meeting-room and private-office glazing", "Glass doors and coordinated hardware", "Aluminium framing and finish selection", "Visual privacy and manifestation requirements", "Consultant-led acoustic specification", "Floor, ceiling and joinery coordination", "Itemised project enquiry and quotation"]}

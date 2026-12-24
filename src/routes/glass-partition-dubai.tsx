@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/glass-partition-dubai")({
       eyebrow="Service · Dubai"
       h1="Glass Partition Dubai"
       crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Glass Partition Dubai" }]}
-      intro="Glasser Technical Works is one of Dubai's most trusted specialists in frameless and framed glass partitions for offices, clinics, retail spaces and showrooms. Since 2019 we have delivered over 500 projects across the UAE — from small startup fit-outs in JVC to enterprise headquarters in DIFC and Business Bay."
+      intro={<>Glasser Technical Works is one of Dubai's most trusted specialists in frameless and framed glass partitions for offices, clinics, retail spaces and showrooms. Since 2019 we have delivered over 500 projects across the UAE — from small startup fit-outs in JVC to enterprise headquarters in DIFC and Business Bay. For a wider interior package, see our <Link to="/glass-solutions-interior-fit-out-dubai" className="text-navy underline underline-offset-4">glass solutions for interior designers and fit-out companies</Link>.</>}
       defaultService="Glass Partition Dubai"
       benefits={[
         "European-grade 10mm and 12mm tempered safety glass",

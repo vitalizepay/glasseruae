@@ -2349,3 +2349,33 @@ html:has(.reference-home) {
     padding-top: 56px;
   }
 }
+
+
+/* Compact trade route directly after the homepage introduction. */
+.reference-home .fitout-strip {
+  padding: 48px 0;
+  background: var(--navy);
+  color: #fff;
+}
+.reference-home .fitout-strip h2 {
+  color: #fff;
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+}
+.reference-home .fitout-strip .lead {
+  color: #c9c2b0;
+  max-width: 760px;
+}
+.reference-home .fitout-strip .cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+@media (max-width: 700px) {
+  .reference-home .fitout-strip {
+    padding: 36px 0;
+  }
+  .reference-home .fitout-strip .cta .btn {
+    justify-content: center;
+  }
+}

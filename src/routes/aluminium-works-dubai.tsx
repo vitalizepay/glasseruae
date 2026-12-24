@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
@@ -35,7 +35,7 @@ export const Route = createFileRoute("/aluminium-works-dubai")({
       eyebrow="Aluminium · Dubai"
       h1="Aluminium Works Dubai"
       crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Aluminium Works Dubai" }]}
-      intro="From thermally broken villa windows to large curtain-wall facades on commercial towers, Glasser delivers complete aluminium scope across Dubai and the wider UAE. We are a licensed specialist contractor with in-house fabrication, certified installers and direct supplier relationships with the region's leading aluminium systems."
+      intro={<>From thermally broken villa windows to large curtain-wall facades on commercial towers, Glasser delivers complete aluminium scope across Dubai and the wider UAE. We are a licensed specialist contractor with in-house fabrication, certified installers and direct supplier relationships with the region's leading aluminium systems. For a coordinated interior package, see our <Link to="/glass-solutions-interior-fit-out-dubai" className="text-navy underline underline-offset-4">glass and aluminium solutions for fit-out companies</Link>.</>}
       defaultService="Aluminium Works Dubai"
       benefits={[
         "Aluminium doors — sliding, swing, folding & pivot",

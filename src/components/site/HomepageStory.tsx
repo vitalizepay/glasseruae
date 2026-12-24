@@ -68,10 +68,11 @@ const markup = `
  <a class="big" href="#about"><i>02</i>Who we are</a>
  <a class="big" href="#process"><i>03</i>How we work</a>
  <a class="big" href="/services"><i>04</i>Our services</a>
- <a class="big" href="#projects"><i>05</i>Featured work</a>
- <a class="big" href="#voices"><i>06</i>Client voices</a>
- <a class="big" href="#faq"><i>07</i>FAQ</a>
- <a class="big" href="#contact"><i>08</i>Start your project</a>
+ <a class="big" href="/glass-solutions-interior-fit-out-dubai"><i>05</i>For Fit-Out Companies</a>
+ <a class="big" href="#projects"><i>06</i>Featured work</a>
+ <a class="big" href="#voices"><i>07</i>Client voices</a>
+ <a class="big" href="#faq"><i>08</i>FAQ</a>
+ <a class="big" href="#contact"><i>09</i>Start your project</a>
  <div class="mfoot"><a href="tel:+971568400838">+971 56 840 0838</a><a href="mailto:sales@glasseruae.com">sales@glasseruae.com</a><span>Al Qusais, Dubai, UAE</span></div>
 </div></nav>
 <main id="top">
@@ -96,6 +97,11 @@ const markup = `
 <section id="about"><div class="wrap split">
  <div class="ph clip"><img src="${fitout.url}" alt="Frameless glass partitions in a modern Dubai office" decoding="sync"></div>
  <div><h2 class="rv r">Who we are</h2><p class="rv r d1">Glasser Technical Works LLC delivers premium architectural glass and aluminium solutions for luxury villas, corporate offices, hotels, retail spaces, restaurants and commercial developments across Dubai and the UAE — since 2019.</p><p class="rv r d2">Every project is custom-designed, precision-engineered and installed with exceptional craftsmanship, durability and modern architectural excellence. Practical answers, measured on site — not theory.</p><a class="btn" href="/services">Explore our services</a></div>
+</div></section>
+<section id="fit-out" class="fitout-strip" aria-labelledby="fit-out-heading"><div class="wrap">
+ <p class="eyebrow rv">Trade enquiries · UAE</p><h2 id="fit-out-heading" class="rv d1">For interior designers &amp; fit-out companies</h2>
+ <p class="lead rv d2">One glass and aluminium package for your project. Send drawings or a BOQ for an itemised quotation.</p>
+ <div class="cta rv d2"><a class="btn" href="/glass-solutions-interior-fit-out-dubai">See fit-out solutions</a><a class="btn ghost" href="https://wa.me/971568400838?text=Hi%20Glasser%2C%20I%20have%20a%20fit-out%20project%20and%20would%20like%20a%20quotation.%20I%20can%20share%20drawings%20or%20a%20BOQ." target="_blank" rel="noopener">WhatsApp</a></div>
 </div></section>
 <section id="process" style="padding-top:20px;padding-bottom:24px"><div class="wrap">
  <h2 class="rv">Working with us takes three steps</h2><p class="lead rv d1">No long proposals before anyone has spoken to you. Free site visit, measurement and quotation across the UAE.</p>
