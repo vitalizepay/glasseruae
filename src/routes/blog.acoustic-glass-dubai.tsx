@@ -62,13 +62,12 @@ export const Route = createFileRoute("/blog/acoustic-glass-dubai")({
           "A professional site assessment helps determine the most suitable acoustic glazing solution for each project.",
         ] },
         { heading: "Why Choose Glasser Technical Works?", paragraphs: [
-          "Glasser Technical Works provides architectural glass and aluminium solutions for residential, commercial and specialised projects across Dubai and the UAE, including acoustic glass, [frameless glass partitions](/services/frameless-glass-partitions-dubai), office partitions, curved glass, shower enclosures, railings, façades, back-painted glass, mirrors and aluminium works.",
+          "Glasser Technical Works provides architectural glass and aluminium solutions for residential, commercial and specialised projects across Dubai and the UAE, including acoustic glass, [frameless glass partitions](/glass-partition-dubai), office partitions, curved glass, shower enclosures, railings, façades, back-painted glass, mirrors and aluminium works.",
           "Whether you are planning an office renovation, a residential upgrade or a commercial development, our team can help identify a suitable solution. Contact sales@glasseruae.com or WhatsApp +971 56 840 0838.",
         ] },
       ]}
       serviceLinks={[
         { to: "/office-glass-partition-dubai", label: "Office Glass Partition Dubai" },
-        { to: "/services/frameless-glass-partitions-dubai", label: "Frameless Glass Partitions" },
         { to: "/glass-partition-dubai", label: "Glass Partition Dubai" },
         { to: "/blog/acoustic-glass-partition-dubai", label: "Acoustic Glass Partitions" },
       ]}

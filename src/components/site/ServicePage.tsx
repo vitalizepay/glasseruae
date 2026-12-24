@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
 import { Check, ArrowRight } from "lucide-react";
@@ -18,7 +19,7 @@ export interface ServiceFAQ {
 export interface ServicePageProps {
   h1: string;
   eyebrow: string;
-  intro: string;
+  intro: ReactNode;
   featuresHeading: string;
   features: string[];
   related: RelatedService[];

@@ -40,7 +40,7 @@ export const Route = createFileRoute("/blog/shower-glass-installation-guide-duba
           heading: "Choose the Right Shower Glass Configuration",
           paragraphs: [
             "Dubai bathrooms typically fit one of four shower configurations: walk-in fixed screens, hinged enclosures, sliding-door enclosures and corner-entry enclosures. Walk-in fixed screens are the cleanest, most modern option and require no door — perfect for large villa bathrooms with a linear drain. Hinged enclosures suit small to mid-size bathrooms where you have swing clearance. Sliding doors are essential in compact apartment bathrooms where a swing door would collide with the vanity or WC.",
-            "Corner-entry enclosures are the space-saving solution for older Dubai apartments (Bur Dubai, Deira) where the bathroom footprint is tight. See our full [shower enclosures](/services/shower-enclosures-dubai) page for images of each configuration on live projects.",
+            "Corner-entry enclosures are the space-saving solution for older Dubai apartments (Bur Dubai, Deira) where the bathroom footprint is tight. See our full [shower enclosures](/shower-glass-dubai) page for images of each configuration on live projects.",
           ],
         },
         {
@@ -95,7 +95,6 @@ export const Route = createFileRoute("/blog/shower-glass-installation-guide-duba
         },
       ]}
       serviceLinks={[
-        { to: "/services/shower-enclosures-dubai", label: "Shower Enclosures" },
         { to: "/shower-glass-dubai", label: "Shower Glass Dubai" },
         { to: "/services/custom-mirrors-dubai", label: "Custom Mirrors" },
       ]}

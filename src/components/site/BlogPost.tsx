@@ -14,6 +14,10 @@ export interface BlogSection {
   lang?: string;
   dir?: "rtl" | "ltr";
   image?: { src: string; alt: string };
+  /** Comparison table shown after the paragraphs; the first column labels each row. */
+  table?: { caption: string; headers: string[]; rows: string[][] };
+  /** Numbered points shown after the paragraphs. */
+  steps?: { title: string; text: string }[];
 }
 
 
@@ -54,7 +58,14 @@ export function slugifyHeading(text: string): string {
 function readingTime(intro: string, sections: BlogSection[]): number {
   const words =
     intro.split(/\s+/).length +
-    sections.reduce((n, s) => n + s.paragraphs.join(" ").split(/\s+/).length, 0);
+    sections.reduce(
+      (n, s) =>
+        n +
+        [...s.paragraphs, ...(s.table?.rows.flat() ?? []), ...(s.steps?.map((t) => `${t.title} ${t.text}`) ?? [])]
+          .join(" ")
+          .split(/\s+/).length,
+      0,
+    );
   return Math.max(1, Math.round(words / 220));
 }
 
@@ -188,6 +199,46 @@ export function BlogPost({
                 {s.paragraphs.map((p, j) => (
                   <p key={j} className="text-muted-foreground font-light leading-relaxed mb-4">{renderParagraph(p)}</p>
                 ))}
+                {s.table && (
+                  <div className="my-6 overflow-x-auto rounded-2xl border border-border">
+                    <table className="w-full min-w-[560px] text-left text-sm">
+                      <caption className="sr-only">{s.table.caption}</caption>
+                      <thead className="bg-navy text-white">
+                        <tr>
+                          {s.table.headers.map((h) => (
+                            <th key={h} scope="col" className="px-4 py-3 font-medium">{h}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {s.table.rows.map((row) => (
+                          <tr key={row[0]} className="border-t border-border align-top odd:bg-surface">
+                            {row.map((cell, k) =>
+                              k === 0 ? (
+                                <th key={k} scope="row" className="px-4 py-3 font-medium text-navy">{cell}</th>
+                              ) : (
+                                <td key={k} className="px-4 py-3 font-light text-muted-foreground leading-relaxed">{renderParagraph(cell)}</td>
+                              ),
+                            )}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+                {s.steps && (
+                  <ol className="my-6 space-y-5">
+                    {s.steps.map((t, k) => (
+                      <li key={t.title} className="flex gap-4">
+                        <span aria-hidden="true" className="shrink-0 text-orange text-2xl font-light w-9">{String(k + 1).padStart(2, "0")}</span>
+                        <div className="min-w-0">
+                          <h3 className="text-navy font-medium">{k + 1}. {t.title}</h3>
+                          <p className="mt-1 text-muted-foreground font-light leading-relaxed">{renderParagraph(t.text)}</p>
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                )}
                 {s.image && (
                   <img
                     src={s.image.src}

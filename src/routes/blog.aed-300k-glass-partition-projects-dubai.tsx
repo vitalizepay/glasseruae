@@ -90,7 +90,7 @@ export const Route = createFileRoute("/blog/aed-300k-glass-partition-projects-du
         {
           heading: "Glass Partition Solutions for Premium Commercial Interiors",
           paragraphs: [
-            "Frameless glass partitions create the lightest visual result. Full-height panes, clear joints and restrained top-and-bottom channels suit receptions, collaboration areas and client-facing rooms where openness is the priority. They can include pivot or hinged glass doors and decorative manifestation. For projects seeking this architectural language, our [frameless glass partition Dubai](/services/frameless-glass-partitions-dubai) service covers survey, glass processing and installation as one coordinated package.",
+            "Frameless glass partitions create the lightest visual result. Full-height panes, clear joints and restrained top-and-bottom channels suit receptions, collaboration areas and client-facing rooms where openness is the priority. They can include pivot or hinged glass doors and decorative manifestation. For projects seeking this architectural language, our [frameless glass partition Dubai](/glass-partition-dubai) service covers survey, glass processing and installation as one coordinated package.",
             "Aluminium-framed glass partitions introduce strong vertical rhythm and practical system flexibility. Slim black, bronze or project-specific powder-coated profiles can align with doors, ceilings and furniture grids. Framed systems are especially useful where designers require repeatable modules, integrated solid doors, demountability or improved seals. The finish must be approved through samples because gloss level, texture and colour consistency remain highly visible across a large elevation.",
             "Double-glazed and acoustic glass partitions are designed for rooms where speech privacy matters. Two glass layers and an air cavity improve sound reduction, while acoustic laminated glass can target speech frequencies more effectively. Boardrooms, executive offices, healthcare consultation rooms and interview rooms often justify this specification. Performance depends on the complete assembly, including doors, head details and penetrations, rather than glass alone.",
             "Office glass walls and meeting-room enclosures preserve borrowed light deep into a floor plate. Executive office partitions may combine clear upper glazing with privacy bands or switchable glass. Conference rooms can incorporate wide door openings, integrated screens and writing surfaces. A coordinated [office glass partition Dubai](/office-glass-partition-dubai) package keeps these varied room types visually consistent while matching each area's operational needs.",
@@ -148,7 +148,6 @@ export const Route = createFileRoute("/blog/aed-300k-glass-partition-projects-du
       serviceLinks={[
         { to: "/glass-partition-dubai", label: "Glass Partition Dubai" },
         { to: "/office-glass-partition-dubai", label: "Office Glass Partitions" },
-        { to: "/services/frameless-glass-partitions-dubai", label: "Frameless Glass Partitions" },
         { to: "/glass-door-installation-dubai", label: "Glass Doors" },
         { to: "/aluminium-works-dubai", label: "Aluminium Works Dubai" },
         { to: "/aluminium-fabrication-dubai", label: "Aluminium Fabrication" },

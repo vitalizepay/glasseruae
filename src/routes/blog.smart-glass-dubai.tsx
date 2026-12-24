@@ -34,7 +34,7 @@ export const Route = createFileRoute("/blog/smart-glass-dubai")({
       h1={TITLE}
       image={image.url}
       imageAlt="Switchable smart glass boardroom partition in a premium Dubai office at dusk"
-      intro="Updated 22 July 2026. Smart glass — the switchable panel that flips from clear to frosted at the tap of a button — has moved from Dubai showroom novelty to a genuine specification choice for boardrooms, clinics, and premium villas. This guide covers what smart glass actually is, the two technologies competing for UAE projects, what it costs per square metre in 2026, and where it pays back over a standard [frameless glass partition](/services/frameless-glass-partitions-dubai)."
+      intro="Updated 22 July 2026. Smart glass — the switchable panel that flips from clear to frosted at the tap of a button — has moved from Dubai showroom novelty to a genuine specification choice for boardrooms, clinics, and premium villas. This guide covers what smart glass actually is, the two technologies competing for UAE projects, what it costs per square metre in 2026, and where it pays back over a standard [frameless glass partition](/glass-partition-dubai)."
       sections={[
         {
           heading: "What Smart Glass Actually Is",
@@ -106,7 +106,7 @@ export const Route = createFileRoute("/blog/smart-glass-dubai")({
         },
       ]}
       serviceLinks={[
-        { to: "/services/frameless-glass-partitions-dubai", label: "Frameless Glass Partitions" },
+        { to: "/glass-partition-dubai", label: "Frameless Glass Partitions" },
         { to: "/office-glass-partition-dubai", label: "Office Glass Partitions" },
         { to: "/glass-door-installation-dubai", label: "Glass Door Installation" },
         { to: "/aluminium-works-dubai", label: "Aluminium Works" },

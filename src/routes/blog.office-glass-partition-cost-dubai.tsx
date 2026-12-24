@@ -40,7 +40,7 @@ export const Route = createFileRoute("/blog/office-glass-partition-cost-dubai")(
           heading: "Office Glass Partition Cost Per Square Metre in Dubai",
           paragraphs: [
             "Dubai's office fit-out market has settled into fairly predictable per-square-metre rates in 2026. As a rule of thumb, framed aluminium partitions with 6mm glass sit at AED 280–380/sqm, single-glazed 10mm frameless at AED 350–450/sqm, 12mm frameless at AED 450–550/sqm, and full double-glazed acoustic systems at AED 650–850/sqm — all fully supplied and installed by a licensed contractor.",
-            "Those rates assume clear tempered glass with standard hardware, straight runs and reasonable access. Curved partitions, low-iron ultra-clear glass, printed or fluted glass, and complex ceiling-track integration all sit above the top end. See our [frameless glass partitions](/services/frameless-glass-partitions-dubai) service page for the full spec matrix.",
+            "Those rates assume clear tempered glass with standard hardware, straight runs and reasonable access. Curved partitions, low-iron ultra-clear glass, printed or fluted glass, and complex ceiling-track integration all sit above the top end. See our [frameless glass partitions](/glass-partition-dubai) service page for the full spec matrix.",
           ],
         },
         {
@@ -101,7 +101,7 @@ export const Route = createFileRoute("/blog/office-glass-partition-cost-dubai")(
       ]}
       serviceLinks={[
         { to: "/office-glass-partition-dubai", label: "Office Glass Partition Dubai" },
-        { to: "/services/frameless-glass-partitions-dubai", label: "Frameless Glass Partitions" },
+        { to: "/glass-partition-dubai", label: "Frameless Glass Partitions" },
         { to: "/glass-door-installation-dubai", label: "Glass Door Installation" },
       ]}
       related={[

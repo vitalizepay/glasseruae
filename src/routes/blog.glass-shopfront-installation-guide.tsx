@@ -77,7 +77,7 @@ export const Route = createFileRoute("/blog/glass-shopfront-installation-guide")
           heading: "Overnight Installation Windows",
           paragraphs: [
             "Mall handovers almost universally allocate a single overnight window (10 PM to 6 AM). Everything must be pre-fabricated at the workshop and delivered ready to fit. On-site time is used only for lifting, sealing and cleaning.",
-            "For flagship stores we integrate shopfront installation with [glass facades](/services/glass-facades-dubai) work above the storefront and [aluminium doors](/services/aluminium-doors-dubai) at the entrance. A single coordinated site visit is far cheaper than three separate trade attendances.",
+            "For flagship stores we integrate shopfront installation with [glass facades](/glass-facade-dubai) work above the storefront and [aluminium doors](/services/aluminium-doors-dubai) at the entrance. A single coordinated site visit is far cheaper than three separate trade attendances.",
           ],
         },
         {
@@ -91,7 +91,7 @@ export const Route = createFileRoute("/blog/glass-shopfront-installation-guide")
       serviceLinks={[
         { to: "/glass-shopfront-dubai", label: "Glass Shopfront Dubai" },
         { to: "/services/aluminium-doors-dubai", label: "Aluminium Doors" },
-        { to: "/services/glass-facades-dubai", label: "Glass Facades" },
+        { to: "/glass-facade-dubai", label: "Glass Facades" },
       ]}
       related={[
         { to: "/blog/aluminium-fabrication-services-dubai", label: "Aluminium Fabrication Services in Dubai" },

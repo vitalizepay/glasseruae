@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { ServicePage } from "@/components/site/ServicePage";
 import { relatedFor } from "@/lib/services";
 
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/services/aluminium-windows-dubai")({
     <ServicePage
       eyebrow="Service"
       h1="Aluminium Windows Dubai"
-      intro="Our thermal-break aluminium window systems are specifically engineered for the UAE climate — reducing heat transfer and energy costs while delivering the clean lines demanded by modern Dubai architecture. Glasser UAE installs across residential villas, commercial buildings and hospitality projects from Dubai to Abu Dhabi."
+      intro={<>Our thermal-break aluminium window systems are specifically engineered for the UAE climate — reducing heat transfer and energy costs while delivering the clean lines demanded by modern Dubai architecture. Glasser UAE installs across residential villas, commercial buildings and hospitality projects from Dubai to Abu Dhabi. Still comparing frame materials? Read our balanced guide to <Link to="/blog/aluminium-vs-upvc-windows-dubai" className="text-navy underline underline-offset-4">aluminium vs uPVC windows in Dubai</Link>.</>}
       featuresHeading="Why our windows perform"
       features={[
         "Thermal-break profiles reduce heat transfer and AC load",

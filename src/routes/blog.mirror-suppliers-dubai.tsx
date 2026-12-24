@@ -112,7 +112,7 @@ export const Route = createFileRoute("/blog/mirror-suppliers-dubai")({
       ]}
       serviceLinks={[
         { to: "/services/custom-mirrors-dubai", label: "Custom Mirrors" },
-        { to: "/services/shower-enclosures-dubai", label: "Shower Enclosures" },
+        { to: "/shower-glass-dubai", label: "Shower Enclosures" },
         { to: "/glass-services", label: "All Glass Services" },
       ]}
       related={[

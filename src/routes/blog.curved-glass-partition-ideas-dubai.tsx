@@ -33,7 +33,7 @@ export const Route = createFileRoute("/blog/curved-glass-partition-ideas-dubai")
       h1={TITLE}
       image={image.url}
       imageAlt="Curved glass partition design in a premium Dubai office reception"
-      intro="A flat [glass partition](/services/frameless-glass-partitions-dubai) does its job quietly. A curved one gets noticed — which is exactly why more offices, showrooms and hotel lobbies across Dubai are specifying them for the spaces visitors see first. If you're weighing whether a curved glass partition is worth the extra step over a standard flat one, here's where it actually earns its place, and what to check before you commit to a supplier."
+      intro="A flat [glass partition](/glass-partition-dubai) does its job quietly. A curved one gets noticed — which is exactly why more offices, showrooms and hotel lobbies across Dubai are specifying them for the spaces visitors see first. If you're weighing whether a curved glass partition is worth the extra step over a standard flat one, here's where it actually earns its place, and what to check before you commit to a supplier."
       sections={[
         {
           heading: "Why Businesses Choose Curved Over Flat",
@@ -77,7 +77,7 @@ export const Route = createFileRoute("/blog/curved-glass-partition-ideas-dubai")
         },
       ]}
       serviceLinks={[
-        { to: "/services/frameless-glass-partitions-dubai", label: "Frameless Glass Partitions" },
+        { to: "/glass-partition-dubai", label: "Frameless Glass Partitions" },
         { to: "/office-glass-partition-dubai", label: "Office Glass Partitions" },
         { to: "/aluminium-works-dubai", label: "Aluminium Works" },
         { to: "/services", label: "All Services" },

@@ -69,3 +69,9 @@
 - [x] Create one optimised looping architectural animation and matching poster.
 - [x] Remove manual video controls, retain automatic playback and reduced-motion fallback, and align homepage sharing image.
 - [x] Verify looping playback, enquiry links and desktop/mobile presentation.
+
+# Duplicate page merge and two blog articles (unpublished)
+- [x] Merge three retired service pages into the kept pages and serve 301 redirects.
+- [x] Update internal links, related links, advisor catalogue, sitemaps and llms.txt.
+- [x] Add aluminium vs uPVC and mirror-choice articles with listing, metadata and service-page links.
+- [ ] Publish after owner review.

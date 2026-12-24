@@ -11,6 +11,7 @@ const FAQS = [
   { q: "How much does shower glass cost in Dubai?", a: "A standard frameless walk-in shower enclosure in Dubai ranges from AED 1,800 to AED 4,500 depending on size, hardware finish and glass treatment." },
   { q: "What thickness glass do you use?", a: "We use 10mm tempered safety glass as standard. 12mm is available for very large panels or pivot doors." },
   { q: "How long does installation take?", a: "Typical residential shower glass installation is completed in a single visit, around 2–4 hours from arrival to handover." },
+  { q: "Do you install shower enclosures across all seven Emirates?", a: "Yes. We serve Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain." },
   { q: "Can you do nano-coating?", a: "Yes. Easy-clean nano coating is recommended for Dubai water hardness and is offered as a standard upgrade." },
 ];
 
@@ -46,6 +47,8 @@ export const Route = createFileRoute("/shower-glass-dubai")({
         "Same-day installation for most residential jobs",
         "Free site measurement in Dubai & Sharjah",
         "Workmanship warranty on every install",
+        "Corner-entry enclosures for square wet areas",
+        "Marine-grade corrosion-resistant hardware",
       ]}
       process={[
         { step: "Measure", detail: "Precise on-site template — typically 20 minutes." },
@@ -55,7 +58,7 @@ export const Route = createFileRoute("/shower-glass-dubai")({
       ]}
       sections={[
         { heading: "Types of Shower Glass We Install", paragraphs: [
-          "Walk-in fixed screens are the cleanest, most contemporary configuration — a single 10mm panel with optional return panel, no door required. Hinged shower doors swing outward (or in-and-out with double-action hinges) and suit small to mid-size enclosures. Frameless sliding shower doors run on top-mounted stainless steel tracks and are the preferred choice for tighter bathroom layouts where a swing door would foul the vanity.",
+          "Walk-in fixed screens are the cleanest, most contemporary configuration — a single 10mm panel with optional return panel, no door required. Hinged shower doors swing outward (or in-and-out with double-action hinges) and suit small to mid-size enclosures. Frameless sliding shower doors run on top-mounted stainless steel tracks and are the preferred choice for tighter bathroom layouts where a swing door would foul the vanity. Corner-entry enclosures suit square wet areas where the opening needs to sit at the corner.",
           "For master bedrooms and luxury villa bathrooms, we install full glass partition walls separating wet and dry zones — usually paired with rain heads, body jets and underfloor heating.",
         ] },
         { heading: "Glass & Hardware Specifications", paragraphs: [
@@ -76,7 +79,7 @@ export const Route = createFileRoute("/shower-glass-dubai")({
       areas={SERVICE_AREAS}
       relatedProjects={[...SEO_PROJECTS]}
       relatedServices={[
-        { to: "/services/shower-enclosures-dubai", label: "Shower Enclosures" },
+        { to: "/blog/shower-glass-installation-guide-dubai", label: "Guide: Shower Glass Installation in Dubai" },
         { to: "/services/custom-mirrors-dubai", label: "Custom Mirrors" },
         { to: "/glass-door-installation-dubai", label: "Glass Door Installation Dubai" },
       ]}

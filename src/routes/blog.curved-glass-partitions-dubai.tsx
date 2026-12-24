@@ -33,7 +33,7 @@ export const Route = createFileRoute("/blog/curved-glass-partitions-dubai")({
       h1={TITLE}
       image={image.url}
       imageAlt="Curved glass partition in a Dubai office interior"
-      intro="Flat glass partitions divide a room. Curved ones shape how people move through it. In Dubai's offices, showrooms and hospitality interiors, curved glass partitions have become one of the more requested upgrades over standard straight partitions — they soften sharp office layouts, guide foot traffic around reception and meeting areas, and read as a more considered, higher-end build without the cost of a full [glass partitions](/services/frameless-glass-partitions-dubai) overhaul."
+      intro="Flat glass partitions divide a room. Curved ones shape how people move through it. In Dubai's offices, showrooms and hospitality interiors, curved glass partitions have become one of the more requested upgrades over standard straight partitions — they soften sharp office layouts, guide foot traffic around reception and meeting areas, and read as a more considered, higher-end build without the cost of a full [glass partitions](/glass-partition-dubai) overhaul."
       sections={[
         {
           paragraphs: [
@@ -86,7 +86,7 @@ export const Route = createFileRoute("/blog/curved-glass-partitions-dubai")({
         },
       ]}
       serviceLinks={[
-        { to: "/services/frameless-glass-partitions-dubai", label: "Frameless Glass Partitions" },
+        { to: "/glass-partition-dubai", label: "Frameless Glass Partitions" },
         { to: "/office-glass-partition-dubai", label: "Office Glass Partitions" },
         { to: "/aluminium-works-dubai", label: "Aluminium Works" },
         { to: "/services", label: "All Services" },

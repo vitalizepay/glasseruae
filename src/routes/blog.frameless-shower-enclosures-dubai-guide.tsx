@@ -33,7 +33,7 @@ export const Route = createFileRoute("/blog/frameless-shower-enclosures-dubai-gu
       h1={TITLE}
       image={image}
       imageAlt="Frameless tempered glass shower enclosure in a Dubai bathroom"
-      intro="A [frameless shower enclosure in Dubai](/services/shower-enclosures-dubai) is one of the simplest ways to transform a bathroom from functional to genuinely luxurious. Whether you are renovating a Dubai villa, upgrading an apartment in Downtown, or fitting out a hotel, this guide covers everything you need to know before ordering."
+      intro="A [frameless shower enclosure in Dubai](/shower-glass-dubai) is one of the simplest ways to transform a bathroom from functional to genuinely luxurious. Whether you are renovating a Dubai villa, upgrading an apartment in Downtown, or fitting out a hotel, this guide covers everything you need to know before ordering."
       sections={[
         { heading: "What Is a Frameless Shower Enclosure?", paragraphs: ["A frameless shower enclosure uses thick tempered glass panels — typically 8mm or 10mm — mounted with minimal hardware and no visible aluminium frame. The result is a clean, open, hotel-style shower that makes any bathroom feel larger and more premium."] },
         { heading: "Types of Frameless Shower Enclosures Available in Dubai", paragraphs: ["Walk-in shower screens are ideal for larger bathrooms with a wet-room style layout. Hinged door enclosures suit standard alcove showers and open outward for easy access. Sliding door enclosures are perfect for compact bathrooms where a swinging door is not practical. Corner entry enclosures use two glass panels meeting at 90 degrees — ideal for square or rectangular shower trays."] },
@@ -43,7 +43,6 @@ export const Route = createFileRoute("/blog/frameless-shower-enclosures-dubai-gu
         { heading: "Maintenance Tips for Dubai's Climate", paragraphs: ["Dubai's hard water causes limescale buildup on glass faster than in most cities. We recommend a daily squeegee after showering, a weekly wipe with a diluted white vinegar solution, and a monthly application of a glass sealant product. This keeps your shower enclosure looking showroom-fresh for years."] },
       ]}
       serviceLinks={[
-        { to: "/services/shower-enclosures-dubai", label: "Shower Enclosures" },
         { to: "/shower-glass-dubai", label: "Shower Glass Dubai" },
         { to: "/services/custom-mirrors-dubai", label: "Custom Mirrors" },
       ]}

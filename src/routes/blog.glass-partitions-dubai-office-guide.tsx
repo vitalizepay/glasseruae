@@ -37,7 +37,7 @@ export const Route = createFileRoute("/blog/glass-partitions-dubai-office-guide"
         {
           heading: "What Are Frameless Glass Partitions?",
           paragraphs: [
-            "[Frameless glass partitions](/services/frameless-glass-partitions-dubai) are floor-to-ceiling panels of tempered safety glass installed without visible aluminium framing. The result is a completely seamless, transparent wall that divides a space without closing it off.",
+            "[Frameless glass partitions](/glass-partition-dubai) are floor-to-ceiling panels of tempered safety glass installed without visible aluminium framing. The result is a completely seamless, transparent wall that divides a space without closing it off.",
             "They are the most popular choice for Dubai offices because they maximise natural light, create private meeting rooms without a closed feel, look premium in client-facing environments like DIFC and Business Bay, and are easy to reconfigure if your office layout changes.",
           ],
         },
@@ -73,7 +73,7 @@ export const Route = createFileRoute("/blog/glass-partitions-dubai-office-guide"
         },
       ]}
       serviceLinks={[
-        { to: "/services/frameless-glass-partitions-dubai", label: "Frameless Glass Partitions" },
+        { to: "/glass-partition-dubai", label: "Frameless Glass Partitions" },
         { to: "/office-glass-partition-dubai", label: "Office Glass Partition Dubai" },
         { to: "/glass-door-installation-dubai", label: "Glass Door Installation" },
       ]}

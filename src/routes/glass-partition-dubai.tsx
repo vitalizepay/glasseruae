@@ -13,6 +13,8 @@ const FAQS = [
   { q: "Are your glass partitions DCD compliant?", a: "Yes. We use tempered safety glass that meets UAE Civil Defence and Dubai Municipality requirements for commercial spaces." },
   { q: "Can the partitions be moved later?", a: "Demountable frameless systems can be fully disassembled and reconfigured, ideal for growing teams or short-term fit-outs." },
   { q: "Do you offer a warranty?", a: "Every installation is covered by a workmanship warranty plus the manufacturer's hardware warranty." },
+  { q: "Are frameless glass partitions safe?", a: "Yes. All our partitions use toughened tempered safety glass meeting international safety standards." },
+  { q: "Can I get glass partitions installed in my Dubai villa?", a: "Absolutely. We install in villas, apartments, home offices and residential spaces across all seven Emirates." },
   { q: "Which areas of Dubai do you cover?", a: "We install across all Dubai districts including DIFC, Business Bay, Dubai Marina, JLT, Al Qusais, Deira, Bur Dubai, JVC and Dubai South." },
 ];
 
@@ -48,6 +50,8 @@ export const Route = createFileRoute("/glass-partition-dubai")({
         "Free site survey and detailed quotation within 24 hours",
         "Workmanship warranty on every project",
         "In-house fabrication — no third-party delays",
+        "Custom dimensions and layouts for offices, villas and apartments",
+        "Minimalist hardware in brushed steel, black or brass",
       ]}
       process={[
         { step: "Survey", detail: "Free on-site measurement & layout consultation anywhere in Dubai." },
@@ -83,7 +87,7 @@ export const Route = createFileRoute("/glass-partition-dubai")({
       relatedServices={[
         { to: "/office-glass-partition-dubai", label: "Office Glass Partition Dubai" },
         { to: "/glass-door-installation-dubai", label: "Glass Door Installation Dubai" },
-        { to: "/services/frameless-glass-partitions-dubai", label: "Frameless Glass Partitions" },
+        { to: "/blog/glass-partitions-dubai-office-guide", label: "Guide: How to Choose the Right Glass Partition for Your Dubai Office" },
       ]}
     />
   ),

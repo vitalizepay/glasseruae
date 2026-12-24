@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { ServicePage } from "@/components/site/ServicePage";
 import { relatedFor } from "@/lib/services";
 
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/services/custom-mirrors-dubai")({
     <ServicePage
       eyebrow="Service"
       h1="Custom Mirrors Dubai"
-      intro="A precision-cut, perfectly installed custom mirror elevates any space — from hotel lobbies and luxury retail to private villas. Glasser UAE manufactures and installs bespoke mirrors across Dubai and the UAE, working to your exact dimensions, edge finish and mounting requirements."
+      intro={<>A precision-cut, perfectly installed custom mirror elevates any space — from hotel lobbies and luxury retail to private villas. Glasser UAE manufactures and installs bespoke mirrors across Dubai and the UAE, working to your exact dimensions, edge finish and mounting requirements. Not sure what you need yet? See <Link to="/blog/how-to-choose-a-mirror" className="text-navy underline underline-offset-4">how to choose a mirror for your home</Link>.</>}
       featuresHeading="Where our mirrors are installed"
       features={[
         "Hospitality — hotel lobbies, lifts and guest rooms",

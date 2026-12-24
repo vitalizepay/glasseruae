@@ -23,6 +23,9 @@ import { contractorsGuide } from "@/content/high-rise-contractors";
 import contractorsHero from "@/assets/blog/high-rise-glass-installation-dubai.webp";
 import { solutionsGuide } from "@/content/glass-aluminium-solutions";
 import { interiorGuide } from "@/content/interior-design-partners";
+import { windowsGuide } from "@/content/aluminium-vs-upvc-windows";
+import { mirrorTips } from "@/content/how-to-choose-a-mirror";
+import vanityMirror from "@/assets/marble-vanity-mirror.jpg.asset.json";
 
 
 const T = "Blog — Glass & Aluminium Insights from Dubai | Glasser UAE";
@@ -30,6 +33,8 @@ const D = "Trends, guides and design ideas for glass partitions, shower enclosur
 const URL = "https://www.glasseruae.com/blog";
 
 const POSTS = [
+  { slug: windowsGuide.slug, title: windowsGuide.title, img: aluminium, alt: windowsGuide.imageAlt, cat: "Comparison", to: "/blog/aluminium-vs-upvc-windows-dubai" as const, excerpt: windowsGuide.excerpt, date: windowsGuide.date },
+  { slug: mirrorTips.slug, title: mirrorTips.title, img: vanityMirror.url, alt: mirrorTips.imageAlt, cat: "Home", to: "/blog/how-to-choose-a-mirror" as const, excerpt: mirrorTips.excerpt, date: mirrorTips.date },
   { slug: interiorGuide.slug, title: interiorGuide.title, img: doorReference.url, alt: "Office glass enclosure used as an interior design reference", cat: "Interior Design", to: "/blog/glass-aluminium-interior-design-companies-dubai" as const, excerpt: interiorGuide.excerpt, date: interiorGuide.date },
   { slug: solutionsGuide.slug, title: solutionsGuide.title, img: pillar.url, alt: "Architectural reference of glass partitions and aluminium framing", cat: "Guide", to: "/blog/glass-and-aluminium-works-dubai" as const, excerpt: solutionsGuide.excerpt, date: solutionsGuide.modified },
   { slug: contractorsGuide.slug, title: contractorsGuide.title, img: contractorsHero, alt: "High-rise glass and aluminium installation in Dubai", cat: "Contractors", to: "/blog/high-rise-glass-aluminium-contractors-dubai" as const, excerpt: contractorsGuide.excerpt, date: contractorsGuide.date },

@@ -43,11 +43,11 @@ export function Footer() {
             <h4 className="text-sm font-semibold uppercase tracking-wider mb-4 text-orange">Services</h4>
             <ul className="space-y-2 text-sm text-white/70">
               {([
-                ["Glass Partitions", "/services/frameless-glass-partitions-dubai"],
-                ["Frameless Glass", "/services/frameless-glass-partitions-dubai"],
+                ["Glass Partitions", "/glass-partition-dubai"],
+                ["Frameless Glass", "/glass-partition-dubai"],
                 ["Aluminium Doors", "/services/aluminium-doors-dubai"],
                 ["Aluminium Windows", "/services/aluminium-windows-dubai"],
-                ["Shower Enclosures", "/services/shower-enclosures-dubai"],
+                ["Shower Enclosures", "/shower-glass-dubai"],
                 ["Custom Mirrors", "/services/custom-mirrors-dubai"],
               ] as const).map(([label, to]) => (
                 <li key={label}><Link to={to} className="hover:text-orange">{label}</Link></li>

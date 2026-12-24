@@ -55,6 +55,7 @@ import { Route as BlogAcousticGlassPartitionDubaiRouteImport } from './routes/bl
 import { Route as BlogAed200kCommercialGlassAluminiumProjectDubaiRouteImport } from './routes/blog.aed-200k-commercial-glass-aluminium-project-dubai'
 import { Route as BlogAed300kGlassPartitionProjectsDubaiRouteImport } from './routes/blog.aed-300k-glass-partition-projects-dubai'
 import { Route as BlogAluminiumFabricationServicesDubaiRouteImport } from './routes/blog.aluminium-fabrication-services-dubai'
+import { Route as BlogAluminiumVsUpvcWindowsDubaiRouteImport } from './routes/blog.aluminium-vs-upvc-windows-dubai'
 import { Route as BlogBackPaintedGlassDubaiRouteImport } from './routes/blog.back-painted-glass-dubai'
 import { Route as BlogBestGlassPartitionCompanyDubaiRouteImport } from './routes/blog.best-glass-partition-company-dubai'
 import { Route as BlogCurvedGlassDubaiRouteImport } from './routes/blog.curved-glass-dubai'
@@ -68,6 +69,7 @@ import { Route as BlogGlassPartitionsDubaiOfficeGuideRouteImport } from './route
 import { Route as BlogGlassShopfrontInstallationGuideRouteImport } from './routes/blog.glass-shopfront-installation-guide'
 import { Route as BlogHighRiseBuildingFacadeDubaiRouteImport } from './routes/blog.high-rise-building-facade-dubai'
 import { Route as BlogHighRiseGlassAluminiumContractorsDubaiRouteImport } from './routes/blog.high-rise-glass-aluminium-contractors-dubai'
+import { Route as BlogHowToChooseAMirrorRouteImport } from './routes/blog.how-to-choose-a-mirror'
 import { Route as BlogMirrorSuppliersDubaiRouteImport } from './routes/blog.mirror-suppliers-dubai'
 import { Route as BlogOfficeGlassPartitionCostDubaiRouteImport } from './routes/blog.office-glass-partition-cost-dubai'
 import { Route as BlogPremiumArchitecturalGlassSolutionsDubaiRouteImport } from './routes/blog.premium-architectural-glass-solutions-dubai'
@@ -332,6 +334,12 @@ const BlogAluminiumFabricationServicesDubaiRoute =
     path: '/aluminium-fabrication-services-dubai',
     getParentRoute: () => BlogRoute,
   } as any)
+const BlogAluminiumVsUpvcWindowsDubaiRoute =
+  BlogAluminiumVsUpvcWindowsDubaiRouteImport.update({
+    id: '/aluminium-vs-upvc-windows-dubai',
+    path: '/aluminium-vs-upvc-windows-dubai',
+    getParentRoute: () => BlogRoute,
+  } as any)
 const BlogBackPaintedGlassDubaiRoute =
   BlogBackPaintedGlassDubaiRouteImport.update({
     id: '/back-painted-glass-dubai',
@@ -408,6 +416,11 @@ const BlogHighRiseGlassAluminiumContractorsDubaiRoute =
     path: '/high-rise-glass-aluminium-contractors-dubai',
     getParentRoute: () => BlogRoute,
   } as any)
+const BlogHowToChooseAMirrorRoute = BlogHowToChooseAMirrorRouteImport.update({
+  id: '/how-to-choose-a-mirror',
+  path: '/how-to-choose-a-mirror',
+  getParentRoute: () => BlogRoute,
+} as any)
 const BlogMirrorSuppliersDubaiRoute =
   BlogMirrorSuppliersDubaiRouteImport.update({
     id: '/mirror-suppliers-dubai',
@@ -577,6 +590,7 @@ export interface FileRoutesByFullPath {
   '/blog/aed-200k-commercial-glass-aluminium-project-dubai': typeof BlogAed200kCommercialGlassAluminiumProjectDubaiRoute
   '/blog/aed-300k-glass-partition-projects-dubai': typeof BlogAed300kGlassPartitionProjectsDubaiRoute
   '/blog/aluminium-fabrication-services-dubai': typeof BlogAluminiumFabricationServicesDubaiRoute
+  '/blog/aluminium-vs-upvc-windows-dubai': typeof BlogAluminiumVsUpvcWindowsDubaiRoute
   '/blog/back-painted-glass-dubai': typeof BlogBackPaintedGlassDubaiRoute
   '/blog/best-glass-partition-company-dubai': typeof BlogBestGlassPartitionCompanyDubaiRoute
   '/blog/curved-glass-dubai': typeof BlogCurvedGlassDubaiRoute
@@ -590,6 +604,7 @@ export interface FileRoutesByFullPath {
   '/blog/glass-shopfront-installation-guide': typeof BlogGlassShopfrontInstallationGuideRoute
   '/blog/high-rise-building-facade-dubai': typeof BlogHighRiseBuildingFacadeDubaiRoute
   '/blog/high-rise-glass-aluminium-contractors-dubai': typeof BlogHighRiseGlassAluminiumContractorsDubaiRoute
+  '/blog/how-to-choose-a-mirror': typeof BlogHowToChooseAMirrorRoute
   '/blog/mirror-suppliers-dubai': typeof BlogMirrorSuppliersDubaiRoute
   '/blog/office-glass-partition-cost-dubai': typeof BlogOfficeGlassPartitionCostDubaiRoute
   '/blog/premium-architectural-glass-solutions-dubai': typeof BlogPremiumArchitecturalGlassSolutionsDubaiRoute
@@ -655,6 +670,7 @@ export interface FileRoutesByTo {
   '/blog/aed-200k-commercial-glass-aluminium-project-dubai': typeof BlogAed200kCommercialGlassAluminiumProjectDubaiRoute
   '/blog/aed-300k-glass-partition-projects-dubai': typeof BlogAed300kGlassPartitionProjectsDubaiRoute
   '/blog/aluminium-fabrication-services-dubai': typeof BlogAluminiumFabricationServicesDubaiRoute
+  '/blog/aluminium-vs-upvc-windows-dubai': typeof BlogAluminiumVsUpvcWindowsDubaiRoute
   '/blog/back-painted-glass-dubai': typeof BlogBackPaintedGlassDubaiRoute
   '/blog/best-glass-partition-company-dubai': typeof BlogBestGlassPartitionCompanyDubaiRoute
   '/blog/curved-glass-dubai': typeof BlogCurvedGlassDubaiRoute
@@ -668,6 +684,7 @@ export interface FileRoutesByTo {
   '/blog/glass-shopfront-installation-guide': typeof BlogGlassShopfrontInstallationGuideRoute
   '/blog/high-rise-building-facade-dubai': typeof BlogHighRiseBuildingFacadeDubaiRoute
   '/blog/high-rise-glass-aluminium-contractors-dubai': typeof BlogHighRiseGlassAluminiumContractorsDubaiRoute
+  '/blog/how-to-choose-a-mirror': typeof BlogHowToChooseAMirrorRoute
   '/blog/mirror-suppliers-dubai': typeof BlogMirrorSuppliersDubaiRoute
   '/blog/office-glass-partition-cost-dubai': typeof BlogOfficeGlassPartitionCostDubaiRoute
   '/blog/premium-architectural-glass-solutions-dubai': typeof BlogPremiumArchitecturalGlassSolutionsDubaiRoute
@@ -738,6 +755,7 @@ export interface FileRoutesById {
   '/blog/aed-200k-commercial-glass-aluminium-project-dubai': typeof BlogAed200kCommercialGlassAluminiumProjectDubaiRoute
   '/blog/aed-300k-glass-partition-projects-dubai': typeof BlogAed300kGlassPartitionProjectsDubaiRoute
   '/blog/aluminium-fabrication-services-dubai': typeof BlogAluminiumFabricationServicesDubaiRoute
+  '/blog/aluminium-vs-upvc-windows-dubai': typeof BlogAluminiumVsUpvcWindowsDubaiRoute
   '/blog/back-painted-glass-dubai': typeof BlogBackPaintedGlassDubaiRoute
   '/blog/best-glass-partition-company-dubai': typeof BlogBestGlassPartitionCompanyDubaiRoute
   '/blog/curved-glass-dubai': typeof BlogCurvedGlassDubaiRoute
@@ -751,6 +769,7 @@ export interface FileRoutesById {
   '/blog/glass-shopfront-installation-guide': typeof BlogGlassShopfrontInstallationGuideRoute
   '/blog/high-rise-building-facade-dubai': typeof BlogHighRiseBuildingFacadeDubaiRoute
   '/blog/high-rise-glass-aluminium-contractors-dubai': typeof BlogHighRiseGlassAluminiumContractorsDubaiRoute
+  '/blog/how-to-choose-a-mirror': typeof BlogHowToChooseAMirrorRoute
   '/blog/mirror-suppliers-dubai': typeof BlogMirrorSuppliersDubaiRoute
   '/blog/office-glass-partition-cost-dubai': typeof BlogOfficeGlassPartitionCostDubaiRoute
   '/blog/premium-architectural-glass-solutions-dubai': typeof BlogPremiumArchitecturalGlassSolutionsDubaiRoute
@@ -821,6 +840,7 @@ export interface FileRouteTypes {
     | '/blog/aed-200k-commercial-glass-aluminium-project-dubai'
     | '/blog/aed-300k-glass-partition-projects-dubai'
     | '/blog/aluminium-fabrication-services-dubai'
+    | '/blog/aluminium-vs-upvc-windows-dubai'
     | '/blog/back-painted-glass-dubai'
     | '/blog/best-glass-partition-company-dubai'
     | '/blog/curved-glass-dubai'
@@ -834,6 +854,7 @@ export interface FileRouteTypes {
     | '/blog/glass-shopfront-installation-guide'
     | '/blog/high-rise-building-facade-dubai'
     | '/blog/high-rise-glass-aluminium-contractors-dubai'
+    | '/blog/how-to-choose-a-mirror'
     | '/blog/mirror-suppliers-dubai'
     | '/blog/office-glass-partition-cost-dubai'
     | '/blog/premium-architectural-glass-solutions-dubai'
@@ -899,6 +920,7 @@ export interface FileRouteTypes {
     | '/blog/aed-200k-commercial-glass-aluminium-project-dubai'
     | '/blog/aed-300k-glass-partition-projects-dubai'
     | '/blog/aluminium-fabrication-services-dubai'
+    | '/blog/aluminium-vs-upvc-windows-dubai'
     | '/blog/back-painted-glass-dubai'
     | '/blog/best-glass-partition-company-dubai'
     | '/blog/curved-glass-dubai'
@@ -912,6 +934,7 @@ export interface FileRouteTypes {
     | '/blog/glass-shopfront-installation-guide'
     | '/blog/high-rise-building-facade-dubai'
     | '/blog/high-rise-glass-aluminium-contractors-dubai'
+    | '/blog/how-to-choose-a-mirror'
     | '/blog/mirror-suppliers-dubai'
     | '/blog/office-glass-partition-cost-dubai'
     | '/blog/premium-architectural-glass-solutions-dubai'
@@ -981,6 +1004,7 @@ export interface FileRouteTypes {
     | '/blog/aed-200k-commercial-glass-aluminium-project-dubai'
     | '/blog/aed-300k-glass-partition-projects-dubai'
     | '/blog/aluminium-fabrication-services-dubai'
+    | '/blog/aluminium-vs-upvc-windows-dubai'
     | '/blog/back-painted-glass-dubai'
     | '/blog/best-glass-partition-company-dubai'
     | '/blog/curved-glass-dubai'
@@ -994,6 +1018,7 @@ export interface FileRouteTypes {
     | '/blog/glass-shopfront-installation-guide'
     | '/blog/high-rise-building-facade-dubai'
     | '/blog/high-rise-glass-aluminium-contractors-dubai'
+    | '/blog/how-to-choose-a-mirror'
     | '/blog/mirror-suppliers-dubai'
     | '/blog/office-glass-partition-cost-dubai'
     | '/blog/premium-architectural-glass-solutions-dubai'
@@ -1384,6 +1409,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogAluminiumFabricationServicesDubaiRouteImport
       parentRoute: typeof BlogRoute
     }
+    '/blog/aluminium-vs-upvc-windows-dubai': {
+      id: '/blog/aluminium-vs-upvc-windows-dubai'
+      path: '/aluminium-vs-upvc-windows-dubai'
+      fullPath: '/blog/aluminium-vs-upvc-windows-dubai'
+      preLoaderRoute: typeof BlogAluminiumVsUpvcWindowsDubaiRouteImport
+      parentRoute: typeof BlogRoute
+    }
     '/blog/back-painted-glass-dubai': {
       id: '/blog/back-painted-glass-dubai'
       path: '/back-painted-glass-dubai'
@@ -1473,6 +1505,13 @@ declare module '@tanstack/react-router' {
       path: '/high-rise-glass-aluminium-contractors-dubai'
       fullPath: '/blog/high-rise-glass-aluminium-contractors-dubai'
       preLoaderRoute: typeof BlogHighRiseGlassAluminiumContractorsDubaiRouteImport
+      parentRoute: typeof BlogRoute
+    }
+    '/blog/how-to-choose-a-mirror': {
+      id: '/blog/how-to-choose-a-mirror'
+      path: '/how-to-choose-a-mirror'
+      fullPath: '/blog/how-to-choose-a-mirror'
+      preLoaderRoute: typeof BlogHowToChooseAMirrorRouteImport
       parentRoute: typeof BlogRoute
     }
     '/blog/mirror-suppliers-dubai': {
@@ -1642,6 +1681,7 @@ interface BlogRouteChildren {
   BlogAed200kCommercialGlassAluminiumProjectDubaiRoute: typeof BlogAed200kCommercialGlassAluminiumProjectDubaiRoute
   BlogAed300kGlassPartitionProjectsDubaiRoute: typeof BlogAed300kGlassPartitionProjectsDubaiRoute
   BlogAluminiumFabricationServicesDubaiRoute: typeof BlogAluminiumFabricationServicesDubaiRoute
+  BlogAluminiumVsUpvcWindowsDubaiRoute: typeof BlogAluminiumVsUpvcWindowsDubaiRoute
   BlogBackPaintedGlassDubaiRoute: typeof BlogBackPaintedGlassDubaiRoute
   BlogBestGlassPartitionCompanyDubaiRoute: typeof BlogBestGlassPartitionCompanyDubaiRoute
   BlogCurvedGlassDubaiRoute: typeof BlogCurvedGlassDubaiRoute
@@ -1655,6 +1695,7 @@ interface BlogRouteChildren {
   BlogGlassShopfrontInstallationGuideRoute: typeof BlogGlassShopfrontInstallationGuideRoute
   BlogHighRiseBuildingFacadeDubaiRoute: typeof BlogHighRiseBuildingFacadeDubaiRoute
   BlogHighRiseGlassAluminiumContractorsDubaiRoute: typeof BlogHighRiseGlassAluminiumContractorsDubaiRoute
+  BlogHowToChooseAMirrorRoute: typeof BlogHowToChooseAMirrorRoute
   BlogMirrorSuppliersDubaiRoute: typeof BlogMirrorSuppliersDubaiRoute
   BlogOfficeGlassPartitionCostDubaiRoute: typeof BlogOfficeGlassPartitionCostDubaiRoute
   BlogPremiumArchitecturalGlassSolutionsDubaiRoute: typeof BlogPremiumArchitecturalGlassSolutionsDubaiRoute
@@ -1673,6 +1714,7 @@ const BlogRouteChildren: BlogRouteChildren = {
     BlogAed300kGlassPartitionProjectsDubaiRoute,
   BlogAluminiumFabricationServicesDubaiRoute:
     BlogAluminiumFabricationServicesDubaiRoute,
+  BlogAluminiumVsUpvcWindowsDubaiRoute: BlogAluminiumVsUpvcWindowsDubaiRoute,
   BlogBackPaintedGlassDubaiRoute: BlogBackPaintedGlassDubaiRoute,
   BlogBestGlassPartitionCompanyDubaiRoute:
     BlogBestGlassPartitionCompanyDubaiRoute,
@@ -1693,6 +1735,7 @@ const BlogRouteChildren: BlogRouteChildren = {
   BlogHighRiseBuildingFacadeDubaiRoute: BlogHighRiseBuildingFacadeDubaiRoute,
   BlogHighRiseGlassAluminiumContractorsDubaiRoute:
     BlogHighRiseGlassAluminiumContractorsDubaiRoute,
+  BlogHowToChooseAMirrorRoute: BlogHowToChooseAMirrorRoute,
   BlogMirrorSuppliersDubaiRoute: BlogMirrorSuppliersDubaiRoute,
   BlogOfficeGlassPartitionCostDubaiRoute:
     BlogOfficeGlassPartitionCostDubaiRoute,
