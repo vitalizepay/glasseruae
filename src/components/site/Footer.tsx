@@ -24,7 +24,7 @@ export function Footer() {
               <a href="https://www.instagram.com/glassertechnical/" target="_blank" rel="noopener noreferrer" title="Glasser UAE on Instagram" className="w-9 h-9 rounded-full glass-dark flex items-center justify-center hover:bg-orange hover:text-orange-foreground transition" aria-label="Glasser UAE on Instagram (opens in a new tab)">
                 <Instagram size={16} aria-hidden="true" />
               </a>
-              <a href="https://www.linkedin.com/in/glasser-uae/" target="_blank" rel="noopener noreferrer" title="Glasser UAE on LinkedIn" className="w-9 h-9 rounded-full glass-dark flex items-center justify-center hover:bg-orange hover:text-orange-foreground transition" aria-label="Glasser UAE on LinkedIn">
+              <a href="https://www.linkedin.com/in/glasseruae/" target="_blank" rel="noopener noreferrer" title="Glasser UAE on LinkedIn" className="w-9 h-9 rounded-full glass-dark flex items-center justify-center hover:bg-orange hover:text-orange-foreground transition" aria-label="Glasser UAE on LinkedIn">
                 <Linkedin size={16} />
               </a>
             </div>

@@ -1,7 +1,7 @@
 export const BUSINESS_SAME_AS = [
   "https://www.facebook.com/p/Glasser-Technical-Works-100076601531868/",
   "https://www.instagram.com/glassertechnical/",
-  "https://www.linkedin.com/in/glasser-uae/",
+  "https://www.linkedin.com/in/glasseruae/",
 ];
 
 export const BUSINESS_OPENING_HOURS = [
