@@ -1,3 +1,24 @@
+export const BUSINESS_SAME_AS = [
+  "https://www.facebook.com/p/Glasser-Technical-Works-100076601531868/",
+  "https://www.instagram.com/glassertechnical/",
+  "https://www.linkedin.com/in/glasser-uae/",
+];
+
+export const BUSINESS_OPENING_HOURS = [
+  {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    opens: "09:00",
+    closes: "20:00",
+  },
+  {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Sunday"],
+    opens: "00:00",
+    closes: "00:00",
+  },
+];
+
 export const SERVICE_AREAS = [
   "Dubai",
   "Abu Dhabi",
@@ -59,9 +80,11 @@ export function serviceJsonLd(name: string, url: string, description: string) {
       name: "Glasser Technical Works LLC",
       url: "https://www.glasseruae.com",
       telephone: "+971568400838",
+      sameAs: BUSINESS_SAME_AS,
+      openingHoursSpecification: BUSINESS_OPENING_HOURS,
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Al Hilal Bldg, Al Nahda Street, Al Qusais",
+        streetAddress: "Al Qusais Industrial Area 3",
         addressLocality: "Dubai",
         addressCountry: "AE",
       },

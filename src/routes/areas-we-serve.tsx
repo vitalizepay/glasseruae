@@ -3,7 +3,7 @@ import { Layout } from "@/components/site/Layout";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 import { StickyCTA } from "@/components/site/StickyCTA";
 import { QuoteForm } from "@/components/site/QuoteForm";
-import { SEO_LOCATIONS } from "@/lib/seo";
+import { SEO_LOCATIONS, BUSINESS_OPENING_HOURS, BUSINESS_SAME_AS } from "@/lib/seo";
 import { MapPin, ArrowRight } from "lucide-react";
 
 const T = "Areas We Serve | Glass & Aluminium Across the UAE | Glasser UAE";
@@ -33,7 +33,9 @@ export const Route = createFileRoute("/areas-we-serve")({
         "@context": "https://schema.org", "@type": "LocalBusiness",
         name: "Glasser Technical Works LLC", url: "https://www.glasseruae.com",
         telephone: "+971568400838",
-        address: { "@type": "PostalAddress", streetAddress: "Al Hilal Bldg, Al Nahda Street, Al Qusais", addressLocality: "Dubai", addressCountry: "AE" },
+        address: { "@type": "PostalAddress", streetAddress: "Al Qusais Industrial Area 3", addressLocality: "Dubai", addressCountry: "AE" },
+        sameAs: BUSINESS_SAME_AS,
+        openingHoursSpecification: BUSINESS_OPENING_HOURS,
         areaServed: ZONES.flatMap((z) => [z.city, ...z.areas]),
       }) },
     ],

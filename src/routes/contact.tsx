@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
 import { ContactSection } from "@/components/site/ContactSection";
+import { BUSINESS_OPENING_HOURS, BUSINESS_SAME_AS } from "@/lib/seo";
 
 const T = "Contact Glasser UAE — Free Glass & Aluminium Quote";
 const D = "Call +971 56 840 0838 or email sales@glasseruae.com. Free site survey and quote for glass partitions, shower enclosures, aluminium doors & windows in the UAE.";
@@ -29,17 +30,13 @@ export const Route = createFileRoute("/contact")({
           url: "https://www.glasseruae.com/contact",
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Al Hilal Bldg, Al Nahda St, Al Qusais",
+            streetAddress: "Al Qusais Industrial Area 3",
             addressLocality: "Dubai",
-            postalCode: "235485",
             addressCountry: "AE",
           },
           areaServed: ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "UAE"],
-          openingHoursSpecification: [{
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],
-            opens: "08:00", closes: "19:00",
-          }],
+          sameAs: BUSINESS_SAME_AS,
+          openingHoursSpecification: BUSINESS_OPENING_HOURS,
         }),
       },
     ],

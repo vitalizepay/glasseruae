@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
 import { HomepageStory } from "@/components/site/HomepageStory";
+import { BUSINESS_OPENING_HOURS, BUSINESS_SAME_AS } from "@/lib/seo";
 import uaeOpening from "@/assets/homepage-story/uae-skyscraper-opening.webp.asset.json";
 
 const heroImage = uaeOpening.url;
@@ -51,22 +52,12 @@ export const Route = createFileRoute("/")({
           foundingDate: "2019",
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Al Hilal Bldg, Al Nahda Street, Al Qusais",
+            streetAddress: "Al Qusais Industrial Area 3",
             addressLocality: "Dubai",
             addressCountry: "AE",
-            postalCode: "235485",
           },
-          geo: {
-            "@type": "GeoCoordinates",
-            latitude: 25.2816,
-            longitude: 55.3714,
-          },
-          openingHoursSpecification: [{
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],
-            opens: "08:00",
-            closes: "19:00",
-          }],
+          sameAs: BUSINESS_SAME_AS,
+          openingHoursSpecification: BUSINESS_OPENING_HOURS,
           areaServed: ["Dubai","Abu Dhabi","Sharjah","Ajman","Ras Al Khaimah","Fujairah","Umm Al Quwain"],
           hasOfferCatalog: {
             "@type": "OfferCatalog",

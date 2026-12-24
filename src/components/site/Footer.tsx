@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Phone, Mail, MapPin, Linkedin } from "lucide-react";
+import { Phone, Mail, MapPin, Linkedin, Facebook, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { openCookieSettings } from "@/components/site/CookieConsent";
 import logo from "@/assets/glasser-logo.png";
@@ -18,6 +18,12 @@ export function Footer() {
               Glass and aluminium solutions for UAE commercial and residential projects.
             </p>
             <div className="flex gap-3 mt-5">
+              <a href="https://www.facebook.com/p/Glasser-Technical-Works-100076601531868/" target="_blank" rel="noopener noreferrer" title="Glasser UAE on Facebook" className="w-9 h-9 rounded-full glass-dark flex items-center justify-center hover:bg-orange hover:text-orange-foreground transition" aria-label="Glasser UAE on Facebook (opens in a new tab)">
+                <Facebook size={16} aria-hidden="true" />
+              </a>
+              <a href="https://www.instagram.com/glassertechnical/" target="_blank" rel="noopener noreferrer" title="Glasser UAE on Instagram" className="w-9 h-9 rounded-full glass-dark flex items-center justify-center hover:bg-orange hover:text-orange-foreground transition" aria-label="Glasser UAE on Instagram (opens in a new tab)">
+                <Instagram size={16} aria-hidden="true" />
+              </a>
               <a href="https://www.linkedin.com/in/glasser-uae/" target="_blank" rel="noopener noreferrer" title="Glasser UAE on LinkedIn" className="w-9 h-9 rounded-full glass-dark flex items-center justify-center hover:bg-orange hover:text-orange-foreground transition" aria-label="Glasser UAE on LinkedIn">
                 <Linkedin size={16} />
               </a>
@@ -54,7 +60,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-white/70">
               <li className="flex gap-3"><Phone size={16} className="text-orange shrink-0 mt-0.5" /><a href="tel:+971568400838">+971 56 840 0838</a></li>
               <li className="flex gap-3"><Mail size={16} className="text-orange shrink-0 mt-0.5" /><a href="mailto:sales@glasseruae.com">sales@glasseruae.com</a></li>
-              <li className="flex gap-3"><MapPin size={16} className="text-orange shrink-0 mt-0.5" /><span>Al Hilal Bldg, Al Nahda St, Al Qusais, Dubai, PO 235485, UAE</span></li>
+              <li className="flex gap-3"><MapPin size={16} className="text-orange shrink-0 mt-0.5" /><span>Al Qusais Industrial Area 3, Dubai, United Arab Emirates</span></li>
             </ul>
           </div>
         </div>

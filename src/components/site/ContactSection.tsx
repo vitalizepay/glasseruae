@@ -20,10 +20,10 @@ export function ContactSection() {
             className="lg:col-span-2 space-y-8"
           >
             {[
-              { icon: MapPin, title: "Address", text: "Al Hilal Bldg, Al Nahda St, Al Qusais, Dubai, PO 235485, UAE" },
+              { icon: MapPin, title: "Address", text: "Al Qusais Industrial Area 3, Dubai, United Arab Emirates" },
               { icon: Phone, title: "Phone", text: "+971 56 840 0838", href: "tel:+971568400838" },
               { icon: Mail, title: "Email", text: "sales@glasseruae.com", href: "mailto:sales@glasseruae.com" },
-              { icon: Clock, title: "Hours", text: "Saturday – Thursday · 8:00 AM – 7:00 PM" },
+              { icon: Clock, title: "Hours", text: "Monday – Saturday · 09:00–20:00 · Sunday closed" },
             ].map((c) => (
               <div key={c.title} className="flex gap-4 pb-8 border-b border-border last:border-b-0">
                 <div className="w-11 h-11 rounded-full bg-stone flex items-center justify-center text-navy shrink-0">
@@ -43,7 +43,7 @@ export function ContactSection() {
             <div className="rounded-2xl overflow-hidden border border-border">
               <iframe
                 title="Glasser UAE Location"
-                src="https://maps.google.com/maps?q=Al+Nahda+Al+Qusais+Dubai&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                src="https://maps.google.com/maps?q=Al+Qusais+Industrial+Area+3+Dubai+United+Arab+Emirates&t=&z=13&ie=UTF8&iwloc=&output=embed"
                 className="w-full h-56"
                 loading="lazy"
               />

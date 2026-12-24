@@ -1,3 +1,7 @@
+# Business-detail update (unpublished)
+- [x] Update address, hours, business metadata, legal/contact details, llms.txt and footer social links without changing design.
+- [x] Verify homepage, contact, privacy, coverage, location, service and blog previews, JSON-LD, accessible social links, unchanged phone/email, llms.txt and mobile footer; clean build. Kept unpublished.
+
 # Homepage video and section refinement
 - [x] Change the top-right quote label; verify stabilized HD playback, four overlapping transitions without poster flashes on desktop/mobile, offscreen pause, reduced motion, 17 tests and clean build.
 - [x] Lock the buildings in both opening videos (measured 0 px movement), slow the sky and make each clip loop back to its first frame.
