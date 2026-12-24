@@ -111,7 +111,7 @@ const ALU = [
 
 const WHY = [
   { t: "Licensed & Insured", d: "Fully licensed contractor across all UAE Emirates" },
-  { t: "500+ Projects", d: "Residential, commercial and hospitality glass installations" },
+  { t: "Major Project Experience", d: "Residential, commercial and hospitality glass installations" },
   { t: "Free Site Visit", d: "Complimentary survey and quotation across Dubai & UAE" },
   { t: "Precision Engineering", d: "Structural glass designed to UAE building standards" },
   { t: "Premium Materials", d: "Tempered, laminated, tinted and acoustic glass options" },
@@ -292,7 +292,7 @@ function GlassServicesPage() {
                 </p>
                 <div className="mt-8 flex flex-wrap gap-3">
                   <span className="px-5 py-2 rounded-full text-sm font-medium" style={{ background: NAVY, color: "#fff" }}>
-                    500+ Projects Completed
+                    180+ major projects in the last 5 years
                   </span>
                   <span className="px-5 py-2 rounded-full text-sm font-medium border" style={{ borderColor: NAVY, color: NAVY, background: "rgba(255,255,255,0.5)", backdropFilter: "blur(8px)" }}>
                     Licensed UAE Contractor

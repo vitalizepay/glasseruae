@@ -100,7 +100,7 @@ export const Route = createFileRoute("/blog/smart-glass-dubai")({
         {
           heading: "Why Choose Glasser for Smart Glass in Dubai",
           paragraphs: [
-            "We've fabricated and installed switchable glass on office, clinic, retail and residential projects across Dubai, Abu Dhabi and Sharjah since 2021. Every install ships with a signed warranty covering both the film and the framing, and we integrate with the [aluminium works](/aluminium-works-dubai) and [glass door installations](/glass-door-installation-dubai) already in scope so you deal with one contractor, not three.",
+            "We've fabricated and installed switchable glass on office, clinic, retail and residential projects across Dubai, Abu Dhabi and Sharjah since 2019. Every install ships with a signed warranty covering both the film and the framing, and we integrate with the [aluminium works](/aluminium-works-dubai) and [glass door installations](/glass-door-installation-dubai) already in scope so you deal with one contractor, not three.",
             "For a fixed quote, share your floor plan on WhatsApp or email — we'll respond within 24 hours with panel sizes, film spec, controller options and an itemised quotation.",
           ],
         },

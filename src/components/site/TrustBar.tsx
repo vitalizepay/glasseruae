@@ -2,8 +2,8 @@ import { motion, useInView, useMotionValue, useTransform, animate } from "framer
 import { useEffect, useRef } from "react";
 
 const STATS = [
-  { value: 7, suffix: "+", label: "Years Experience" },
-  { value: 500, suffix: "+", label: "Projects Completed" },
+  { value: 2019, suffix: "", label: "Operating Since", staticValue: true },
+  { value: 180, suffix: "+", label: "Major Projects in the Last 5 Years" },
   { value: 7, suffix: "", label: "Emirates Covered" },
   { value: 98, suffix: "%", label: "Client Satisfaction" },
 ];
@@ -37,7 +37,7 @@ export function TrustBar() {
           {STATS.map((s) => (
             <div key={s.label} className="text-center md:border-l md:first:border-l-0 md:border-border">
               <div className="text-4xl md:text-5xl font-display text-navy font-light">
-                <Counter to={s.value} suffix={s.suffix} />
+                {s.staticValue ? s.value : <Counter to={s.value} suffix={s.suffix} />}
               </div>
               <div className="mt-2 text-xs uppercase tracking-[0.22em] text-muted-foreground">{s.label}</div>
             </div>

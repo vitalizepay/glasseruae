@@ -307,8 +307,7 @@ export function BlogPost({
               <p className="text-white font-medium mb-1">About the author</p>
               <p>
                 Written by the Glasser Technical Works team — a licensed Dubai glass and aluminium
-                contractor operating from Al Qusais since 2019, with 500+ delivered projects across
-                the UAE. Reach us on{" "}
+                contractor operating from Al Qusais since 2019. Reach us on{" "}
                 <a href="tel:+971568400838" className="underline decoration-orange/60 hover:text-orange">+971 56 840 0838</a>{" "}
                 or <a href="mailto:sales@glasseruae.com" className="underline decoration-orange/60 hover:text-orange">sales@glasseruae.com</a>.
               </p>

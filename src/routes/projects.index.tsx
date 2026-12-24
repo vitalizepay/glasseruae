@@ -44,7 +44,7 @@ import dubaiHillsVilla from "@/assets/projects/dubai-hills-villa.jpg.asset.json"
 const TEAL = "#3fd0c9";
 
 const T = "Completed Glass Projects in Dubai | Glasser Technical Works";
-const D = "Browse 500+ completed glass partition, mirror, shower glass, ACP cladding and luxury villa projects across Dubai and the UAE by Glasser Technical Works.";
+const D = "Explore our glass and aluminium portfolio across Dubai and the UAE, with 180+ major projects in the last 5 years.";
 const URL = "https://www.glasseruae.com/projects";
 
 const IMAGES = [staircase, partition, shower, mirror, railing, tower];
@@ -251,8 +251,8 @@ function ProjectsGrid() {
             Featured Projects
           </h1>
           <p className="mt-6 text-muted-foreground font-light text-lg leading-relaxed">
-            Explore 32 featured projects from our portfolio of over 500 successfully completed
-            Glass &amp; Aluminium projects across the UAE. From luxury villas and commercial towers
+            Explore 32 featured projects from our portfolio of 180+ major glass and aluminium
+            projects completed in the last 5 years across the UAE. From luxury villas and commercial towers
             to retail stores, restaurants, offices and hospitality spaces, each project showcases
             our commitment to precision, craftsmanship and premium architectural finishes.
           </p>
@@ -314,8 +314,7 @@ function CtaSection() {
             Whether you're building a luxury villa, commercial office, retail showroom, restaurant,
             hotel, gym or corporate headquarters, Glasser Technical Works delivers premium glass and
             aluminium solutions with exceptional craftsmanship, precision engineering and timely
-            execution. Join hundreds of satisfied clients across the UAE who trust us to transform
-            their architectural vision into reality.
+            execution. Work with us to transform your architectural vision into reality across the UAE.
           </p>
 
           <div className="mt-11 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">

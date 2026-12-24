@@ -85,3 +85,7 @@
 - [x] Measure visitor web vitals and identify opening-photo and hidden-media loading costs.
 - [x] Optimise the existing opening image, keep the headline visible from first paint, and defer hidden tour images and video until needed.
 - [x] Verify desktop/mobile, reduced motion, scroll tour, 18 regression tests and clean build; throttled preview LCP about 4.5–4.7s to 3.6–3.7s, not a production p75.
+
+# Company project figures alignment (unpublished)
+- [x] Align the trust line, conflicting project totals, experience dates and neutral client wording without altering homepage media.
+- [x] Verify source search, desktop/mobile content, build and all 18 regression tests; nothing published.
