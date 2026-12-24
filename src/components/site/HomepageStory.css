@@ -2300,7 +2300,9 @@ html:has(.reference-home) {
 .reference-home #reference-footer footer .grid > div:first-child > div {
   margin-top: 20px;
 }
-.reference-home #reference-footer footer a[aria-label="Glasser UAE on LinkedIn"] {
+.reference-home #reference-footer footer a[aria-label="Glasser UAE on LinkedIn"],
+.reference-home #reference-footer footer a[aria-label="Glasser UAE on Facebook (opens in a new tab)"],
+.reference-home #reference-footer footer a[aria-label="Glasser UAE on Instagram (opens in a new tab)"] {
   display: flex;
   align-items: center;
   justify-content: center;
