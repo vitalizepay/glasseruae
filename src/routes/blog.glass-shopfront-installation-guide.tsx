@@ -12,7 +12,7 @@ const MODIFIED = "2026-07-17";
 const FAQS = [
   { q: "What glass thickness is used for shopfronts in Dubai malls?", a: "12mm tempered frameless glass is the Dubai mall standard. Jewellery, electronics and luxury retail step up to 13.5mm laminated security glass." },
   { q: "Do you handle mall tenant design manual approvals?", a: "Yes. We prepare shopfront drawings, sections and specs to match each mall's tenant design manual and submit for landlord approval before fabrication." },
-  { q: "How long does a shopfront installation take?", a: "Fabrication is 7–10 days, and on-site installation is scheduled inside the mall's overnight handover window — typically a single night." },
+  { q: "How long does a shopfront installation take?", a: "It depends on the glass system, approvals and the handover window. On-site installation in malls is scheduled inside the overnight handover window, and we confirm the programme with your quotation." },
   { q: "Is manifestation vinyl included?", a: "Yes. Safety manifestation strips are included by default; custom branded vinyl and frosted logos are quoted per design." },
   { q: "What's the difference between a mall shopfront and a street-facing shopfront in Dubai?", a: "Mall shopfronts follow the landlord's tenant design manual and install in overnight windows. Street-facing shopfronts on Sheikh Zayed Road or in JLT/Business Bay follow Dubai Municipality and building management rules, must handle heat/UV load, and often need laminated glass for security." },
   { q: "Do curved glass shopfronts cost more?", a: "Yes — curved (bent) tempered glass shopfronts cost 3–5x the equivalent flat glass price, driven by the bending furnace tooling and freight from specialist fabricators." },
@@ -41,7 +41,7 @@ export const Route = createFileRoute("/blog/glass-shopfront-installation-guide")
           paragraphs: [
             "Frameless glass shopfronts use structural silicone or patch-fitted glazing with no visible framing — the current premium spec across Dubai Mall, Mall of the Emirates and City Walk. They deliver maximum visual merchandising area and command a rental premium.",
             "Framed shopfronts wrap the glass in a thin aluminium frame, usually 40–60mm deep. Cheaper, faster to install, better acoustic separation from mall corridors, and still very common in Deira Gold Souk, Karama and neighbourhood community malls.",
-            "Curved (bent) glass shopfronts are the highest-end option — most visible in Nakheel Mall, The Dubai Mall Zabeel expansion, and flagship stores in Fashion Avenue. Curved glass costs 3–5x flat glass and needs 8–12 week lead times.",
+            "Curved (bent) glass shopfronts are the highest-end option — most visible in Nakheel Mall, The Dubai Mall Zabeel expansion, and flagship stores in Fashion Avenue. Curved glass costs considerably more than flat glass and needs a longer lead time.",
           ],
         },
         {
@@ -69,7 +69,7 @@ export const Route = createFileRoute("/blog/glass-shopfront-installation-guide")
         {
           heading: "Permit & Approval Considerations in Dubai",
           paragraphs: [
-            "Mall retail units require: tenant design manual submission, landlord fit-out coordination approval, and — where fire compartments or escape routes are affected — Dubai Civil Defence (DCD) sign-off. Budget 2–4 weeks for approvals before fabrication.",
+            "Mall retail units require: tenant design manual submission, landlord fit-out coordination approval, and — where fire compartments or escape routes are affected — Dubai Civil Defence (DCD) sign-off. Allow time for approvals before fabrication.",
             "Street-facing units additionally need Dubai Municipality building permit variation if the shopfront changes the building envelope, and DEWA/DDA/JAFZA equivalents for free-zone locations. Signage over 1 sqm needs a separate signage permit. A licensed contractor like Glasser Technical Works handles all of this in-house — a general glazier does not.",
           ],
         },
@@ -81,10 +81,10 @@ export const Route = createFileRoute("/blog/glass-shopfront-installation-guide")
           ],
         },
         {
-          heading: "Cost Ranges & Lead Times",
+          heading: "Cost & Lead Times",
           paragraphs: [
-            "Ballpark Dubai shopfront costs in 2026: frameless 12mm tempered — AED 1,200–1,800 per running metre of shopfront, fully supplied and installed. Framed 8–10mm — AED 700–1,100/lm. Laminated security-grade 13.5mm — AED 2,200–3,200/lm. Curved bent glass — AED 5,500–9,000/lm plus long lead times.",
-            "Lead time from award to opening: 3–5 weeks for standard flat glass, 8–12 weeks for curved. Approvals sit in parallel with fabrication where possible.",
+            "The cost of a shopfront depends on its size, the glass type, the hardware and site conditions. Framed, frameless, laminated security-grade and curved bent glass systems are priced differently. We give an itemised quotation after a site survey or from your drawings.",
+            "Lead time from award to opening depends on the glass system — curved glass takes longer than flat — and on approvals, which sit in parallel with fabrication where possible.",
           ],
         },
       ]}

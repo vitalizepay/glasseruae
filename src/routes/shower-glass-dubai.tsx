@@ -8,9 +8,9 @@ const D = "Frameless shower glass installation in Dubai — walk-in enclosures, 
 const URL = "https://www.glasseruae.com/shower-glass-dubai";
 
 const FAQS = [
-  { q: "How much does shower glass cost in Dubai?", a: "A standard frameless walk-in shower enclosure in Dubai ranges from AED 1,800 to AED 4,500 depending on size, hardware finish and glass treatment." },
+  { q: "How much does shower glass cost in Dubai?", a: "The cost depends on size, glass type, hardware and site conditions. We give an itemised quotation after a site survey or from your drawings." },
   { q: "What thickness glass do you use?", a: "We use 10mm tempered safety glass as standard. 12mm is available for very large panels or pivot doors." },
-  { q: "How long does installation take?", a: "Typical residential shower glass installation is completed in a single visit, around 2–4 hours from arrival to handover." },
+  { q: "How long does installation take?", a: "Most residential shower glass is installed in a single visit. The programme depends on the enclosure size, hardware and site access, and we confirm it with your quotation." },
   { q: "Do you install shower enclosures across all seven Emirates?", a: "Yes. We serve Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain." },
   { q: "Can you do nano-coating?", a: "Yes. Easy-clean nano coating is recommended for Dubai water hardness and is offered as a standard upgrade." },
 ];
@@ -44,15 +44,15 @@ export const Route = createFileRoute("/shower-glass-dubai")({
         "Chrome, brushed nickel, matte black, gold hardware",
         "Easy-clean nano coating available",
         "Frosted, tinted & patterned glass options",
-        "Same-day installation for most residential jobs",
+        "Single-visit installation for most residential jobs",
         "Free site measurement in Dubai & Sharjah",
         "Workmanship warranty on every install",
         "Corner-entry enclosures for square wet areas",
         "Marine-grade corrosion-resistant hardware",
       ]}
       process={[
-        { step: "Measure", detail: "Precise on-site template — typically 20 minutes." },
-        { step: "Fabricate", detail: "Glass cut, polished and toughened — 4–7 days." },
+        { step: "Measure", detail: "Precise on-site measurement and template." },
+        { step: "Fabricate", detail: "Glass cut, polished and toughened to the template." },
         { step: "Install", detail: "Single-visit installation, fully sealed and tested." },
         { step: "Aftercare", detail: "Easy-clean nano application and maintenance guidance." },
       ]}
@@ -68,11 +68,11 @@ export const Route = createFileRoute("/shower-glass-dubai")({
         { heading: "Easy-Clean Nano Coating", paragraphs: [
           "Dubai's water has notably high mineral content, which causes limescale to build up on shower glass within weeks. We strongly recommend specifying a hydrophobic nano coating (Diamond Fusion, EnduroShield or equivalent). This forms an invisible barrier that prevents mineral and soap deposits bonding to the glass — so a quick wipe-down keeps the enclosure crystal clear for years.",
         ] },
-        { heading: "Pricing Guide", paragraphs: [
-          "A single fixed walk-in screen starts around AED 1,800. A standard hinged door enclosure (door + return panel) is typically AED 2,500 to AED 3,500. Larger walk-in or sliding configurations and premium finishes run AED 3,500 to AED 4,500. Nano coating adds AED 300–500 per enclosure.",
+        { heading: "What Affects the Cost", paragraphs: [
+          "The cost of shower glass depends on the size of the enclosure, the glass type, the hardware and finish, and site conditions. A single fixed screen, a hinged door enclosure and a sliding or large walk-in configuration are priced differently, and easy-clean nano coating is an optional extra. We give an itemised quotation after a site survey or from your drawings.",
         ] },
         { heading: "Installation & Aftercare", paragraphs: [
-          "Most residential shower glass jobs are completed in a single 2–4 hour visit. Our installers protect floors and surrounding finishes, drill into wall tiles only where structurally necessary, and silicone-seal all junctions with neutral-cure sanitary-grade sealant. After 24 hours the enclosure can be used normally. We provide a written workmanship warranty plus the manufacturer's hardware warranty.",
+          "Most residential shower glass jobs are completed in a single visit. Our installers protect floors and surrounding finishes, drill into wall tiles only where structurally necessary, and silicone-seal all junctions with neutral-cure sanitary-grade sealant. After 24 hours the enclosure can be used normally. We provide a written workmanship warranty plus the manufacturer's hardware warranty.",
         ] },
       ]}
       faqs={FAQS}

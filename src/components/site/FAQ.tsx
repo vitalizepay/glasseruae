@@ -11,7 +11,7 @@ if (typeof window !== "undefined") {
 
 export const FAQS = [
   { q: "Which areas in the UAE does Glasser serve?", a: "We deliver and install across all seven Emirates — Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain — with most projects concentrated in Dubai and Abu Dhabi." },
-  { q: "How long does a typical glass partition project take?", a: "Standard frameless office or residential partitions are usually fabricated and installed within 7 to 14 days from final measurement and approval. Larger facades and custom curtain walls run on a project-specific schedule." },
+  { q: "How long does a typical glass partition project take?", a: "The programme depends on the size of the job, the glass and hardware chosen, approvals and site access. We confirm it in writing with your quotation after final measurement." },
   { q: "Do you offer free site measurement and quotation?", a: "Yes. We provide complimentary site surveys and detailed written quotes across the UAE — typically within 24 hours of your enquiry." },
   { q: "What kind of glass do you use?", a: "We use European-grade tempered, laminated and double-glazed glass with Low-E coatings tuned for the UAE climate. All glass is safety-rated and supplied with manufacturer documentation." },
   { q: "Do you provide aluminium windows and doors as well?", a: "Yes. We design and install thermal-break aluminium windows, sliding and pivot doors, folding systems and curtain walls in premium architectural finishes." },

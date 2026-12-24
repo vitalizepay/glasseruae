@@ -5,17 +5,17 @@ import image from "@/assets/luxury-bathroom-mirror.jpg.asset.json";
 
 const SLUG = "mirror-suppliers-dubai";
 const TITLE = "Mirror Suppliers in Dubai: The Complete Buyer's Guide";
-const DESC = "A Dubai buyer's guide to mirror suppliers — custom mirrors, bathroom mirrors, LED and gym mirrors, installation methods and honest AED cost ranges for 2026.";
+const DESC = "A Dubai buyer's guide to mirror suppliers — custom mirrors, bathroom mirrors, LED and gym mirrors, installation methods and what drives the cost.";
 const PUBLISHED = "2026-07-14";
 const MODIFIED = "2026-07-14";
 
 const FAQS = [
-  { q: "How much do custom mirrors cost in Dubai?", a: "As a 2026 UAE reference, plain 5–6mm custom-cut wall mirrors run AED 120–220 per sqm supplied and installed. Bevelled or polished-edge vanity mirrors land AED 250–450 per sqm. LED backlit mirrors typically start at AED 900 for a standard 700 x 900mm vanity size and rise with sensor, demister and colour-temperature options. Large-format gym and studio mirrors are usually quoted per full wall including safety backing and cleats." },
+  { q: "How much do custom mirrors cost in Dubai?", a: "The cost depends on size, glass type, hardware and site conditions. We give an itemised quotation after a site survey or from your drawings." },
   { q: "Do mirror suppliers in Dubai provide installation?", a: "Reputable mirror suppliers in Dubai supply and install as a single package. Glasser Technical Works handles measurement, in-house cutting and edging, safety backing, delivery and wall-fix installation across the UAE, so responsibility for the finished result sits with one team rather than being split between a supplier and a separate handyman." },
   { q: "What mirror thickness should I choose?", a: "For small decorative or vanity mirrors 4mm is sufficient. Full-height wall mirrors, gym mirrors and any mirror over about 1.2m in either dimension should be 5mm or 6mm to stay flat and avoid the distortion you get with thin mirror glass. Mirror cladding on feature walls is typically 6mm with safety backing film." },
   { q: "Are Dubai bathroom mirrors different from ordinary mirrors?", a: "Yes. Bathroom mirror Dubai specification uses a moisture-resistant silver coating and a sealed backing film, otherwise humidity works its way behind the mirror and produces the black-edge spotting you see on cheap bathroom mirrors after a year or two. Ask your supplier to confirm moisture-resistant backing and to seal the perimeter after installation." },
-  { q: "Can I get a custom-shaped mirror in Dubai?", a: "Yes. Any competent mirror supplier Dubai should cut mirrors to arch, oval, circular, hexagonal or fully bespoke shapes from CAD or a physical template. Edges are polished, bevelled or left flat-ground depending on the design. Turnaround on custom shapes is usually 5–10 working days." },
-  { q: "How long does mirror installation in Dubai take?", a: "Standard vanity or wall mirror installation for a Dubai apartment or villa takes a few hours on site once panels are prepared. Large gym and studio mirror walls typically take a full day for a two-person team including levelling, cleat fixing and silicone perimeter sealing." },
+  { q: "Can I get a custom-shaped mirror in Dubai?", a: "Yes. Any competent mirror supplier Dubai should cut mirrors to arch, oval, circular, hexagonal or fully bespoke shapes from CAD or a physical template. Edges are polished, bevelled or left flat-ground depending on the design." },
+  { q: "How long does mirror installation in Dubai take?", a: "It depends on the size and number of mirrors, the fixing method and site access. Large gym and studio mirror walls take longer than a vanity or wall mirror because of levelling, cleat fixing and silicone perimeter sealing. We confirm the programme with your quotation." },
 ];
 
 export const Route = createFileRoute("/blog/mirror-suppliers-dubai")({
@@ -83,12 +83,12 @@ export const Route = createFileRoute("/blog/mirror-suppliers-dubai")({
           ],
         },
         {
-          heading: "Mirror Cost Guide — Realistic AED Ranges",
+          heading: "Mirror Cost Guide — What Drives the Price",
           paragraphs: [
-            "As a 2026 UAE reference, plain 5–6mm custom-cut wall mirrors supplied and installed run AED 120–220 per sqm depending on size, wall access and edge finish. Bevelled or polished-edge vanity mirrors land AED 250–450 per sqm. Custom shapes — arches, ovals, hexagons — typically add 15–25% over rectangular pricing for the same area.",
-            "LED backlit vanity mirrors start from around AED 900 for a standard 700 x 900mm size in stock form. A fully custom LED mirror with colour-temperature switching, demister and touch sensor typically lands AED 1,600–3,500 depending on size and control specification. Hotel-grade fully integrated mirrors run higher again.",
-            "Gym and studio full-wall mirror installations are usually quoted per wall rather than per sqm. As a working figure, a typical Dubai studio wall of about 8 x 2.4m in 6mm mirror with cleats and safety backing runs AED 6,500–9,500 supplied and installed. Antique or tinted feature-wall mirror cladding typically lands AED 550–950 per sqm depending on finish and edge detail.",
-            "Cost drivers to be aware of: glass thickness (5mm vs 6mm adds 10–15%), edgework (polished, bevelled or shaped edges add labour), LED and demister integration, low-iron glass for pale-critical rooms, wall access and floor level (a mirror that requires scaffolding costs more to install than one at ground level), and delivery distance outside Dubai. Ask suppliers to itemise these on the quote rather than accepting a single lump sum.",
+            "The cost of a custom mirror depends on its size, the glass type and thickness, the hardware and fixings, and site conditions. Plain custom-cut wall mirrors are the simplest to price. Bevelled or polished-edge vanity mirrors and custom shapes — arches, ovals, hexagons — cost more than a plain rectangle of the same area because of the extra edgework.",
+            "LED backlit vanity mirrors are priced by size and control specification: colour-temperature switching, a demister and a touch sensor each add to the cost, and hotel-grade fully integrated mirrors sit higher again.",
+            "Gym and studio full-wall mirror installations are usually quoted per wall, including cleats and safety backing. Antique or tinted feature-wall mirror cladding is priced by finish and edge detail. We give an itemised quotation after a site survey or from your drawings.",
+            "Cost drivers to be aware of: glass thickness, edgework (polished, bevelled or shaped edges add labour), LED and demister integration, low-iron glass for pale-critical rooms, wall access and floor level (a mirror that requires scaffolding costs more to install than one at ground level), and delivery distance outside Dubai. Ask suppliers to itemise these on the quote rather than accepting a single lump sum.",
           ],
         },
         {

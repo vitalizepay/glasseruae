@@ -75,3 +75,8 @@
 - [x] Update internal links, related links, advisor catalogue, sitemaps and llms.txt.
 - [x] Add aluminium vs uPVC and mirror-choice articles with listing, metadata and service-page links.
 - [ ] Publish after owner review.
+
+# Trust line and price/duration removal (unpublished)
+- [x] Add the exact trust line to the homepage, fit-out page and 13 service pages.
+- [x] Remove customer prices, rates and installation durations (cost article excepted; façade example figures included, owner confirmed).
+- [x] Report differing project/year/client figures without changing them.

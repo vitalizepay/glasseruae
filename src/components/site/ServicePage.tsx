@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
-import { Check, ArrowRight } from "lucide-react";
+import { Check, ArrowRight, ShieldCheck } from "lucide-react";
+import { TRUST_LINE } from "@/lib/trust";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/site/QuoteForm";
 import { serviceWhatsAppUrl } from "@/lib/enquiries";
@@ -35,6 +36,7 @@ export function ServicePage({ h1, eyebrow, intro, featuresHeading, features, rel
           <span className="text-[11px] uppercase tracking-[0.3em] text-orange font-semibold">{eyebrow}</span>
           <h1 className="text-4xl md:text-6xl text-navy mt-4 font-light">{h1}</h1>
           <p className="mt-6 text-lg text-muted-foreground leading-relaxed font-light">{intro}</p>
+          <p data-trust-line className="mt-5 flex items-start gap-2 text-sm font-medium text-navy"><ShieldCheck size={16} className="text-orange shrink-0 mt-0.5" aria-hidden="true" /><span>{TRUST_LINE}</span></p>
           <div className="mt-6 flex flex-wrap gap-3"><Button asChild size="lg"><a href={serviceWhatsAppUrl(h1)} target="_blank" rel="noopener noreferrer">Discuss this service <ArrowRight size={16} /></a></Button><Button asChild variant="outline" size="lg"><a href="#service-enquiry">Request a quotation</a></Button></div>
           {guide && (
             <Link

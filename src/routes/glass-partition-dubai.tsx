@@ -8,8 +8,8 @@ const D = "Premium glass partition installation in Dubai. Frameless, framed, aco
 const URL = "https://www.glasseruae.com/glass-partition-dubai";
 
 const FAQS = [
-  { q: "How much does a glass partition cost in Dubai?", a: "Glass partitions in Dubai typically range from AED 350 to AED 850 per square metre installed, depending on glass thickness, frameless vs framed system, single or double glazing and door hardware." },
-  { q: "How long does installation take?", a: "Most Dubai office partition projects are completed 7–14 days from initial survey, including fabrication and installation." },
+  { q: "How much does a glass partition cost in Dubai?", a: "The cost depends on size, glass type, hardware and site conditions. We give an itemised quotation after a site survey or from your drawings." },
+  { q: "How long does installation take?", a: "The programme depends on the size of the job, the glass and hardware chosen, approvals and site access. We confirm it in writing with your quotation." },
   { q: "Are your glass partitions DCD compliant?", a: "Yes. We use tempered safety glass that meets UAE Civil Defence and Dubai Municipality requirements for commercial spaces." },
   { q: "Can the partitions be moved later?", a: "Demountable frameless systems can be fully disassembled and reconfigured, ideal for growing teams or short-term fit-outs." },
   { q: "Do you offer a warranty?", a: "Every installation is covered by a workmanship warranty plus the manufacturer's hardware warranty." },
@@ -57,7 +57,7 @@ export const Route = createFileRoute("/glass-partition-dubai")({
         { step: "Survey", detail: "Free on-site measurement & layout consultation anywhere in Dubai." },
         { step: "Design & Quote", detail: "Detailed CAD layout and fixed-price quote within 24 hours." },
         { step: "Fabrication", detail: "Glass and hardware fabricated in our Al Qusais workshop." },
-        { step: "Install & Snag", detail: "Clean, fast site installation — typically 1–3 days." },
+        { step: "Install & Snag", detail: "Clean site installation, snagging and handover." },
       ]}
       sections={[
         { heading: "What Is a Glass Partition?", paragraphs: [
@@ -69,11 +69,11 @@ export const Route = createFileRoute("/glass-partition-dubai")({
           "Double-glazed acoustic partitions use two panes of glass with a sealed air cavity, delivering 42–48 dB sound reduction. These are essential for HR rooms, boardrooms, legal practices and clinics where speech privacy is non-negotiable. Framed aluminium partitions remain a cost-effective option for industrial and warehouse offices where aesthetics are secondary. Demountable systems — designed to be reconfigured — suit co-working operators and tenants on short leases.",
         ] },
         { heading: "How Much Do Glass Partitions Cost in Dubai?", paragraphs: [
-          "Pricing depends on glass thickness, frame system, door hardware and finishing. As a guide: single-glazed frameless 10mm partitions start around AED 350 per square metre installed; 12mm frameless from AED 450; double-glazed acoustic systems from AED 650 to AED 850 per square metre. Frameless glass doors with floor-spring pivots add AED 2,500 to AED 4,500 per door.",
-          "For a typical 50 sqm office partition in Dubai, expect AED 17,500 to AED 42,500 fully supplied and installed. Every Glasser quote is itemised so you see exactly what you are paying for — no hidden extras after work starts.",
+          "The cost of a glass partition depends on its size, the glass type and thickness, the frame system, door hardware and site conditions. Single-glazed frameless, framed and double-glazed acoustic systems are priced differently, and each door adds its own hardware.",
+          "We give an itemised quotation after a site survey or from your drawings, so you see exactly what you are paying for — no hidden extras after work starts.",
         ] },
         { heading: "Installation Timeline & Process", paragraphs: [
-          "Most projects move from initial enquiry to handover within 7–14 calendar days. A free site survey takes 30–45 minutes, after which our team produces a detailed CAD layout and fixed quote within one working day. On approval, fabrication is completed in 4–7 days at our Al Qusais workshop, followed by 1–3 days of on-site installation.",
+          "Every project starts with a free site survey, after which our team produces a detailed CAD layout and fixed quote within 24 hours. On approval, the glass and hardware are fabricated at our Al Qusais workshop and then installed on site. The programme depends on the size of the job, approvals and site access, and is confirmed with your quotation.",
           "We work around your business hours — including evenings and weekends — to minimise disruption to staff and clients. All installations include thorough snagging, glass cleaning and a final walk-through.",
         ] },
         { heading: "Why Choose Glasser UAE for Your Glass Partition Project", paragraphs: [

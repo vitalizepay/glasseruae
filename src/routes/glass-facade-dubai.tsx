@@ -10,7 +10,7 @@ const URL = "https://www.glasseruae.com/glass-facade-dubai";
 const FAQS = [
   { q: "What is a structural glass facade?", a: "A structural glass facade is a building envelope system where glass panels are supported by a structural framework — either a curtain wall, spider fitting system, or structural silicone glazing — creating an all-glass exterior wall." },
   { q: "Do you install glass facades on Dubai villas?", a: "Yes. We install glass facade and curtain wall systems on residential villas, commercial buildings, and mixed-use towers across Dubai and Abu Dhabi." },
-  { q: "How long does a glass facade project take in Dubai?", a: "Facade projects vary significantly. A residential villa facade typically takes 3–6 weeks. Commercial curtain wall projects depend on building size and structural requirements." },
+  { q: "How long does a glass facade project take in Dubai?", a: "Facade programmes vary significantly with building size, system type, approvals and structural requirements. We confirm the programme with your quotation once drawings and site conditions have been reviewed." },
   { q: "Do you provide facade engineering?", a: "Yes. Wind-load analysis, thermal performance calculations and structural sizing are part of every facade package we deliver." },
   { q: "Which glass do you use for facades?", a: "Double-glazed low-e units (typically 6+12+6 or 8+16+8) with solar-control coating tuned to UAE solar gain. Triple glazing on premium specifications." },
   { q: "What about fire-rated facades?", a: "Cladding fire-rating follows DCD Cladding Regulation 2017 — we install only A2-rated systems with certified composition." },

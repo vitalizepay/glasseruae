@@ -2379,3 +2379,10 @@ html:has(.reference-home) {
     justify-content: center;
   }
 }
+
+.reference-home .trust-line {
+  border-left: 2px solid var(--gold);
+  padding-left: 14px;
+  margin: 0 0 26px;
+  font-weight: 500;
+}

@@ -6,15 +6,15 @@ import image from "@/assets/blog/smart-glass-dubai.jpg.asset.json";
 const SLUG = "smart-glass-dubai";
 const TITLE = "Smart Glass in Dubai: Switchable Privacy Glass Guide (2026)";
 const META_TITLE = "Smart Glass Dubai: Switchable Privacy Glass Guide";
-const DESC = "Smart switchable glass in Dubai — how PDLC and electrochromic privacy glass works, real 2026 costs per sqm, best uses for offices, clinics and villas.";
+const DESC = "Smart switchable glass in Dubai — how PDLC and electrochromic privacy glass works, what drives the cost, best uses for offices, clinics and villas.";
 const PUBLISHED = "2026-07-22";
 const MODIFIED = "2026-07-22";
 
 const FAQS = [
-  { q: "How much does smart glass cost per square metre in Dubai?", a: "PDLC switchable film-laminated glass in Dubai typically ranges from AED 1,800 to AED 3,200 per sqm supplied and installed in 2026, depending on glass thickness, size of the pane and controller. Electrochromic (dynamic tint) glass sits higher, usually AED 4,500 to AED 7,000 per sqm." },
+  { q: "How much does smart glass cost in Dubai?", a: "The cost depends on size, glass type, hardware and site conditions. We give an itemised quotation after a site survey or from your drawings." },
   { q: "Does smart glass work with existing partitions?", a: "Yes. In most Dubai offices we retrofit PDLC film-laminated panels into the existing aluminium track, so you keep the frame and only swap the glass. Electrochromic units require a wired controller and are best planned at the design stage rather than retrofitted." },
   { q: "Is smart glass safe if the power fails?", a: "Yes. PDLC glass defaults to its frosted (opaque) state when power is cut, so a power failure only removes the clear-view function — it never leaves the room exposed. The glass itself is tempered or laminated to the same UAE safety standards as any partition." },
-  { q: "Can smart glass be controlled from a phone?", a: "Standard PDLC installs ship with a wall switch. For AED 400 to AED 900 extra we add a Wi-Fi or Zigbee controller that pairs with Apple Home, Google Home or a building's BMS, so meeting rooms can be scheduled to go private automatically." },
+  { q: "Can smart glass be controlled from a phone?", a: "Standard PDLC installs ship with a wall switch. As an optional extra we add a Wi-Fi or Zigbee controller that pairs with Apple Home, Google Home or a building's BMS, so meeting rooms can be scheduled to go private automatically." },
   { q: "How long does smart glass last in UAE conditions?", a: "A properly specified PDLC laminate lasts 10+ years in indoor Dubai conditions. Direct, unshaded exposure to UAE sun shortens film life, so for west-facing glazing we recommend either electrochromic glass or a low-e outer pane in front of the PDLC layer." },
 ];
 
@@ -34,7 +34,7 @@ export const Route = createFileRoute("/blog/smart-glass-dubai")({
       h1={TITLE}
       image={image.url}
       imageAlt="Switchable smart glass boardroom partition in a premium Dubai office at dusk"
-      intro="Updated 22 July 2026. Smart glass — the switchable panel that flips from clear to frosted at the tap of a button — has moved from Dubai showroom novelty to a genuine specification choice for boardrooms, clinics, and premium villas. This guide covers what smart glass actually is, the two technologies competing for UAE projects, what it costs per square metre in 2026, and where it pays back over a standard [frameless glass partition](/glass-partition-dubai)."
+      intro="Updated 22 July 2026. Smart glass — the switchable panel that flips from clear to frosted at the tap of a button — has moved from Dubai showroom novelty to a genuine specification choice for boardrooms, clinics, and premium villas. This guide covers what smart glass actually is, the two technologies competing for UAE projects, what drives its cost, and where it pays back over a standard [frameless glass partition](/glass-partition-dubai)."
       sections={[
         {
           heading: "What Smart Glass Actually Is",
@@ -45,13 +45,13 @@ export const Route = createFileRoute("/blog/smart-glass-dubai")({
           ],
         },
         {
-          heading: "2026 Smart Glass Prices in Dubai",
+          heading: "What Smart Glass Costs Depend On",
           paragraphs: [
-            "Prices below are supplied-and-installed rates from Glasser Technical Works current UAE projects, updated July 2026.",
-            "**PDLC film-laminated glass (10.38 mm or 12.38 mm):** AED 1,800 – 3,200 per sqm. Below AED 1,800 you are usually looking at imported film with a shorter warranty; above AED 3,200 you are paying for oversize panes (>3.2 m) or curved fabrication.",
-            "**Electrochromic dynamic glass:** AED 4,500 – 7,000 per sqm. Requires a low-voltage controller and, on larger installs, a BMS interface.",
-            "**Smart controllers and integration:** AED 400 – 900 per zone for Wi-Fi/Zigbee, AED 1,500 – 3,000 for full BMS integration on a corporate floor.",
-            "**Retrofit into existing track:** typically 15 – 25% cheaper than a new partition, because the aluminium framing stays in place. See our [office glass partition cost guide](/blog/office-glass-partition-cost-dubai) for how these numbers compare with standard partitions.",
+            "The cost of smart glass depends on size, glass type, hardware and site conditions. We give an itemised quotation after a site survey or from your drawings.",
+            "**PDLC film-laminated glass (10.38 mm or 12.38 mm):** the usual choice for interiors. Unusually low quotes often mean imported film with a shorter warranty; oversize panes (>3.2 m) and curved fabrication cost more.",
+            "**Electrochromic dynamic glass:** costs more than PDLC. Requires a low-voltage controller and, on larger installs, a BMS interface.",
+            "**Smart controllers and integration:** Wi-Fi/Zigbee control is priced per zone; full BMS integration on a corporate floor costs more.",
+            "**Retrofit into existing track:** usually cheaper than a new partition, because the aluminium framing stays in place. See our [office glass partition cost guide](/blog/office-glass-partition-cost-dubai) for how standard partitions are priced.",
           ],
         },
         {
@@ -85,8 +85,8 @@ export const Route = createFileRoute("/blog/smart-glass-dubai")({
         {
           heading: "Installation and Lead Times in the UAE",
           paragraphs: [
-            "Because the PDLC film is laminated overseas (mostly Korea, China and Israel) and the completed panel is shipped as a finished unit, current 2026 lead times to Dubai are 3 – 5 weeks for standard sizes and 6 – 8 weeks for oversize or curved panels. Electrochromic units run 8 – 12 weeks.",
-            "Onsite installation itself is fast — a typical 6-panel boardroom retrofit is one day of dust-covered work, plus a half day for the electrician to terminate the switch. That's why smart glass fits well into occupied Dubai offices: the disruptive part happens in the factory, not on your floor.",
+            "Because the PDLC film is laminated overseas (mostly Korea, China and Israel) and the completed panel is shipped as a finished unit, lead times to Dubai are longer than for standard glass, and longer again for oversize, curved or electrochromic panels. We confirm the lead time with your quotation.",
+            "Onsite installation itself is fast — a boardroom retrofit is a short, dust-covered job, followed by the electrician terminating the switch. That's why smart glass fits well into occupied Dubai offices: the disruptive part happens in the factory, not on your floor.",
             "For new-build fit-outs, we recommend confirming smart-glass panel sizes at the shop-drawing stage. Trying to squeeze a switchable panel into a track that was detailed for standard glass usually costs a week and a re-fabrication.",
           ],
         },
@@ -101,7 +101,7 @@ export const Route = createFileRoute("/blog/smart-glass-dubai")({
           heading: "Why Choose Glasser for Smart Glass in Dubai",
           paragraphs: [
             "We've fabricated and installed switchable glass on office, clinic, retail and residential projects across Dubai, Abu Dhabi and Sharjah since 2021. Every install ships with a signed warranty covering both the film and the framing, and we integrate with the [aluminium works](/aluminium-works-dubai) and [glass door installations](/glass-door-installation-dubai) already in scope so you deal with one contractor, not three.",
-            "For a fixed quote, share your floor plan on WhatsApp or email — we'll respond within 24 hours with panel sizes, film spec, controller options and an itemised price per square metre.",
+            "For a fixed quote, share your floor plan on WhatsApp or email — we'll respond within 24 hours with panel sizes, film spec, controller options and an itemised quotation.",
           ],
         },
       ]}

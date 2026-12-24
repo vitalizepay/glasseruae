@@ -11,7 +11,7 @@ const MODIFIED = "2026-07-17";
 
 const FAQS = [
   { q: "What aluminium fabrication services do you offer in Dubai?", a: "Doors and windows, curtain wall packages, ACP cladding sub-frames, pergolas, louvres, balustrade frames, partition frames, screens and bespoke architectural assemblies — all fabricated at our Al Qusais workshop." },
-  { q: "What is the lead time for aluminium fabrication in Dubai?", a: "Standard aluminium doors and windows are typically 7–14 days. Curtain wall and pergola packages take 4–8 weeks depending on scale and finish specification." },
+  { q: "What is the lead time for aluminium fabrication in Dubai?", a: "Lead time depends on the scope, scale and finish specification — curtain wall and pergola packages take longer than standard doors and windows. We confirm it in writing with your quotation." },
   { q: "Which powder coating standard do you use?", a: "We finish to AAMA 2603, 2604 or 2605 depending on the exposure spec, and offer anodising and wood-effect coatings for architectural projects." },
   { q: "Do you supply and install, or fabrication only?", a: "Both. We supply fabrication-only for main contractors working with their own installers, or turnkey supply-and-install across the UAE." },
   { q: "Why does in-house fabrication matter?", a: "In-house fabrication means we control quality, lead time and site variations directly. Outsourced fabricators add markup, communication lag and quality risk — critical failure points on tight fit-out schedules." },
@@ -82,7 +82,7 @@ export const Route = createFileRoute("/blog/aluminium-fabrication-services-dubai
           heading: "Powder Coating & Finish Options",
           paragraphs: [
             "We finish to AAMA specification — AAMA 2603 for interior and lightly-exposed applications, AAMA 2604 for standard exterior, and AAMA 2605 (fluoropolymer/PVDF) for premium exterior facades and long-warranty projects. Marine-grade Qualicoat Class 3 available for coastal and Palm Jumeirah exposure.",
-            "Colour range: full RAL palette, plus anodising in champagne, bronze, black and natural finishes; wood-effect powder coating (oak, walnut, teak); metallic finishes; and custom colour matching to architect samples with a 5-day approval sample turnaround.",
+            "Colour range: full RAL palette, plus anodising in champagne, bronze, black and natural finishes; wood-effect powder coating (oak, walnut, teak); metallic finishes; and custom colour matching to architect samples with an approval sample before production.",
           ],
         },
         {
@@ -102,7 +102,7 @@ export const Route = createFileRoute("/blog/aluminium-fabrication-services-dubai
         {
           heading: "Lead Times & Working with Main Contractors",
           paragraphs: [
-            "Standard aluminium doors and windows: 7–14 days from approved shop drawings to delivery. Curtain wall packages: 4–8 weeks. Full villa aluminium package (doors + windows + pergola): 3–5 weeks.",
+            "Lead time runs from approved shop drawings and depends on scope: standard doors and windows are the quickest, while curtain wall packages and full villa aluminium packages take longer. We confirm it in writing with your quotation.",
             "We supply fabrication-only for main contractors working with their own installers, or turnkey supply-and-install for interior designers and end clients across the UAE.",
           ],
         },

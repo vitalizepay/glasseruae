@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
-import { Check, ArrowRight, MapPin, Star } from "lucide-react";
+import { Check, ArrowRight, MapPin, Star, ShieldCheck } from "lucide-react";
+import { TRUST_LINE } from "@/lib/trust";
 import { Layout } from "@/components/site/Layout";
 import { Breadcrumbs, type Crumb } from "@/components/site/Breadcrumbs";
 import { QuoteForm } from "@/components/site/QuoteForm";
@@ -52,6 +53,7 @@ export function SeoLanding(p: SeoLandingProps) {
           <span className="mt-6 inline-block text-[11px] uppercase tracking-[0.3em] text-orange font-semibold">{p.eyebrow}</span>
           <h1 className="text-4xl md:text-6xl text-navy mt-4 font-light leading-tight">{p.h1}</h1>
           <p className="mt-6 text-lg text-muted-foreground leading-relaxed font-light max-w-3xl">{p.intro}</p>
+          <p data-trust-line className="mt-5 flex items-start gap-2 text-sm font-medium text-navy"><ShieldCheck size={16} className="text-orange shrink-0 mt-0.5" aria-hidden="true" /><span>{TRUST_LINE}</span></p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild size="lg"><a href="#project-enquiry">{p.primaryCtaLabel || "Request a quotation"} <ArrowRight size={14} /></a></Button>
             <Button asChild variant="outline" size="lg"><a href="tel:+971568400838">Call Glasser</a></Button>

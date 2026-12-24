@@ -5,12 +5,12 @@ import image from "@/assets/service-partition.jpg";
 
 const SLUG = "glass-partitions-dubai-office-guide";
 const TITLE = "How to Choose the Right Glass Partition for Your Dubai Office";
-const DESC = "Compare frameless vs framed office glass partitions in Dubai: acoustic ratings, 2026 per-sqm pricing, permits, install timelines and what to ask suppliers.";
+const DESC = "Compare frameless vs framed office glass partitions in Dubai: acoustic ratings, cost factors, permits, installation stages and what to ask suppliers.";
 const PUBLISHED = "2026-01-14";
 const MODIFIED = "2026-06-05";
 
 const FAQS = [
-  { q: "How long does a glass partition project take in Dubai?", a: "Most standard office partition projects take 7–14 days from initial survey to completed installation." },
+  { q: "How long does a glass partition project take in Dubai?", a: "The programme depends on the size of the job, the glass and hardware chosen, approvals and site access. We confirm it in writing with your quotation." },
   { q: "Do I need a permit for glass partitions in my Dubai office?", a: "For partitions within a tenanted commercial space, permits are typically managed through your building management. Our team can advise on your specific situation." },
   { q: "Can glass partitions be moved or reconfigured later?", a: "Yes. Frameless demountable partition systems can be fully disassembled and reconfigured — ideal for growing businesses." },
   { q: "Do you offer free site visits and quotes in Dubai?", a: "Yes. Glasser UAE offers completely free site surveys and detailed written quotations across all seven Emirates." },
@@ -56,13 +56,13 @@ export const Route = createFileRoute("/blog/glass-partitions-dubai-office-guide"
         {
           heading: "How Much Do Glass Partitions Cost in Dubai?",
           paragraphs: [
-            "Glass partition pricing in Dubai typically ranges from AED 350 to AED 850 per square metre depending on glass thickness, frameless vs framed, single vs double glazing, door type, and finishing hardware. A typical 50-square-metre office partition project in Dubai costs between AED 17,500 and AED 42,500 fully installed — see our detailed [office glass partition cost](/blog/office-glass-partition-cost-dubai) breakdown.",
+            "The cost of a glass partition depends on size, glass type, hardware and site conditions — including glass thickness, frameless vs framed, single vs double glazing and door type. We give an itemised quotation after a site survey or from your drawings — see our detailed [office glass partition cost](/blog/office-glass-partition-cost-dubai) breakdown.",
           ],
         },
         {
           heading: "What to Expect from Installation",
           paragraphs: [
-            "A professional glass partition installation in Dubai follows these stages: site survey, engineering and fabrication, installation (typically 1–3 days), and snagging and handover. Include matching [glass doors](/glass-door-installation-dubai) in the same visit to avoid a second mobilisation. At Glasser UAE, we complete most Dubai office partition projects within 7–14 days from survey to handover.",
+            "A professional glass partition installation in Dubai follows these stages: site survey, engineering and fabrication, installation, and snagging and handover. Include matching [glass doors](/glass-door-installation-dubai) in the same visit to avoid a second mobilisation. The programme is confirmed with your quotation.",
           ],
         },
         {

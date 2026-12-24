@@ -11,7 +11,7 @@ const FAQS = [
   { q: "Can you fabricate to my drawings?", a: "Yes. Send us your architect or engineer drawings — we'll quote against the spec or value-engineer alternatives." },
   { q: "Minimum order quantity?", a: "No formal minimum. We have produced single bespoke pieces for villa retrofits up to multi-tower curtain-wall packages." },
   { q: "Do you ship outside Dubai?", a: "Yes. Fabricated assemblies are delivered across the UAE and to neighbouring GCC projects on request." },
-  { q: "What turn-around can I expect?", a: "Most standard fabrication is delivered in 7–14 days; complex curtain-wall packages 4–8 weeks depending on scale." },
+  { q: "What turn-around can I expect?", a: "Turn-around depends on the scope, the profile system, the finish and current workshop capacity. We confirm delivery in writing with your quotation." },
 ];
 
 export const Route = createFileRoute("/aluminium-fabrication-dubai")({
@@ -43,7 +43,7 @@ export const Route = createFileRoute("/aluminium-fabrication-dubai")({
         "Custom profiles, finishes & dimensions",
         "Powder coating & anodising arranged",
         "Shop drawings & engineering support",
-        "Fast turn-around — typically 7–14 days",
+        "Turn-around confirmed in writing with every quotation",
         "Trade & project-scale supply",
         "Delivered UAE-wide",
       ]}
@@ -67,7 +67,7 @@ export const Route = createFileRoute("/aluminium-fabrication-dubai")({
           "We supply powder-coated (RAL or pantone), anodised, wood-finish and pre-coated marine-grade finishes. Powder coating is performed by partner facilities to AAMA 2603/2604/2605 spec depending on project. For coastal or facade applications, AAMA 2605 grade powder coating delivers 10+ year warranty performance.",
         ] },
         { heading: "Pricing & Lead Times", paragraphs: [
-          "Fabrication is priced by linear metre of finished profile or per assembled unit, depending on the scope. Standard door and window fabrication is delivered in 7–14 days. Curtain wall packages, pergolas and bespoke architectural work range 4–8 weeks depending on size and finish selection. Express slots are sometimes available — ask for current capacity.",
+          "Fabrication is priced by linear metre of finished profile or per assembled unit, depending on the scope. Turn-around depends on the scope, size and finish selection, and is confirmed in writing with your quotation. Express slots are sometimes available — ask for current capacity.",
         ] },
       ]}
       faqs={FAQS}

@@ -123,7 +123,7 @@ const FAQS = [
   { q: "Do you install curved and structural glass in UAE?", a: "Yes. We supply and install curved tempered glass, bent glass facades, and full structural glazing systems for villas, hotels and commercial buildings. Each project is engineered to UAE wind-load and thermal codes." },
   { q: "What is Teflon or patch fitting in glass installations?", a: "PTFE (teflon) fittings, spider fittings and patch fittings are precision stainless-steel hardware sets used to support frameless glass doors, railings and facades without visible frames. They distribute load through the glass and create a clean, minimalist look." },
   { q: "Do you cover all Emirates — Abu Dhabi, Sharjah, Ajman?", a: "Yes, we deliver and install across Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain." },
-  { q: "How long does a glass partition or facade installation take?", a: "Scope-dependent — small office partitions are typically installed in 1–2 days, while larger facades and curtain walls take 2–4 weeks including fabrication and on-site installation." },
+  { q: "How long does a glass partition or facade installation take?", a: "It depends on scope. The programme varies with the size of the job, the glass and hardware chosen, approvals and site access, and we confirm it in writing with your quotation." },
 ];
 
 const RELATED = [

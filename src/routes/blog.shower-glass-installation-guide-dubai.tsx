@@ -10,9 +10,9 @@ const PUBLISHED = "2026-04-08";
 const MODIFIED = "2026-07-17";
 
 const FAQS = [
-  { q: "How long does shower glass installation take in Dubai?", a: "Site survey takes about 20 minutes, fabrication 4–7 days, and installation itself is a single visit of 2–4 hours. Cure time before first use is 24 hours." },
+  { q: "How long does shower glass installation take in Dubai?", a: "Installation is a single visit after the site survey and fabrication. The programme depends on the hardware, glass size and site access, and we confirm it with your quotation. Allow 24 hours for the silicone to cure before first use." },
   { q: "What thickness of tempered glass should I use for a Dubai shower?", a: "10mm tempered safety glass is the Dubai standard. Step up to 12mm for very wide walk-in panels or frameless pivot doors, and use 8mm only for small semi-frameless enclosures." },
-  { q: "Do I really need a nano coating on shower glass in Dubai?", a: "Yes — Dubai water is extremely hard. Without a hydrophobic nano coating like Diamond Fusion or EnduroShield, mineral deposits etch permanently into the glass within months. The AED 300–500 upgrade pays for itself." },
+  { q: "Do I really need a nano coating on shower glass in Dubai?", a: "Yes — Dubai water is extremely hard. Without a hydrophobic nano coating like Diamond Fusion or EnduroShield, mineral deposits etch permanently into the glass within months. The upgrade pays for itself." },
   { q: "Can you install shower glass in a rented Dubai apartment?", a: "Yes. We use non-destructive fixings wherever possible and provide method statements for landlord or building management NOC requests." },
   { q: "What is the difference between frameless, semi-frameless and framed shower enclosures?", a: "Frameless uses only clips or patch fittings on 10–12mm glass for the cleanest look. Semi-frameless has a slim frame around the door only. Framed uses full aluminium framing around 6–8mm glass — cheaper but visually heavier and more prone to mould in seals." },
   { q: "Is villa shower installation different from apartment installation?", a: "Yes. Villas allow larger walk-in configurations with concealed drainage and channel systems, while apartment installs must work with existing waterproofing and often need landlord NOCs for any core drilling." },
@@ -54,7 +54,7 @@ export const Route = createFileRoute("/blog/shower-glass-installation-guide-duba
           heading: "Frameless vs Semi-Frameless vs Framed Enclosures",
           paragraphs: [
             "Frameless enclosures use clips, patch fittings and a small hinge kit only. Nothing surrounds the glass. This is the premium spec — pricier but visually clean, easier to clean and free of aluminium framing that traps mould in humid Dubai bathrooms.",
-            "Semi-frameless has a slim frame around the door leaf only. Fixed panels remain frameless. It's a mid-tier compromise and 15–25% cheaper than fully frameless.",
+            "Semi-frameless has a slim frame around the door leaf only. Fixed panels remain frameless. It's a mid-tier compromise and cheaper than fully frameless.",
             "Framed enclosures wrap every edge of the glass in aluminium. Cheapest option, but the frames pool water, corrode over 3–5 years in Dubai humidity, and the silicone/gasket seals discolour badly. We only recommend framed for temporary rentals or lowest-budget projects.",
           ],
         },
@@ -62,14 +62,14 @@ export const Route = createFileRoute("/blog/shower-glass-installation-guide-duba
           heading: "Hardware Quality — Why PVD Beats Powder Coat in Dubai",
           paragraphs: [
             "Bathroom hardware in Dubai lives in a hot, humid, chlorinated environment. Cheap chrome-plated brass pits and flakes within 12–18 months. Powder-coated aluminium fades and chalks in direct sun (Palm villas with skylights are especially harsh).",
-            "PVD (physical vapour deposition) coatings are the gold standard — a molecular-level bond that outperforms every other finish in bathroom conditions. Available in polished chrome, brushed nickel, matte black, brushed gold and rose gold. The upgrade over standard chrome is AED 400–900 per enclosure and adds 10+ years of finish life. Solid stainless-steel 316-grade hardware is even better for beach or Palm Jumeirah properties exposed to salt air.",
+            "PVD (physical vapour deposition) coatings are the gold standard — a molecular-level bond that outperforms every other finish in bathroom conditions. Available in polished chrome, brushed nickel, matte black, brushed gold and rose gold. The upgrade over standard chrome adds 10+ years of finish life. Solid stainless-steel 316-grade hardware is even better for beach or Palm Jumeirah properties exposed to salt air.",
           ],
         },
         {
           heading: "Nano Coating — Non-Negotiable for Dubai Water",
           paragraphs: [
             "Dubai water is exceptionally hard (total dissolved solids often 200–400 ppm from DEWA supply, higher on some Palm villas). Without a hydrophobic nano coating like Diamond Fusion, EnduroShield or ClearShield, mineral deposits etch permanently into the glass surface within 4–6 months. Once etched, they cannot be polished out.",
-            "The AED 300–500 nano coating upgrade extends the visual life of a shower enclosure from 12 months to 5+ years and is non-negotiable on any premium install. Reapplication every 2–3 years keeps it performing.",
+            "The nano coating upgrade extends the visual life of a shower enclosure from 12 months to 5+ years and is non-negotiable on any premium install. Reapplication every 2–3 years keeps it performing.",
           ],
         },
         {
@@ -89,7 +89,7 @@ export const Route = createFileRoute("/blog/shower-glass-installation-guide-duba
         {
           heading: "Installation Timeline & Aftercare",
           paragraphs: [
-            "The realistic timeline for a Dubai shower glass install: site survey 20 minutes; approval and fabrication 4–7 days for stock hardware, 10–14 days for premium PVD or custom sizes; installation itself a single visit of 2–4 hours; silicone cure before first use 24 hours.",
+            "The sequence for a Dubai shower glass install: site survey; approval and fabrication, which takes longer for premium PVD hardware or custom sizes; installation in a single visit; then 24 hours for the silicone to cure before first use. We confirm the programme with your quotation.",
             "Aftercare: squeegee the glass after each use for the first two weeks so the nano coating cures properly, then weekly. Avoid abrasive cleaners — plain warm water and a microfibre cloth is enough. Pair a new enclosure with a matching [custom mirror](/services/custom-mirrors-dubai) for a coordinated bathroom finish.",
           ],
         },

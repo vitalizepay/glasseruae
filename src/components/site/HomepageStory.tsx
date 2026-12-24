@@ -1,4 +1,5 @@
 import { memo, useEffect, useRef, useState } from "react";
+import { TRUST_LINE } from "@/lib/trust";
 import { createPortal } from "react-dom";
 import { EnquiryForm } from "./EnquiryForm";
 import { Footer } from "./Footer";
@@ -96,7 +97,7 @@ const markup = `
 <div class="sheet">
 <section id="about"><div class="wrap split">
  <div class="ph clip"><img src="${fitout.url}" alt="Frameless glass partitions in a modern Dubai office" decoding="sync"></div>
- <div><h2 class="rv r">Who we are</h2><p class="rv r d1">Glasser Technical Works LLC delivers premium architectural glass and aluminium solutions for luxury villas, corporate offices, hotels, retail spaces, restaurants and commercial developments across Dubai and the UAE — since 2019.</p><p class="rv r d2">Every project is custom-designed, precision-engineered and installed with exceptional craftsmanship, durability and modern architectural excellence. Practical answers, measured on site — not theory.</p><a class="btn" href="/services">Explore our services</a></div>
+ <div><h2 class="rv r">Who we are</h2><p class="rv r d1">Glasser Technical Works LLC delivers premium architectural glass and aluminium solutions for luxury villas, corporate offices, hotels, retail spaces, restaurants and commercial developments across Dubai and the UAE — since 2019.</p><p class="rv r d2">Every project is custom-designed, precision-engineered and installed with exceptional craftsmanship, durability and modern architectural excellence. Practical answers, measured on site — not theory.</p><p class="trust-line rv r d2" data-trust-line>${TRUST_LINE}</p><a class="btn" href="/services">Explore our services</a></div>
 </div></section>
 <section id="fit-out" class="fitout-strip" aria-labelledby="fit-out-heading"><div class="wrap">
  <p class="eyebrow rv">Trade enquiries · UAE</p><h2 id="fit-out-heading" class="rv d1">For interior designers &amp; fit-out companies</h2>
