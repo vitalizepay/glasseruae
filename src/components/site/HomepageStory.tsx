@@ -12,6 +12,8 @@ import curved from "@/assets/homepage-story/curved.webp.asset.json";
 import fitout from "@/assets/homepage-story/fitout.webp.asset.json";
 import aluminium from "@/assets/homepage-story/aluminium.jpg.asset.json";
 import uaeOpening from "@/assets/homepage-story/uae-skyscraper-opening.webp.asset.json";
+import openingSmall from "@/assets/homepage-story/uae-opening-1280.webp.asset.json";
+import openingLarge from "@/assets/homepage-story/uae-opening-1920.webp.asset.json";
 import uaeWorkshop from "@/assets/homepage-story/uae-workshop.webp.asset.json";
 import sunrise from "@/assets/homepage-story/uae-sunrise-locked.mp4.asset.json";
 import sunset from "@/assets/homepage-story/uae-sunset-locked.mp4.asset.json";
@@ -79,10 +81,10 @@ const markup = `
 <main id="top">
 <section class="journey" id="journey" aria-label="Glasser UAE — glass and aluminium work, in photographs">
  <div class="jsticky">
-  ${journey.map((item, index) => `<figure class="jphoto" data-photo="${index}"><img src="${item.image.url}" alt="${item.alt}" style="object-position:${item.position}" decoding="async" ${index === 0 ? 'fetchpriority="high" width="3840" height="2160"' : 'loading="lazy"'}>${index === 0 ? [sunrise, sunset].map((clip, clipIndex) => `<video class="opening-video" data-src="${clip.url}" data-clip="${clipIndex}" aria-label="Dubai ${clipIndex === 0 ? "sunrise" : "sunset"} sky motion" muted playsinline preload="none" poster="${uaeOpening.url}" width="1920" height="1080"></video>`).join("") : ""}</figure>`).join("")}
+  ${journey.map((item, index) => `<figure class="jphoto" data-photo="${index}"><img ${index === 0 ? `src="${openingLarge.url}" srcset="${openingSmall.url} 1280w, ${openingLarge.url} 1920w" sizes="100vw" fetchpriority="high" width="1920" height="1080"` : `data-src="${item.image.url}" loading="lazy" fetchpriority="low"`} alt="${item.alt}" style="object-position:${item.position}" decoding="async">${index === 0 ? [sunrise, sunset].map((clip, clipIndex) => `<video class="opening-video" data-src="${clip.url}" data-clip="${clipIndex}" aria-label="Dubai ${clipIndex === 0 ? "sunrise" : "sunset"} sky motion" muted playsinline preload="none" width="1920" height="1080"></video>`).join("") : ""}</figure>`).join("")}
   <div class="hero hero-overlay" id="heroOverlay"><div class="wrap">
    <p class="eyebrow fadeup" style="animation-delay:.2s">Glasser Technical Works LLC</p>
-   <h1 id="heroTitle">Glass &amp; aluminium works in Dubai.</h1>
+   <h1 id="heroTitle">${["Glass", "&amp;", "aluminium", "works", "in", "Dubai."].map(word => `<span class="w"><span>${word}</span></span>`).join(" ")}</h1>
    <p class="tag fadeup" style="animation-delay:.85s">Precision fabrication | Flawless installation | Built to last.</p>
    <p class="sub fadeup" style="animation-delay:1s">Glass partitions, façades and bespoke aluminium systems for commercial spaces and private residences across the UAE.</p>
    <div class="cta fadeup" style="animation-delay:1.15s"><a class="btn" href="#contact">Discuss your project ↗</a><a class="btn ghost" href="#projects">Explore our projects ↗</a></div>
@@ -96,7 +98,7 @@ const markup = `
 </section>
 <div class="sheet">
 <section id="about"><div class="wrap split">
- <div class="ph clip"><img src="${fitout.url}" alt="Frameless glass partitions in a modern Dubai office" decoding="sync"></div>
+ <div class="ph clip"><img src="${fitout.url}" alt="Frameless glass partitions in a modern Dubai office" loading="lazy" decoding="async"></div>
  <div><h2 class="rv r">Who we are</h2><p class="rv r d1">Glasser Technical Works LLC delivers premium architectural glass and aluminium solutions for luxury villas, corporate offices, hotels, retail spaces, restaurants and commercial developments across Dubai and the UAE — since 2019.</p><p class="rv r d2">Every project is custom-designed, precision-engineered and installed with exceptional craftsmanship, durability and modern architectural excellence. Practical answers, measured on site — not theory.</p><p class="trust-line rv r d2" data-trust-line>${TRUST_LINE}</p><a class="btn" href="/services">Explore our services</a></div>
 </div></section>
 <section id="fit-out" class="fitout-strip" aria-labelledby="fit-out-heading"><div class="wrap">
@@ -150,11 +152,6 @@ export function HomepageStory() {
     };
     const $ = <T extends HTMLElement>(selector: string) => root.querySelector<T>(selector);
     const $$ = <T extends HTMLElement>(selector: string) => Array.from(root.querySelectorAll<T>(selector));
-    const heroTitle = $("#heroTitle");
-    if (heroTitle?.textContent) {
-      heroTitle.innerHTML = heroTitle.textContent.trim().split(/\s+/).map((word, index) => `<span class="w"><span style="animation-delay:${0.25 + index * 0.11}s">${word}</span></span>`).join(" ");
-    }
-
     const menu = $("#menu");
     const setMenu = (open: boolean) => {
       if (!menu) return;
@@ -253,12 +250,12 @@ export function HomepageStory() {
     window.addEventListener("scroll", () => { if (!pageFrame) { pageFrame = true; requestAnimationFrame(updatePage); } }, { passive: true, signal });
     updatePage();
     toTop?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }), { signal });
-    $$("img").forEach((image) => { if ("decode" in image) void (image as HTMLImageElement).decode().catch(() => {}); });
 
     const openingVideos = $$<HTMLVideoElement>(".opening-video");
     const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
     let activeClip = 0;
-    const openingVisible = () => !document.hidden && !motionPreference.matches && window.scrollY < innerHeight * 0.6;
+    let openingReady = false;
+    const openingVisible = () => openingReady && !document.hidden && !motionPreference.matches && window.scrollY < innerHeight * 0.6;
     const syncOpening = () => {
       openingVideos.forEach((video, index) => {
         video.muted = true;
@@ -299,7 +296,18 @@ export function HomepageStory() {
     window.addEventListener("scroll", syncOpening, { passive: true, signal });
     document.addEventListener("visibilitychange", syncOpening, { signal });
     motionPreference.addEventListener("change", syncOpening, { signal });
-    syncOpening();
+    // Reserve the first paint for the still; video downloads start only afterwards.
+    const openingImage = $<HTMLImageElement>('[data-photo="0"] img');
+    if (openingImage) {
+      void openingImage.decode().then(() => {
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          if (!active) return;
+          openingVideos.forEach(video => { video.poster = openingImage.currentSrc; });
+          openingReady = true;
+          syncOpening();
+        }));
+      }).catch(() => {});
+    }
 
     const section = $("#journey");
     if (section) {
@@ -323,7 +331,12 @@ export function HomepageStory() {
         const first = Math.min(count - 2, Math.floor(photoPosition));
         const blend = smooth(photoPosition - first);
         photos.forEach((photo, index) => {
-          const image = photo.firstElementChild as HTMLElement | null;
+          const image = photo.querySelector<HTMLImageElement>("img");
+          // Stacked photos are all in the viewport: native lazy loading alone loads them all.
+          if (image && image.dataset["src"] && (index === first || (position > 0.05 && index === first + 1))) {
+            image.src = image.dataset["src"];
+            delete image.dataset["src"];
+          }
           photo.style.opacity = index === first ? "1" : index === first + 1 ? String(blend) : "0";
           if (index === 0) {
             // Keep the opening architecture locked; only the sky in the clips moves.

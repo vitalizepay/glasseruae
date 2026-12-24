@@ -80,3 +80,8 @@
 - [x] Add the exact trust line to the homepage, fit-out page and 13 service pages.
 - [x] Remove customer prices, rates and installation durations (cost article excepted; façade example figures included, owner confirmed).
 - [x] Report differing project/year/client figures without changing them.
+
+# Homepage LCP improvement (unpublished)
+- [x] Measure visitor web vitals and identify opening-photo and hidden-media loading costs.
+- [x] Optimise the existing opening image, keep the headline visible from first paint, and defer hidden tour images and video until needed.
+- [x] Verify desktop/mobile, reduced motion, scroll tour, 18 regression tests and clean build; throttled preview LCP about 4.5–4.7s to 3.6–3.7s, not a production p75.

@@ -4,6 +4,9 @@ import { HomepageStory } from "@/components/site/HomepageStory";
 import { BUSINESS_OPENING_HOURS, BUSINESS_SAME_AS } from "@/lib/seo";
 import uaeOpening from "@/assets/homepage-story/uae-skyscraper-opening.webp.asset.json";
 
+import openingSmall from "@/assets/homepage-story/uae-opening-1280.webp.asset.json";
+import openingLarge from "@/assets/homepage-story/uae-opening-1920.webp.asset.json";
+
 const heroImage = uaeOpening.url;
 const shareImage = heroImage.startsWith("https://") ? heroImage : `https://www.glasseruae.com${heroImage}`;
 
@@ -34,7 +37,7 @@ export const Route = createFileRoute("/")({
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" },
-      { rel: "preload", as: "image", href: heroImage, fetchPriority: "high" },
+      { rel: "preload", as: "image", href: openingLarge.url, imageSrcSet: `${openingSmall.url} 1280w, ${openingLarge.url} 1920w`, imageSizes: "100vw", fetchPriority: "high" },
     ],
     scripts: [
       {

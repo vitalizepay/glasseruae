@@ -379,9 +379,8 @@ html:has(.reference-home) {
   overflow: hidden;
 }
 .reference-home .hero h1 .w > span {
-  animation: 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) forwards rise;
+  /* Keep the LCP headline visible from the server-rendered first paint. */
   display: inline-block;
-  transform: translateY(110%);
 }
 @keyframes rise {
   to {
@@ -403,6 +402,12 @@ html:has(.reference-home) {
   gap: 14px;
   margin-top: 36px;
   display: flex;
+}
+/* First-screen content must not wait for delayed entrance animations. */
+.reference-home .hero .fadeup {
+  opacity: 1;
+  animation: none;
+  transform: none;
 }
 .reference-home .fadeup {
   opacity: 0;
@@ -1279,7 +1284,13 @@ html:has(.reference-home) {
 }
 @media print {
   .reference-home .rv,
-  .reference-home .fadeup {
+  /* First-screen content must not wait for delayed entrance animations. */
+.reference-home .hero .fadeup {
+  opacity: 1;
+  animation: none;
+  transform: none;
+}
+.reference-home .fadeup {
     opacity: 1 !important;
     transform: none !important;
   }
