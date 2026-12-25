@@ -6,7 +6,7 @@ import image from "@/assets/projects/ad-curved-2.jpg.asset.json";
 const SLUG = "curved-glass-partitions-dubai";
 const TITLE = "Curved Glass Partitions in Dubai: A Practical Guide";
 const META_TITLE = "Curved Glass Partitions in Dubai & UAE";
-const DESC = "Hot bent and cold bent curved glass partitions for offices, retail and hospitality interiors in Dubai, Abu Dhabi and Sharjah. Tempered and laminated options, custom radii, fast turnaround.";
+const DESC = "Curved glass partitions in Dubai: hot bent and cold bent options for offices, retail and hospitality interiors. Tempered and laminated glass, custom radii.";
 const PUBLISHED = "2026-07-16";
 const MODIFIED = "2026-07-16";
 

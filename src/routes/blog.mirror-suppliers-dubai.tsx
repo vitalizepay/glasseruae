@@ -22,7 +22,7 @@ export const Route = createFileRoute("/blog/mirror-suppliers-dubai")({
   head: () =>
     buildBlogHead({
       slug: SLUG,
-      title: TITLE,
+      title: TITLE, seoTitle: "Mirror Suppliers in Dubai: The Complete Buyer's Guide",
       description: DESC,
       image: image.url,
       datePublished: PUBLISHED,
@@ -116,6 +116,8 @@ export const Route = createFileRoute("/blog/mirror-suppliers-dubai")({
         { to: "/glass-services", label: "All Glass Services" },
       ]}
       related={[
+        { to: "/blog/how-to-choose-a-mirror", label: "How to Choose a Mirror: 10 Practical Tips for Your Home" },
+        { to: "/blog/shower-glass-installation-guide-dubai", label: "Shower Glass Installation Guide Dubai" },
         { to: "/blog/back-painted-glass-dubai", label: "Back Painted Glass in Dubai: Colours, Uses and Cost" },
         { to: "/blog/curved-glass-dubai", label: "Curved Glass in Dubai: Uses, Fabrication and Cost Guide" },
         { to: "/blog/acoustic-glass-dubai", label: "Acoustic Glass in Dubai: How Soundproof Glass Works" },

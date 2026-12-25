@@ -2,9 +2,9 @@
 export const contractorsGuide = {
  "slug": "high-rise-glass-aluminium-contractors-dubai",
  "title": "High-Rise Glass & Aluminium Contractors in Dubai: A Complete Guide for Developers, Fit-Out Companies & Building Owners",
- "seoTitle": "High-Rise Glass & Aluminium Contractors in Dubai | Glasser UAE",
+ "seoTitle": "High-Rise Glass & Aluminium Contractors in Dubai | Glasser",
  "ogTitle": "High-Rise Glass & Aluminium Solutions in Dubai | Glasser UAE",
- "description": "Looking for reliable glass and aluminium contractors in Dubai? Glasser UAE provides glass partitions, aluminium works, facade solutions, installation, replacement and maintenance across the UAE.",
+ "description": "Glass and aluminium contractors in Dubai for high-rise projects: partitions, aluminium works, facade solutions, installation, replacement and maintenance.",
  "excerpt": "How developers, main contractors and fit-out companies can avoid common glass and aluminium problems on high-rise projects.",
  "date": "2026-10-30",
  "intro": [

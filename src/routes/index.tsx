@@ -11,7 +11,7 @@ const heroImage = uaeOpening.url;
 const shareImage = heroImage.startsWith("https://") ? heroImage : `https://www.glasseruae.com${heroImage}`;
 
 const TITLE = "Glass Partition & Aluminium Works Dubai | Glasser UAE";
-const DESC = "Glasser Technical Works provides glass partitions, shower glass, aluminium fabrication, glass railings and commercial glass solutions across Dubai, Sharjah and UAE.";
+const DESC = "Glass partitions, shower glass, aluminium fabrication, glass railings and commercial glass across Dubai, Sharjah and the UAE by Glasser Technical Works.";
 const URL = "https://www.glasseruae.com/";
 
 export const Route = createFileRoute("/")({

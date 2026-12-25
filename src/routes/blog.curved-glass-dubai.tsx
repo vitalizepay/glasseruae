@@ -5,7 +5,7 @@ import image from "@/assets/projects/ad-curved-1.jpg.asset.json";
 
 const SLUG = "curved-glass-dubai";
 const TITLE = "Curved Glass Dubai: Fabrication, Applications and Cost Guide";
-const DESC = "Curved glass Dubai guide — hot-bent vs cold-bent, tempered vs laminated, facade and interior uses, cost factors and how to choose a curved glass supplier in Dubai.";
+const DESC = "Curved glass Dubai guide — hot-bent vs cold-bent, tempered vs laminated, facade and interior uses, cost factors and how to choose a supplier.";
 const PUBLISHED = "2026-06-24";
 const MODIFIED = "2026-07-29";
 
@@ -22,7 +22,7 @@ export const Route = createFileRoute("/blog/curved-glass-dubai")({
   head: () =>
     buildBlogHead({
       slug: SLUG,
-      title: TITLE,
+      title: TITLE, seoTitle: "Curved Glass Dubai: Fabrication, Applications & Cost Guide",
       description: DESC,
       image: image.url,
       datePublished: PUBLISHED,
@@ -130,6 +130,9 @@ export const Route = createFileRoute("/blog/curved-glass-dubai")({
         { to: "/glass-partition-dubai", label: "Glass Partition Dubai" },
       ]}
       related={[
+        { to: "/blog/premium-architectural-glass-solutions-dubai", label: "Premium Architectural Glass Solutions in Dubai" },
+        { to: "/blog/curved-glass-partitions-dubai", label: "Curved Glass Partitions in Dubai: A Practical Guide" },
+        { to: "/blog/high-rise-building-facade-dubai", label: "High-Rise Building Facade Planning in Dubai" },
         { to: "/blog/curved-glass-partition-ideas-dubai", label: "Curved Glass Partition Ideas & Benefits for Dubai Offices" },
         { to: "/blog/acoustic-glass-dubai", label: "Acoustic Glass in Dubai: How Soundproof Glass Works" },
         { to: "/blog/back-painted-glass-dubai", label: "Back Painted Glass in Dubai: Colours, Uses and Cost" },

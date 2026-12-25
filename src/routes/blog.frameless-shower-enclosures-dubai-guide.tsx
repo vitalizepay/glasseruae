@@ -21,7 +21,7 @@ export const Route = createFileRoute("/blog/frameless-shower-enclosures-dubai-gu
   head: () =>
     buildBlogHead({
       slug: SLUG,
-      title: TITLE,
+      title: TITLE, seoTitle: "Frameless Shower Enclosures Dubai: Installation Guide",
       description: DESC,
       image,
       datePublished: PUBLISHED,

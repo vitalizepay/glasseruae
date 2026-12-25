@@ -104,7 +104,7 @@ export const Route = createFileRoute("/blog/aed-200k-commercial-glass-aluminium-
   head: () =>
     buildBlogHead({
       slug: SLUG,
-      title: TITLE,
+      title: TITLE, seoTitle: "AED 200K+ Commercial Glass & Aluminium Project Dubai",
       description: DESCRIPTION,
       image: curtainWall.url,
       datePublished: DATE,

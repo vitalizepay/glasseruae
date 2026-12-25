@@ -8,6 +8,7 @@ import { QuoteForm } from "@/components/site/QuoteForm";
 import { StickyCTA } from "@/components/site/StickyCTA";
 import { Button } from "@/components/ui/button";
 import { serviceWhatsAppUrl } from "@/lib/enquiries";
+import { SEO_LOCATIONS } from "@/lib/seo";
 
 export interface SeoSection {
   heading: string;
@@ -34,6 +35,8 @@ export interface SeoLandingProps {
   sections: SeoSection[];
   faqs: SeoFAQ[];
   areas?: string[];
+  /** Short list of links to the location pages. */
+  showAreaLinks?: boolean;
   relatedServices?: SeoRelated[];
   relatedProjects?: SeoRelated[];
   defaultService?: string;
@@ -131,6 +134,17 @@ export function SeoLanding(p: SeoLandingProps) {
                 </span>
               ))}
             </div>
+            {p.showAreaLinks && (
+              <div className="mt-10">
+                <h2 id="areas-we-serve-links" className="text-xl md:text-2xl text-navy font-medium mb-4">Areas we serve</h2>
+                <ul className="flex flex-wrap gap-x-6 gap-y-3 text-sm">
+                  {SEO_LOCATIONS.map((l) => (
+                    <li key={l.to}><Link to={l.to} className="text-navy underline underline-offset-4 hover:text-orange">Glass partitions in {l.label}</Link></li>
+                  ))}
+                  <li><Link to="/areas-we-serve" className="text-navy underline underline-offset-4 hover:text-orange">All areas we serve</Link></li>
+                </ul>
+              </div>
+            )}
           </div>
         </section>
       )}

@@ -3,8 +3,8 @@ import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
-const T = "Shower Glass Dubai | Frameless Shower Enclosures | Glasser UAE";
-const D = "Frameless shower glass installation in Dubai — walk-in enclosures, sliding doors, hinged screens & wet-rooms. 10mm tempered glass, premium hardware, free survey.";
+const T = "Shower Glass Dubai | Frameless Shower Enclosures | Glasser";
+const D = "Frameless shower glass installation in Dubai — walk-in enclosures, sliding doors, hinged screens and wet rooms. 10mm tempered glass, free survey.";
 const URL = "https://www.glasseruae.com/shower-glass-dubai";
 
 const FAQS = [

@@ -4,7 +4,7 @@ import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
 const T = "Glass Partition Dubai | Frameless Offices | Glasser UAE";
-const D = "Premium glass partition installation in Dubai. Frameless, framed, acoustic & demountable systems for offices, clinics and retail. Free site survey across the UAE.";
+const D = "Glass partition installation in Dubai. Frameless, framed, acoustic & demountable systems for offices, clinics and retail. Free site survey across the UAE.";
 const URL = "https://www.glasseruae.com/glass-partition-dubai";
 
 const FAQS = [
@@ -82,7 +82,7 @@ export const Route = createFileRoute("/glass-partition-dubai")({
         ] },
       ]}
       faqs={FAQS}
-      areas={SERVICE_AREAS}
+      areas={SERVICE_AREAS} showAreaLinks
       relatedProjects={[...SEO_PROJECTS]}
       relatedServices={[
         { to: "/office-glass-partition-dubai", label: "Office Glass Partition Dubai" },

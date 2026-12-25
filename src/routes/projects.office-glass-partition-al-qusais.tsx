@@ -6,7 +6,7 @@ import partition from "@/assets/steel-partition.asset.json";
 import cabin from "@/assets/glass-office-cabin.jpg.asset.json";
 
 const T = "Office Glass Partition — Al Qusais Project | Glasser UAE";
-const D = "Frameless office glass partition project in Al Qusais, Dubai — 280 sqm fit-out completed in 9 days. Acoustic meeting rooms, branded manifestation, full DCD compliance.";
+const D = "Frameless office glass partition project in Al Qusais, Dubai — 280 sqm fit-out with acoustic meeting rooms, branded manifestation and DCD compliance.";
 const URL = "https://www.glasseruae.com/projects/office-glass-partition-al-qusais";
 
 export const Route = createFileRoute("/projects/office-glass-partition-al-qusais")({

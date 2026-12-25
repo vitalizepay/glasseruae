@@ -18,7 +18,7 @@ export const Route = createFileRoute("/blog/best-glass-partition-company-dubai")
   head: () =>
     buildBlogHead({
       slug: SLUG,
-      title: TITLE,
+      title: TITLE, seoTitle: "Best Glass Partition Company in Dubai (2026 Guide) | Glasser",
       description: DESC,
       image,
       datePublished: PUBLISHED,
@@ -43,6 +43,7 @@ export const Route = createFileRoute("/blog/best-glass-partition-company-dubai")
         { to: "/glass-partition-dubai", label: "Glass Partition Dubai" },
       ]}
       related={[
+        { to: "/blog/aed-300k-glass-partition-projects-dubai", label: "AED 300K+ Glass Partition Projects in Dubai" },
         { to: "/blog/office-glass-partition-cost-dubai", label: "Office Glass Partition Cost in Dubai (2026)" },
         { to: "/blog/glass-partitions-dubai-office-guide", label: "How to Choose the Right Glass Partition for Your Dubai Office" },
         { to: "/blog/acoustic-glass-dubai", label: "Acoustic Glass in Dubai: How Soundproof Glass Works" },

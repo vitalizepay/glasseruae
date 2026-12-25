@@ -24,7 +24,7 @@ const FAQS = [
 
 export const Route = createFileRoute("/blog/acoustic-glass-dubai")({
   head: () =>
-    buildBlogHead({ slug: SLUG, title: TITLE, description: DESC, image: img1.url, datePublished: PUBLISHED, dateModified: MODIFIED, faqs: FAQS }),
+    buildBlogHead({ slug: SLUG, title: TITLE, seoTitle: "Acoustic Glass in Dubai: Noise Reduction Guide | Glasser UAE", description: DESC, image: img1.url, datePublished: PUBLISHED, dateModified: MODIFIED, faqs: FAQS }),
   component: () => (
     <BlogPost
       h1="Acoustic Glass in Dubai: The Smart Solution for Noise Reduction in Modern Buildings"
@@ -56,6 +56,7 @@ export const Route = createFileRoute("/blog/acoustic-glass-dubai")({
           "Residential: apartments near busy roads, villas, high-rise towers, and bedrooms or living areas needing better acoustic comfort.",
           "Commercial: corporate offices, conference and meeting rooms, business centres, hotels and hospitality spaces.",
           "Specialised: control rooms, technical workspaces and facilities that need better acoustic separation.",
+          "Interior designers and fit-out contractors can include acoustic glazing in a wider glass package. See our page for a [glass contractor for interior fit-out companies in Dubai](/glass-solutions-interior-fit-out-dubai).",
         ], image: { src: img3.url, alt: "Installed acoustic glass office cabins with glazed transoms in Dubai" } },
         { heading: "How to Choose the Right Acoustic Glass System", paragraphs: [
           "1. Noise level — identify the existing external or internal noise conditions. 2. Glass configuration — select the appropriate laminated or insulated build-up. 3. Acoustic performance — review the required Rw or STC rating in the project specification. 4. Frame and sealing — frames, gaskets and perimeter seals must support the target. 5. Installation quality — poor installation causes sound leakage. 6. Project requirements — building design, safety, thermal performance and architectural specification.",

@@ -3,7 +3,7 @@ import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
-const T = "Glass Shopfront Dubai | Retail & F&B Specialists | Glasser UAE";
+const T = "Glass Shopfront Dubai | Retail & F&B Specialists | Glasser";
 const D = "Glass shopfront installation in Dubai for retail, F&B and showroom spaces. Frameless storefronts, sliding & pivot entries, branded vinyl & overnight install.";
 const URL = "https://www.glasseruae.com/glass-shopfront-dubai";
 
@@ -71,6 +71,7 @@ export const Route = createFileRoute("/glass-shopfront-dubai")({
         { to: "/glass-door-installation-dubai", label: "Glass Door Installation Dubai" },
         { to: "/glass-facade-dubai", label: "Glass Facade Dubai" },
         { to: "/aluminium-works-dubai", label: "Aluminium Works Dubai" },
+        { to: "/blog/glass-shopfront-installation-guide", label: "Guide: Glass Shopfront Installation" },
       ]}
     />
   ),

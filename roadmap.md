@@ -89,3 +89,8 @@
 # Company project figures alignment (unpublished)
 - [x] Align the trust line, conflicting project totals, experience dates and neutral client wording without altering homepage media.
 - [x] Verify source search, desktop/mobile content, build and all 18 regression tests; nothing published.
+
+# Fit-out SEO: internal links, titles and descriptions (unpublished)
+- [x] Link skylight page from Services, Glass Services and Glass Facade; add an "Areas we serve" link list to the glass partition, office partition and fit-out pages.
+- [x] Add contextual fit-out links to the office partition, acoustic glass, glass door, smart glass and interior design articles; give every article at least 3 related links besides the Blog list.
+- [x] Shorten all titles to 60 characters or fewer and descriptions to 160 or fewer; verify build, 18 tests, desktop and mobile; nothing published.

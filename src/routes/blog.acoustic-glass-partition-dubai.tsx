@@ -41,7 +41,7 @@ export const Route = createFileRoute("/blog/acoustic-glass-partition-dubai")({
   head: () =>
     buildBlogHead({
       slug: SLUG,
-      title: TITLE,
+      title: TITLE, seoTitle: "Acoustic Glass Partition Dubai: Complete Guide (2026)",
       description: DESC,
       image: img1,
       datePublished: PUBLISHED,
@@ -81,6 +81,7 @@ export const Route = createFileRoute("/blog/acoustic-glass-partition-dubai")({
             "Meeting rooms are the highest-frequency application. In open-plan Dubai floors — coworking hubs in Business Bay and Al Quoz, corporate offices in DIFC and Downtown, mid-market fit-outs in Deira and Al Qusais — every booked meeting room competes with phone calls, keyboard noise and adjacent conversations. A 10.8mm single-glazed acoustic partition with sealed perimeters solves the standard case: voices become murmur, video calls stop bleeding, and the room earns its booking calendar. Phone booths and focus pods follow the same logic at a smaller footprint.",
             "Boardrooms and executive offices justify the double-glazed step-up. These rooms host conversations with real consequences — client negotiations, legal reviews, HR discussions, investor calls — and the cost of one overheard conversation dwarfs the price difference between single and double glazing. Boardroom packages typically combine a double-glazed acoustic envelope (6+16+10 build-up), acoustic doors with drop seals, and integrated media glazing for screens. Executive offices add a second requirement: acoustic privacy without visual separation, so the corner office keeps its skyline view from Sheikh Zayed Road or Dubai Marina while remaining a genuinely quiet space.",
             "Beyond offices, the same systems serve a wider UAE client base. Hotels use acoustic partitions between meeting and ballroom subdivisions and for suite separation. Clinics and wellness centres need confidential consultation rooms under UAE health-authority expectations for patient privacy. Law firms, financial advisors and recruitment agencies specify acoustic glass for interview rooms as a compliance matter, not a comfort one. Retail — especially high-end [glass shopfront Dubai](/glass-shopfront-dubai) projects — pairs street-facing glazing with acoustic internal partitions for VIP consultation areas. And villas across Dubai Hills, Jumeirah and Al Barsha use acoustic partitions for home offices and majlis spaces that host guests while the household continues around them. The pattern is consistent: wherever privacy and transparency need to coexist, acoustic glass is the system that delivers both.",
+            "For designers and contractors delivering the whole interior, we work as a [glass and aluminium contractor for fit-out companies](/glass-solutions-interior-fit-out-dubai), with acoustic partitions quoted alongside the rest of the glazing from your drawings or BOQ.",
           ],
         },
         {
@@ -114,6 +115,8 @@ export const Route = createFileRoute("/blog/acoustic-glass-partition-dubai")({
         { to: "/glass-door-installation-dubai", label: "Glass Door Installation Dubai" },
       ]}
       related={[
+        { to: "/blog/smart-glass-dubai", label: "Smart Glass in Dubai: Switchable Privacy Glass Guide" },
+        { to: "/blog/aed-300k-glass-partition-projects-dubai", label: "AED 300K+ Glass Partition Projects in Dubai" },
         { to: "/blog/acoustic-glass-dubai", label: "Acoustic Glass Dubai: Soundproof Glass Guide & Cost" },
         { to: "/blog/glass-and-aluminium-works-dubai", label: "Glass & Aluminium Works in Dubai: The Complete 2026 Guide" },
         { to: "/blog/office-glass-partition-cost-dubai", label: "Office Glass Partition Cost in Dubai (2026)" },

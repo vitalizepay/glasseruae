@@ -20,7 +20,7 @@ export const Route = createFileRoute("/blog/glass-partitions-dubai-office-guide"
   head: () =>
     buildBlogHead({
       slug: SLUG,
-      title: TITLE,
+      title: TITLE, seoTitle: "How to Choose a Glass Partition for Your Dubai Office",
       description: DESC,
       image,
       datePublished: PUBLISHED,
@@ -69,6 +69,7 @@ export const Route = createFileRoute("/blog/glass-partitions-dubai-office-guide"
           heading: "Choosing a Glass Partition Supplier in Dubai",
           paragraphs: [
             "When selecting a glass partition contractor in Dubai, look for a licensed insured company, a portfolio of completed commercial projects, references from architects or designers, transparent pricing with a written quotation, and a warranty on materials and installation. Glasser Technical Works LLC has been installing glass partitions across Dubai, Abu Dhabi, and Sharjah since 2019.",
+            "If you are a designer or contractor pricing a complete interior, Glasser also works as a [glass contractor for interior fit-out companies](/glass-solutions-interior-fit-out-dubai), quoting partitions, doors and other glass items from your drawings or BOQ.",
           ],
         },
       ]}
@@ -78,6 +79,7 @@ export const Route = createFileRoute("/blog/glass-partitions-dubai-office-guide"
         { to: "/glass-door-installation-dubai", label: "Glass Door Installation" },
       ]}
       related={[
+        { to: "/blog/smart-glass-dubai", label: "Smart Glass in Dubai: Switchable Privacy Glass Guide" },
         { to: "/blog/aed-200k-commercial-glass-aluminium-project-dubai", label: "AED 200K+ Commercial Glass & Aluminium Project Dubai" },
         { to: "/blog/aed-300k-glass-partition-projects-dubai", label: "AED 300K+ Glass Partition Projects in Dubai" },
         { to: "/blog/office-glass-partition-cost-dubai", label: "Office Glass Partition Cost in Dubai (2026)" },

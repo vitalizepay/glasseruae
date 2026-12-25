@@ -4,7 +4,7 @@ import { SERVICE_AREAS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 import officePhoto from "@/assets/projects/office-glass-partitions-corporate.jpg.asset.json";
 
-const T = "Office Glass Partitions Dubai for Fit-Out Projects | Glasser UAE";
+const T = "Office Glass Partitions Dubai for Fit-Out Projects | Glasser";
 const D = "Plan office glass partitions in Dubai with Glasser UAE. Meeting rooms, glass doors and aluminium framing for fit-out contractors, designers and office owners.";
 const URL = "https://www.glasseruae.com/office-glass-partition-dubai";
 const FAQS = [
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/office-glass-partition-dubai")({
       { heading: "Dubai office access and installation planning", paragraphs: ["Dubai office buildings may have restrictions on working hours, loading bays, lifts and material movement. Review these with building management before committing to an installation sequence. Large panels and concealed floor hardware can introduce additional coordination requirements.", "For occupied premises, agree how work areas will be separated, adjacent finishes protected and deliveries scheduled. Programme depends on approvals, surveyed conditions, selected materials and site readiness; no single turnaround applies to every fit-out."] },
     ]}
     gallery={[{ src: officePhoto.url, alt: "Office glass partitions and meeting-room doors from the existing Glasser project image collection" }]}
-    faqs={FAQS} areas={SERVICE_AREAS}
+    faqs={FAQS} areas={SERVICE_AREAS} showAreaLinks
     relatedProjects={[{ to: "/blog/premium-glass-partitions-dubai-aed-400k-project", label: "Completed AED 400,000 Dubai partition order" }, { to: "/blog/glass-aluminium-interior-design-companies-dubai", label: "Glass and aluminium coordination for interior designers" }]}
     relatedServices={[{ to: "/glass-partition-dubai", label: "Glass partitions" }, { to: "/glass-door-installation-dubai", label: "Glass doors and hardware" }, { to: "/services/custom-mirrors-dubai", label: "Custom mirrors" }, { to: "/aluminium-works-dubai", label: "Aluminium project scope" }]}
   />,

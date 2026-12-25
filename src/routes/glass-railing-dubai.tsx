@@ -3,7 +3,7 @@ import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
-const T = "Glass Railing Dubai | Frameless Balustrades & Staircases | Glasser UAE";
+const T = "Glass Railing Dubai | Frameless Balustrades & Staircases";
 const D = "Frameless glass railings & balustrades in Dubai — balconies, staircases, pool surrounds, mezzanines. Structural laminated glass with U-channel or spigot fixing.";
 const URL = "https://www.glasseruae.com/glass-railing-dubai";
 

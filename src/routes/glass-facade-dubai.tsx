@@ -3,8 +3,8 @@ import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
-const T = "Glass Facade Dubai | Curtain Walls & Structural Glazing | Glasser UAE";
-const D = "Architectural glass facades in Dubai — curtain walls, structural glazing, spider systems, ventilated facades. Engineered to UAE wind & thermal performance specs.";
+const T = "Glass Facade Dubai | Curtain Walls & Structural Glazing";
+const D = "Architectural glass facades in Dubai — curtain walls, structural glazing, spider systems, ventilated facades. Engineered to UAE wind & thermal specs.";
 const URL = "https://www.glasseruae.com/glass-facade-dubai";
 
 const FAQS = [
@@ -75,6 +75,8 @@ export const Route = createFileRoute("/glass-facade-dubai")({
         { to: "/aluminium-works-dubai", label: "Aluminium Works Dubai" },
         { to: "/blog/curved-glass-dubai", label: "Guide: Curved Glass in Dubai" },
         { to: "/glass-shopfront-dubai", label: "Glass Shopfront Dubai" },
+        { to: "/skylight-installation-dubai", label: "Skylight Installation Dubai" },
+        { to: "/blog/high-rise-building-facade-dubai", label: "Guide: High-Rise Facade Planning in Dubai" },
       ]}
     />
   ),

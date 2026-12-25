@@ -3,8 +3,8 @@ import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
-const T = "Glass Door Installation Dubai | Frameless & Pivot Doors | Glasser UAE";
-const D = "Frameless glass door installation in Dubai — single, double, pivot, sliding & automatic. Office, retail, villa, hotel & shopfront applications. Free survey UAE-wide.";
+const T = "Glass Door Installation Dubai | Frameless & Pivot Doors";
+const D = "Frameless glass door installation in Dubai — single, double, pivot, sliding & automatic. Office, retail, villa & hotel applications. Free survey UAE-wide.";
 const URL = "https://www.glasseruae.com/glass-door-installation-dubai";
 
 const FAQS = [
@@ -70,6 +70,7 @@ export const Route = createFileRoute("/glass-door-installation-dubai")({
         { to: "/glass-shopfront-dubai", label: "Glass Shopfront Dubai" },
         { to: "/office-glass-partition-dubai", label: "Office Glass Partition Dubai" },
         { to: "/services/aluminium-doors-dubai", label: "Aluminium Doors" },
+        { to: "/blog/glass-doors-dubai", label: "Guide: Choosing a Glass Door System" },
       ]}
     />
   ),

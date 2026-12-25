@@ -3,8 +3,8 @@ import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
-const T = "Skylight Installation Dubai | Glass Roof Lights | Glasser UAE";
-const D = "Skylight installation in Dubai — fixed, vented and pyramid glass skylights for villas, atriums and commercial spaces. Laminated solar-control glazing, full DM compliance.";
+const T = "Skylight Installation Dubai | Glass Roof Lights | Glasser";
+const D = "Skylight installation in Dubai — fixed, vented and pyramid glass skylights for villas, atriums and commercial spaces. Laminated solar-control glazing.";
 const URL = "https://www.glasseruae.com/skylight-installation-dubai";
 
 const FAQS = [

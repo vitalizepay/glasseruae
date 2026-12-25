@@ -7,8 +7,8 @@ import vanityMirror from "@/assets/marble-vanity-mirror.jpg.asset.json";
 import officeCabin from "@/assets/glass-office-cabin.jpg.asset.json";
 import { Button } from "@/components/ui/button";
 
-const T = "Glass Services Dubai | Partitions, Facades, Shopfronts, Mirrors, Railings UAE";
-const D = "Premium glass and aluminium services in Dubai UAE — partitions, facades, shopfronts, mirrors, enclosures, skylights, railings, cladding, windows, doors. Expert installation across all Emirates.";
+const T = "Glass Services Dubai | Partitions, Facades, Shopfronts";
+const D = "Glass services in Dubai and across the UAE: partitions, facades, shopfronts, mirrors, shower enclosures, skylights, railings, aluminium windows and doors.";
 const K = "glass partitions Dubai, glass facades UAE, shopfront glass Dubai, mirror installation UAE, glass railings Dubai, glass enclosures UAE, skylights Dubai, aluminium cladding UAE, aluminium windows Dubai, glass balustrades UAE";
 const URL = "https://www.glasseruae.com/glass-services";
 
@@ -379,6 +379,11 @@ function GlassServicesPage() {
                       {para}
                     </p>
                   ))}
+                  {s.id === "skylights" && (
+                    <p className="mb-5 leading-relaxed" style={{ color: INK, fontSize: 16 }}>
+                      Read more about <Link to="/skylight-installation-dubai" className="underline underline-offset-4" style={{ color: NAVY }}>skylight installation in Dubai</Link>.
+                    </p>
+                  )}
                 </div>
                 <div className="md:col-span-3 order-1 md:order-2 flex md:justify-end items-start">
                   <span style={{ ...DM_SERIF, color: GOLD, fontSize: 72, lineHeight: 1 }}>{s.num}</span>

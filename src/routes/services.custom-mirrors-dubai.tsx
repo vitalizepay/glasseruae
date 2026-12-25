@@ -3,7 +3,7 @@ import { ServicePage } from "@/components/site/ServicePage";
 import { relatedFor } from "@/lib/services";
 
 const SLUG = "custom-mirrors-dubai";
-const T = "Custom Mirrors Dubai | Bespoke Mirror Installation | Glasser UAE";
+const T = "Custom Mirrors Dubai | Bespoke Mirror Installation | Glasser";
 const D = "Bespoke custom mirror installation in Dubai. Glasser UAE crafts and installs custom mirrors for hotels, retail and private homes across the UAE. Free quote.";
 const URL = `https://www.glasseruae.com/services/${SLUG}`;
 

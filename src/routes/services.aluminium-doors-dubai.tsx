@@ -3,7 +3,7 @@ import { ServicePage } from "@/components/site/ServicePage";
 import { relatedFor } from "@/lib/services";
 
 const SLUG = "aluminium-doors-dubai";
-const T = "Aluminium Doors Dubai | Sliding, Pivot & Folding Systems | Glasser UAE";
+const T = "Aluminium Doors Dubai | Sliding, Pivot & Folding Systems";
 const D = "Premium aluminium doors in Dubai — sliding, pivot and folding systems by Glasser UAE. Architectural finishes, UAE-ready engineering. Get a free quote today.";
 const URL = `https://www.glasseruae.com/services/${SLUG}`;
 

@@ -22,7 +22,7 @@ export const Route = createFileRoute("/blog/smart-glass-dubai")({
   head: () =>
     buildBlogHead({
       slug: SLUG,
-      title: META_TITLE,
+      title: META_TITLE, seoTitle: "Smart Glass Dubai: Switchable Privacy Glass Guide | Glasser",
       description: DESC,
       image: image.url,
       datePublished: PUBLISHED,
@@ -62,6 +62,7 @@ export const Route = createFileRoute("/blog/smart-glass-dubai")({
             "**Luxury villa bathrooms.** In Palm Jumeirah, Emirates Hills and Dubai Hills villas we increasingly replace the frosted [shower glass](/shower-glass-dubai) with switchable panels — clear to show the marble when guests visit, frosted at the flick of a switch for privacy.",
             "**Retail and showroom windows.** F&B and fashion tenants in City Walk and Mall of the Emirates use smart glass as a display device: clear during trading hours, opaque with projected content after hours.",
             "**Reception and lobby partitions.** Pairs well with [curved glass partitions](/blog/curved-glass-partition-ideas-dubai) — the curve gives the design language, the switchable film gives the function.",
+            "Interior designers and fit-out contractors who want switchable glass priced with the rest of the interior glazing can see how we work as a [glass contractor for interior fit-out companies](/glass-solutions-interior-fit-out-dubai).",
           ],
         },
         {
@@ -112,6 +113,7 @@ export const Route = createFileRoute("/blog/smart-glass-dubai")({
         { to: "/aluminium-works-dubai", label: "Aluminium Works" },
       ]}
       related={[
+        { to: "/blog/curved-glass-partitions-dubai", label: "Curved Glass Partitions in Dubai: A Practical Guide" },
         { to: "/blog/acoustic-glass-dubai", label: "Acoustic Glass in Dubai: How Soundproof Glass Works" },
         { to: "/blog/office-glass-partition-cost-dubai", label: "Office Glass Partition Cost in Dubai (2026)" },
         { to: "/blog/curved-glass-partition-ideas-dubai", label: "Curved Glass Partition Ideas for Dubai Offices" },

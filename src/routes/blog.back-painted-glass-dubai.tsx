@@ -21,7 +21,7 @@ export const Route = createFileRoute("/blog/back-painted-glass-dubai")({
   head: () =>
     buildBlogHead({
       slug: SLUG,
-      title: TITLE,
+      title: TITLE, seoTitle: "Back Painted Glass in Dubai: Colours, Uses and Cost",
       description: DESC,
       image: image.url,
       datePublished: PUBLISHED,
@@ -124,6 +124,8 @@ export const Route = createFileRoute("/blog/back-painted-glass-dubai")({
         { to: "/services", label: "Services Overview" },
       ]}
       related={[
+        { to: "/blog/smart-glass-dubai", label: "Smart Glass in Dubai: Switchable Privacy Glass Guide" },
+        { to: "/blog/how-to-choose-a-mirror", label: "How to Choose a Mirror: 10 Practical Tips for Your Home" },
         { to: "/blog/mirror-suppliers-dubai", label: "Mirror Suppliers in Dubai: The Complete Buyer's Guide" },
         { to: "/blog/curved-glass-dubai", label: "Curved Glass in Dubai: Uses, Fabrication and Cost Guide" },
         { to: "/blog/acoustic-glass-dubai", label: "Acoustic Glass in Dubai: How Soundproof Glass Works" },

@@ -99,6 +99,7 @@ export const Route = createFileRoute("/blog/shower-glass-installation-guide-duba
         { to: "/services/custom-mirrors-dubai", label: "Custom Mirrors" },
       ]}
       related={[
+        { to: "/blog/how-to-choose-a-mirror", label: "How to Choose a Mirror: 10 Practical Tips for Your Home" },
         { to: "/blog/frameless-shower-enclosures-dubai-guide", label: "Frameless Shower Enclosures Dubai: What to Expect" },
         { to: "/blog/mirror-suppliers-dubai", label: "Mirror Suppliers in Dubai — Complete Buyer's Guide" },
         { to: "/blog/office-glass-partition-cost-dubai", label: "Office Glass Partition Cost in Dubai (2026)" },

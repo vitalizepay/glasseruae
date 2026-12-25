@@ -114,6 +114,8 @@ export const Route = createFileRoute("/blog/aluminium-fabrication-services-dubai
         { to: "/services/aluminium-doors-dubai", label: "Aluminium Doors" },
       ]}
       related={[
+        { to: "/blog/high-rise-glass-aluminium-contractors-dubai", label: "High-Rise Glass & Aluminium Contractors in Dubai" },
+        { to: "/blog/aluminium-vs-upvc-windows-dubai", label: "Aluminium vs uPVC Windows in Dubai: Which Is Better?" },
         { to: "/blog/glass-shopfront-installation-guide", label: "Glass Shopfront Installation Guide Dubai" },
         { to: "/blog/office-glass-partition-cost-dubai", label: "Office Glass Partition Cost in Dubai (2026)" },
         { to: "/blog/best-glass-partition-company-dubai", label: "Best Glass Partition Company in Dubai (2026)" },

@@ -35,7 +35,7 @@ export const Route = createFileRoute("/services/")({
           From bespoke partitions to full architectural facades — explore our complete range of services.
         </Reveal>
         <Reveal as="p" className="mt-4 text-muted-foreground max-w-2xl mx-auto px-6 font-light" delay={0.4} y={40}>
-          Planning a commercial interior? See our <Link to="/glass-solutions-interior-fit-out-dubai" className="text-navy underline underline-offset-4">glass and aluminium solutions for fit-out companies</Link>.
+          Planning a commercial interior? See our <Link to="/glass-solutions-interior-fit-out-dubai" className="text-navy underline underline-offset-4">glass and aluminium solutions for fit-out companies</Link>. For daylight from above, see <Link to="/skylight-installation-dubai" className="text-navy underline underline-offset-4">skylight installation in Dubai</Link>.
         </Reveal>
       </div>
       <Services />

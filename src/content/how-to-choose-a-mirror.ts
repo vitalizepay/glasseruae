@@ -72,6 +72,7 @@ export const mirrorTips = {
     { to: "/shower-glass-dubai", label: "Shower Glass Dubai" },
   ],
   related: [
+    { to: "/blog/shower-glass-installation-guide-dubai", label: "Shower Glass Installation Guide Dubai" },
     { to: "/blog/mirror-suppliers-dubai", label: "Mirror Suppliers in Dubai: The Complete Buyer's Guide" },
     { to: "/blog/back-painted-glass-dubai", label: "Back Painted Glass in Dubai: Colours, Uses and Cost" },
   ],

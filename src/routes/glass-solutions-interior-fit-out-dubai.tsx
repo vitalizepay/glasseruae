@@ -4,7 +4,7 @@ import { SERVICE_AREAS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 import officePhoto from "@/assets/projects/office-glass-partitions-corporate.jpg.asset.json";
 
-const T = "Glass Contractor for Interior Fit-Out Companies in Dubai | Glasser";
+const T = "Glass Contractor for Interior Fit-Out Companies in Dubai";
 const D = "Glass partitions, shower glass, mirrors and railings for Dubai fit-outs. Send drawings or a BOQ for an itemised quotation.";
 const FITOUT_WHATSAPP = "https://wa.me/971568400838?text=Hi%20Glasser%2C%20I%20have%20a%20fit-out%20project%20and%20would%20like%20a%20quotation.%20I%20can%20share%20drawings%20or%20a%20BOQ.";
 const URL = "https://www.glasseruae.com/glass-solutions-interior-fit-out-dubai";
@@ -42,7 +42,7 @@ export const Route = createFileRoute("/glass-solutions-interior-fit-out-dubai")(
       { heading: "Coverage across the UAE", paragraphs: ["Glasser serves projects in Dubai, including Business Bay, DIFC, Downtown, Dubai Marina, JVC and Al Barsha, and accepts enquiries from Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain. Building access rules, working hours and logistics are reviewed for each site before the programme is agreed."] },
     ]}
     gallery={[{ src: officePhoto.url, alt: "Office glass partitions and meeting-room doors from the Glasser project image collection" }]}
-    faqs={FAQS} areas={SERVICE_AREAS}
+    faqs={FAQS} areas={SERVICE_AREAS} showAreaLinks
     relatedProjects={[{ to: "/blog/premium-glass-partitions-dubai-aed-400k-project", label: "Completed AED 400,000 Dubai partition order" }, { to: "/blog/glass-aluminium-interior-design-companies-dubai", label: "Glass coordination guide for interior designers" }]}
     relatedServices={[{ to: "/office-glass-partition-dubai", label: "Office glass partitions" }, { to: "/glass-door-installation-dubai", label: "Glass doors" }, { to: "/blog/back-painted-glass-dubai", label: "Back-painted glass" }, { to: "/shower-glass-dubai", label: "Shower glass" }, { to: "/glass-railing-dubai", label: "Glass railings" }]}
   />,

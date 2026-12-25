@@ -12,7 +12,7 @@ export interface LocationProps {
 
 export function locationHead(p: LocationProps) {
   const URL = `https://www.glasseruae.com/${p.slug}`;
-  const T = `Glass Partition ${p.area} | Office & Retail Specialists | Glasser UAE`;
+  const T = `Glass Partition ${p.area} | Office & Retail | Glasser UAE`;
   const D = `Plan glass partitions for a project in ${p.area}. Discuss office, retail and residential glazing, doors, finishes and site requirements with Glasser UAE.`;
   const FAQS = [
     { q: `How is installation scheduled in ${p.area}?`, a: "Share your target programme and site constraints. Surveyed dimensions, approved specifications, material availability and site readiness determine the agreed schedule." },

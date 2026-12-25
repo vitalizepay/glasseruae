@@ -3,7 +3,7 @@ import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
-const T = "Aluminium Works Dubai | Doors, Windows, Cladding | Glasser UAE";
+const T = "Aluminium Works Dubai | Doors, Windows, Cladding | Glasser";
 const D = "Comprehensive aluminium works in Dubai — doors, windows, curtain walls, cladding and custom fabrication. Licensed contractor serving the UAE since 2019.";
 const URL = "https://www.glasseruae.com/aluminium-works-dubai";
 
@@ -78,6 +78,7 @@ export const Route = createFileRoute("/aluminium-works-dubai")({
         { to: "/services/aluminium-doors-dubai", label: "Aluminium Doors Dubai" },
         { to: "/services/aluminium-windows-dubai", label: "Aluminium Windows Dubai" },
         { to: "/glass-facade-dubai", label: "Glass Facade Dubai" },
+        { to: "/blog/aluminium-vs-upvc-windows-dubai", label: "Guide: Aluminium vs uPVC Windows" },
       ]}
     />
   ),

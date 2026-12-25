@@ -6,7 +6,7 @@ import { QuoteForm } from "@/components/site/QuoteForm";
 import { SEO_LOCATIONS, BUSINESS_OPENING_HOURS, BUSINESS_SAME_AS } from "@/lib/seo";
 import { MapPin, ArrowRight } from "lucide-react";
 
-const T = "Areas We Serve | Glass & Aluminium Across the UAE | Glasser UAE";
+const T = "Areas We Serve | Glass & Aluminium Across the UAE | Glasser";
 const D = "Glasser Technical Works covers Dubai, Sharjah, Ajman and Abu Dhabi — including Al Qusais, Al Nahda, Deira, Business Bay, Dubai Marina, JVC and more.";
 const URL = "https://www.glasseruae.com/areas-we-serve";
 
