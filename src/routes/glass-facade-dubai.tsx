@@ -37,7 +37,7 @@ export const Route = createFileRoute("/glass-facade-dubai")({
       eyebrow="Facade · Dubai"
       h1="Glass Facade Dubai"
       crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Glass Facade Dubai" }]}
-      intro="Engineered glass facades for towers, mixed-use buildings, villas and commercial podiums across Dubai. From conventional stick-system curtain walls to unitised cassette facades and spider-bolted structural glazing — we deliver the complete design-build envelope."
+      intro="Glasser Technical Works LLC designs, supplies and installs glass facades in Dubai for towers, mixed-use buildings, villas and commercial podiums. Systems include stick-system curtain walls, unitised facades, structural glazing and spider-bolted glass. Share your architectural drawings and specification so we can review the scope and prepare an itemised quotation."
       defaultService="Glass Facade Dubai"
       benefits={[
         "Stick & unitised curtain wall systems",

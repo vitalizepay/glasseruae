@@ -1,3 +1,4 @@
+import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion, AnimatePresence } from "framer-motion";
@@ -376,6 +377,7 @@ export const Route = createFileRoute("/projects/")({
     ],
     links: [{ rel: "canonical", href: URL }],
     scripts: [
+      { type: "application/ld+json", children: JSON.stringify(breadcrumbJsonLd([{ label: "Home", to: "/" }, { label: "Projects" }])) },
       {
         type: "application/ld+json",
         children: JSON.stringify({

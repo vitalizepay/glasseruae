@@ -1,3 +1,5 @@
+import { faqJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Layout } from "@/components/site/Layout";
@@ -158,6 +160,8 @@ export const Route = createFileRoute("/glass-services")({
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap" },
     ],
     scripts: [
+      { type: "application/ld+json", children: JSON.stringify(faqJsonLd(FAQS)) },
+      { type: "application/ld+json", children: JSON.stringify(breadcrumbJsonLd([{ label: "Home", to: "/" }, { label: "Glass Services" }])) },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -477,11 +481,9 @@ function GlassServicesPage() {
                         {isOpen ? "−" : "+"}
                       </span>
                     </button>
-                    {isOpen && (
-                      <p className="pb-6 pr-12 leading-relaxed" style={{ color: SUB, fontSize: 16 }}>
-                        {f.a}
-                      </p>
-                    )}
+                    <p hidden={!isOpen} className="pb-6 pr-12 leading-relaxed" style={{ color: SUB, fontSize: 16 }}>
+                      {f.a}
+                    </p>
                   </div>
                 );
               })}

@@ -53,6 +53,7 @@ export const Route = createFileRoute("/projects/premium-waterfront-glass-palm-ju
         { src: facade.url, alt: "Glass and Aluminium Company Dubai waterfront facade" },
       ]}
       relatedService={{ to: "/glass-facade-dubai", label: "Glass Facade Dubai" }}
+      relatedLocation={{ to: "/areas-we-serve", label: "Areas we serve in Dubai" }}
     />
   ),
 });

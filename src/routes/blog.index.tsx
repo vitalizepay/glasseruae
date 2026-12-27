@@ -1,3 +1,4 @@
+import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
 import partition from "@/assets/service-partition.jpg";
@@ -76,6 +77,7 @@ export const Route = createFileRoute("/blog/")({
     ],
     links: [{ rel: "canonical", href: URL }],
     scripts: [
+      { type: "application/ld+json", children: JSON.stringify(breadcrumbJsonLd([{ label: "Home", to: "/" }, { label: "Blog" }])) },
       {
         type: "application/ld+json",
         children: JSON.stringify({

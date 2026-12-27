@@ -17,6 +17,7 @@ export interface ProjectShowcaseProps {
   testimonial?: { quote: string; author: string };
   gallery: { src: string; alt: string }[];
   relatedService: { to: string; label: string };
+  relatedLocation: { to: string; label: string };
 }
 
 export function ProjectShowcase(p: ProjectShowcaseProps) {
@@ -91,6 +92,10 @@ export function ProjectShowcase(p: ProjectShowcaseProps) {
           <p className="text-sm uppercase tracking-[0.3em] text-orange font-semibold">Service</p>
           <Link to={p.relatedService.to} className="mt-2 inline-flex items-center gap-2 text-navy text-2xl font-light hover:text-orange transition">
             {p.relatedService.label} <ArrowRight size={18} />
+          </Link>
+          <p className="mt-10 text-sm uppercase tracking-[0.3em] text-orange font-semibold">Location</p>
+          <Link to={p.relatedLocation.to} className="mt-2 inline-flex items-center gap-2 text-navy text-2xl font-light hover:text-orange transition">
+            {p.relatedLocation.label} <ArrowRight size={18} />
           </Link>
         </div>
       </section>

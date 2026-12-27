@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
 import { ContactSection } from "@/components/site/ContactSection";
-import { BUSINESS_OPENING_HOURS, BUSINESS_SAME_AS } from "@/lib/seo";
+import { businessJsonLd, businessRef } from "@/lib/seo";
+import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
 const T = "Contact Glasser UAE — Free Glass & Aluminium Quote";
 const D = "Call +971 56 840 0838 or email sales@glasseruae.com. Free site survey and quote for glass partitions, shower enclosures, aluminium doors & windows in the UAE.";
@@ -19,26 +20,9 @@ export const Route = createFileRoute("/contact")({
     ],
     links: [{ rel: "canonical", href: "https://www.glasseruae.com/contact" }],
     scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "LocalBusiness",
-          name: "Glasser Technical Works LLC",
-          telephone: "+971568400838",
-          email: "sales@glasseruae.com",
-          url: "https://www.glasseruae.com/contact",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "Al Qusais Industrial Area 3",
-            addressLocality: "Dubai",
-            addressCountry: "AE",
-          },
-          areaServed: ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "UAE"],
-          sameAs: BUSINESS_SAME_AS,
-          openingHoursSpecification: BUSINESS_OPENING_HOURS,
-        }),
-      },
+      { type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "ContactPage", name: T, url: "https://www.glasseruae.com/contact", description: D, mainEntity: businessRef() }) },
+      { type: "application/ld+json", children: JSON.stringify(businessJsonLd({ areaServed: ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "UAE"] })) },
+      { type: "application/ld+json", children: JSON.stringify(breadcrumbJsonLd([{ label: "Home", to: "/" }, { label: "Contact" }])) },
     ],
   }),
   component: () => (

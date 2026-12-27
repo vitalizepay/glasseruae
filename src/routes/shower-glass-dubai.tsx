@@ -36,7 +36,7 @@ export const Route = createFileRoute("/shower-glass-dubai")({
       eyebrow="Bath · Dubai"
       h1="Shower Glass Dubai"
       crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Shower Glass Dubai" }]}
-      intro="Premium frameless shower glass enclosures supplied and installed across Dubai. We work with villa owners, interior designers, fit-out contractors and developers — fitting walk-in screens, sliding doors, hinged enclosures and luxury wet-room glass."
+      intro="Glasser Technical Works LLC supplies and installs frameless shower glass in Dubai. We fit walk-in screens, sliding doors, hinged enclosures and wet-room glass for villa owners, interior designers, fit-out contractors and developers. Send bathroom photos, sizes or drawings, or request a site survey, for an itemised quotation."
       defaultService="Shower Glass Dubai"
       benefits={[
         "10mm tempered safety glass as standard",

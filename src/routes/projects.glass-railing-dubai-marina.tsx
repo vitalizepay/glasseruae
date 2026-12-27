@@ -41,6 +41,7 @@ export const Route = createFileRoute("/projects/glass-railing-dubai-marina")({
         { src: facade.url, alt: "Marina balcony glass railing installation" },
       ]}
       relatedService={{ to: "/glass-railing-dubai", label: "Glass Railing Dubai" }}
+      relatedLocation={{ to: "/glass-partition-dubai-marina", label: "Glass work in Dubai Marina" }}
     />
   ),
 });

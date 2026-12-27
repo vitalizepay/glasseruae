@@ -94,3 +94,10 @@
 - [x] Link skylight page from Services, Glass Services and Glass Facade; add an "Areas we serve" link list to the glass partition, office partition and fit-out pages.
 - [x] Add contextual fit-out links to the office partition, acoustic glass, glass door, smart glass and interior design articles; give every article at least 3 related links besides the Blog list.
 - [x] Shorten all titles to 60 characters or fewer and descriptions to 160 or fewer; verify build, 18 tests, desktop and mobile; nothing published.
+
+## SEO and AEO structured data, direct answers and FAQs (unpublished)
+- [x] One business @id referenced from Service and BlogPosting; breadcrumbs, AboutPage, ContactPage added
+- [x] Custom mirrors page expanded; direct answers on ten service pages; FAQs on /services, /glass-services, /areas-we-serve
+- [x] Area paragraphs, project-to-location links, llms.txt Q&A, sitemap dates
+- [ ] Waits on owner: homepage FAQ answers shown on the page differ from the ones sent to search engines
+- [ ] Waits on publishing: Google Rich Results check on the live site

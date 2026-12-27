@@ -53,6 +53,7 @@ export const Route = createFileRoute("/projects/office-glass-partition-installat
         { src: officeBlack.url, alt: "Luxury Glass Partition UAE matte black framing" },
       ]}
       relatedService={{ to: "/office-glass-partition-dubai", label: "Office Glass Partition Dubai" }}
+      relatedLocation={{ to: "/areas-we-serve", label: "Areas we serve in Dubai" }}
     />
   ),
 });

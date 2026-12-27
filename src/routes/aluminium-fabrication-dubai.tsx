@@ -35,7 +35,7 @@ export const Route = createFileRoute("/aluminium-fabrication-dubai")({
       eyebrow="Fabrication · Dubai"
       h1="Aluminium Fabrication Dubai"
       crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Aluminium Fabrication Dubai" }]}
-      intro="Our Al Qusais workshop produces precision-fabricated aluminium assemblies for fit-out contractors, architects, developers and end-clients across the UAE. CNC cutting, automated machining, gasketing and assembly are all handled in-house — which means tight tolerances, fast turn-around and direct accountability for quality."
+      intro="Glasser Technical Works LLC provides custom aluminium fabrication in Dubai for fit-out contractors, architects, developers and property owners. We fabricate doors, windows, pergolas, louvres, cladding sub-frames and bespoke architectural pieces, with cutting, machining and assembly handled in-house. Send drawings or a BOQ for an itemised quotation."
       defaultService="Aluminium Fabrication Dubai"
       benefits={[
         "In-house Al Qusais fabrication workshop",

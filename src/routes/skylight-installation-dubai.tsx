@@ -34,7 +34,7 @@ export const Route = createFileRoute("/skylight-installation-dubai")({
       eyebrow="Skylights · Dubai"
       h1="Skylight Installation Dubai"
       crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Skylight Installation Dubai" }]}
-      intro="Bespoke skylight design, supply and installation for Dubai villas, atriums, restaurants and commercial roof spaces. We engineer fixed, vented and pyramid skylight systems with solar-control laminated glass and fully waterproofed upstands."
+      intro="Glasser Technical Works LLC handles skylight installation in Dubai for villas, atriums, restaurants and commercial roofs. We design, supply and install fixed, vented and pyramid glass skylights with solar-control laminated glass and waterproofed upstands. Share roof drawings or photos and the opening size for an itemised quotation."
       defaultService="Skylight Installation Dubai"
       benefits={[
         "Fixed, vented & motorised skylights",

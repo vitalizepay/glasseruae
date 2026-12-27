@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ServicePage } from "@/components/site/ServicePage";
 import { relatedFor } from "@/lib/services";
+import { serviceJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
 const SLUG = "aluminium-doors-dubai";
 const T = "Aluminium Doors Dubai | Sliding, Pivot & Folding Systems";
@@ -19,6 +21,10 @@ export const Route = createFileRoute("/services/aluminium-doors-dubai")({
       { property: "og:type", content: "website" },
     ],
     links: [{ rel: "canonical", href: URL }],
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(serviceJsonLd("Aluminium Doors Dubai", URL, D)) },
+      { type: "application/ld+json", children: JSON.stringify(breadcrumbJsonLd([{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Aluminium Doors Dubai" }])) },
+    ],
   }),
   component: () => (
     <ServicePage

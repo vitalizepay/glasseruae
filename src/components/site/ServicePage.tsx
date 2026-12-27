@@ -26,9 +26,11 @@ export interface ServicePageProps {
   related: RelatedService[];
   faqs?: ServiceFAQ[];
   guide?: { to: string; label: string };
+  /** Longer guidance: question headings with paragraphs. */
+  sections?: { heading: string; paragraphs: ReactNode[] }[];
 }
 
-export function ServicePage({ h1, eyebrow, intro, featuresHeading, features, related, faqs, guide }: ServicePageProps) {
+export function ServicePage({ h1, eyebrow, intro, featuresHeading, features, related, faqs, guide, sections }: ServicePageProps) {
   return (
     <Layout>
       <section className="pt-32 pb-16 bg-surface">
@@ -60,6 +62,18 @@ export function ServicePage({ h1, eyebrow, intro, featuresHeading, features, rel
               </li>
             ))}
           </ul>
+          {sections && sections.length > 0 && (
+            <div className="mt-16 max-w-3xl space-y-10">
+              {sections.map((sec) => (
+                <article key={sec.heading}>
+                  <h2 className="text-2xl md:text-3xl text-navy font-medium mb-4">{sec.heading}</h2>
+                  {sec.paragraphs.map((para, j) => (
+                    <p key={j} className="text-muted-foreground font-light leading-relaxed mb-4">{para}</p>
+                  ))}
+                </article>
+              ))}
+            </div>
+          )}
         </div>
       </section>
 

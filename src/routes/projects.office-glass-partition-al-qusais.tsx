@@ -46,6 +46,7 @@ export const Route = createFileRoute("/projects/office-glass-partition-al-qusais
         { src: staircase.url, alt: "Glass partition installation detail — Al Qusais office" },
       ]}
       relatedService={{ to: "/office-glass-partition-dubai", label: "Office Glass Partition Dubai" }}
+      relatedLocation={{ to: "/glass-partition-al-qusais", label: "Glass partitions in Al Qusais" }}
     />
   ),
 });

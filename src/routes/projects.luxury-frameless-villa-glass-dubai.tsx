@@ -52,6 +52,7 @@ export const Route = createFileRoute("/projects/luxury-frameless-villa-glass-dub
         { src: facade.url, alt: "Luxury Glass Partition UAE villa facade" },
       ]}
       relatedService={{ to: "/glass-partition-dubai", label: "Frameless Glass Partitions Dubai" }}
+      relatedLocation={{ to: "/areas-we-serve", label: "Areas we serve in Dubai" }}
     />
   ),
 });

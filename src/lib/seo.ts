@@ -68,6 +68,35 @@ export const SEO_PROJECTS = [
   { to: "/projects/glass-railing-dubai-marina", label: "Glass Railing — Dubai Marina" },
 ] as const;
 
+export const BUSINESS_ID = "https://www.glasseruae.com/#business";
+
+/** Short reference to the LocalBusiness defined once on the homepage. */
+export function businessRef() {
+  return { "@type": "LocalBusiness", "@id": BUSINESS_ID, name: "Glasser Technical Works LLC" };
+}
+
+/** Core business details for pages that describe the business itself (contact, areas). */
+export function businessJsonLd(extra: Record<string, unknown> = {}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": BUSINESS_ID,
+    name: "Glasser Technical Works LLC",
+    url: "https://www.glasseruae.com",
+    telephone: "+971568400838",
+    email: "sales@glasseruae.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Al Qusais Industrial Area 3",
+      addressLocality: "Dubai",
+      addressCountry: "AE",
+    },
+    sameAs: BUSINESS_SAME_AS,
+    openingHoursSpecification: BUSINESS_OPENING_HOURS,
+    ...extra,
+  };
+}
+
 export function serviceJsonLd(name: string, url: string, description: string) {
   return {
     "@context": "https://schema.org",
@@ -75,21 +104,8 @@ export function serviceJsonLd(name: string, url: string, description: string) {
     name,
     url,
     description,
-    provider: {
-      "@type": "LocalBusiness",
-      name: "Glasser Technical Works LLC",
-      url: "https://www.glasseruae.com",
-      telephone: "+971568400838",
-      sameAs: BUSINESS_SAME_AS,
-      openingHoursSpecification: BUSINESS_OPENING_HOURS,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "Al Qusais Industrial Area 3",
-        addressLocality: "Dubai",
-        addressCountry: "AE",
-      },
-    },
-    areaServed: ["Dubai", "Abu Dhabi", "Sharjah", "Ajman"],
+    provider: businessRef(),
+    areaServed: { "@type": "Country", name: "United Arab Emirates" },
   };
 }
 
@@ -106,15 +122,7 @@ export function faqJsonLd(faqs: { q: string; a: string }[]) {
 }
 
 const SITE_ORIGIN = "https://www.glasseruae.com";
-const PUBLISHER = {
-  "@type": "Organization",
-  name: "Glasser Technical Works LLC",
-  url: SITE_ORIGIN,
-  logo: {
-    "@type": "ImageObject",
-    url: `${SITE_ORIGIN}/glasser-logo.png`,
-  },
-};
+const PUBLISHER = businessRef();
 
 export interface BlogHeadInput {
   slug: string;

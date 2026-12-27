@@ -41,6 +41,7 @@ export const Route = createFileRoute("/projects/aluminium-shopfront-sharjah")({
         { src: partition.url, alt: "Aluminium pivot entrance door in dark bronze finish" },
       ]}
       relatedService={{ to: "/glass-shopfront-dubai", label: "Glass Shopfront Dubai" }}
+      relatedLocation={{ to: "/glass-partition-sharjah", label: "Glass and aluminium in Sharjah" }}
     />
   ),
 });

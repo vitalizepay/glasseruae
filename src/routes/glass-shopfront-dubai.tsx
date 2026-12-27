@@ -34,7 +34,7 @@ export const Route = createFileRoute("/glass-shopfront-dubai")({
       eyebrow="Retail · Dubai"
       h1="Glass Shopfront Dubai"
       crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Glass Shopfront Dubai" }]}
-      intro="Frameless glass shopfronts for retail, F&B, salons, clinics and showrooms across Dubai's malls and high-street locations. We deliver mall-compliant storefront systems with overnight installation windows, branded vinyl manifestation and full Civil Defence approvals."
+      intro="Glasser Technical Works LLC supplies and installs glass shopfronts in Dubai for retail units, restaurants and cafés, salons, clinics and showrooms in malls and on the high street. The work covers frameless storefront glazing, sliding and pivot entrance doors and vinyl manifestation. Send drawings or site photos for an itemised quotation."
       defaultService="Glass Shopfront Dubai"
       benefits={[
         "12mm frameless tempered glass storefronts",

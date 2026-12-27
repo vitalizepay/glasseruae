@@ -41,6 +41,7 @@ export const Route = createFileRoute("/projects/shower-glass-installation-jvc")(
         { src: villa.url, alt: "Frameless shower screen detail in Dubai villa" },
       ]}
       relatedService={{ to: "/shower-glass-dubai", label: "Shower Glass Dubai" }}
+      relatedLocation={{ to: "/glass-partition-jvc", label: "Glass work in JVC" }}
     />
   ),
 });

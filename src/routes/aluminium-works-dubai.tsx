@@ -35,7 +35,8 @@ export const Route = createFileRoute("/aluminium-works-dubai")({
       eyebrow="Aluminium · Dubai"
       h1="Aluminium Works Dubai"
       crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Aluminium Works Dubai" }]}
-      intro={<>From thermally broken villa windows to large curtain-wall facades on commercial towers, Glasser delivers complete aluminium scope across Dubai and the wider UAE. We are a licensed specialist contractor with in-house fabrication, certified installers and direct supplier relationships with the region's leading aluminium systems. For a coordinated interior package, see our <Link to="/glass-solutions-interior-fit-out-dubai" className="text-navy underline underline-offset-4">glass and aluminium solutions for fit-out companies</Link>.</>}
+      intro="Glasser Technical Works LLC carries out aluminium works in Dubai and across the UAE, from villa windows and doors to curtain walls, cladding and custom fabrication for commercial buildings. We have operated since 2019 and handle fabrication and installation as one scope. Send drawings or a BOQ for an itemised quotation."
+      introExtra={<>For a coordinated interior package, see our <Link to="/glass-solutions-interior-fit-out-dubai" className="text-navy underline underline-offset-4">glass and aluminium solutions for fit-out companies</Link>.</>}
       defaultService="Aluminium Works Dubai"
       benefits={[
         "Aluminium doors — sliding, swing, folding & pivot",

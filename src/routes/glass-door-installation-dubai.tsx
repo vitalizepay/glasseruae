@@ -34,7 +34,7 @@ export const Route = createFileRoute("/glass-door-installation-dubai")({
       eyebrow="Doors · Dubai"
       h1="Glass Door Installation Dubai"
       crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Glass Door Installation Dubai" }]}
-      intro="Specialist glass door installation across Dubai — frameless single and double pivots, sliding glass doors, swing doors with patch fittings, and automatic entries. We supply, install and maintain glass door systems for offices, retail, F&B, clinics, villas and hotels."
+      intro="Glasser Technical Works LLC carries out glass door installation in Dubai for offices, retail units, restaurants, clinics, villas and hotels. We supply and fit frameless single and double doors, pivot doors, sliding doors, swing doors with patch fittings and automatic entrances. Send opening sizes, photos or drawings for an itemised quotation."
       defaultService="Glass Door Installation Dubai"
       benefits={[
         "Frameless single & double pivot doors",

@@ -4,6 +4,8 @@ import { About } from "@/components/site/About";
 import { WhyUs } from "@/components/site/WhyUs";
 import { Testimonials } from "@/components/site/Testimonials";
 import { CTA } from "@/components/site/CTA";
+import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { businessRef } from "@/lib/seo";
 
 const T = "About Glasser UAE — Dubai Glass & Aluminium Experts";
 const D = "Glasser Technical Works LLC — glass and aluminium project services for homes, offices and commercial interiors across the UAE.";
@@ -20,6 +22,10 @@ export const Route = createFileRoute("/about")({
       { property: "og:url", content: "https://www.glasseruae.com/about" },
     ],
     links: [{ rel: "canonical", href: "https://www.glasseruae.com/about" }],
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "AboutPage", name: T, url: "https://www.glasseruae.com/about", description: D, mainEntity: businessRef() }) },
+      { type: "application/ld+json", children: JSON.stringify(breadcrumbJsonLd([{ label: "Home", to: "/" }, { label: "About" }])) },
+    ],
   }),
   component: () => (
     <Layout>

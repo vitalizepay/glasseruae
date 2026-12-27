@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ServicePage } from "@/components/site/ServicePage";
 import { relatedFor } from "@/lib/services";
+import { serviceJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
 const SLUG = "aluminium-windows-dubai";
 const T = "Aluminium Windows Dubai | Thermal-Break Window Systems";
@@ -19,6 +21,10 @@ export const Route = createFileRoute("/services/aluminium-windows-dubai")({
       { property: "og:type", content: "website" },
     ],
     links: [{ rel: "canonical", href: URL }],
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(serviceJsonLd("Aluminium Windows Dubai", URL, D)) },
+      { type: "application/ld+json", children: JSON.stringify(breadcrumbJsonLd([{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Aluminium Windows Dubai" }])) },
+    ],
   }),
   component: () => (
     <ServicePage

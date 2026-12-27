@@ -34,7 +34,7 @@ export const Route = createFileRoute("/glass-railing-dubai")({
       eyebrow="Railings · Dubai"
       h1="Glass Railing Dubai"
       crumbs={[{ label: "Home", to: "/" }, { label: "Services", to: "/services" }, { label: "Glass Railing Dubai" }]}
-      intro="Frameless and stainless-supported glass railings installed across Dubai villas, towers, hotels and commercial projects. From cantilevered balcony balustrades to architectural feature staircases, every railing we deliver is engineered to UAE structural loads and DM approval requirements."
+      intro="Glasser Technical Works LLC designs and installs glass railings in Dubai for villas, towers, hotels and commercial projects. We fit frameless and stainless-supported balustrades to balconies, staircases, pool surrounds and mezzanines, using structural laminated glass with U-channel or spigot fixing. Share drawings or site photos for an itemised quotation."
       defaultService="Glass Railing Dubai"
       benefits={[
         "Frameless cantilevered (no top rail) balustrades",
