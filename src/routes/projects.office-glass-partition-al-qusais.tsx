@@ -33,12 +33,12 @@ export const Route = createFileRoute("/projects/office-glass-partition-al-qusais
       crumbs={[{ label: "Home", to: "/" }, { label: "Projects", to: "/projects" }, { label: "Al Qusais Office Partition" }]}
       title="Office Glass Partition — Al Qusais"
       location="Al Qusais Industrial Area, Dubai"
-      overview="A 280 square metre corporate office fit-out featuring frameless single-glazed partitions for open work zones and acoustic double-glazed partitions for meeting rooms, completed from survey to handover in 9 calendar days."
+      overview="A 280 square metre corporate office fit-out featuring frameless single-glazed partitions for open work zones and acoustic double-glazed partitions for meeting rooms, delivered from survey to handover."
       scope={["Site survey & CAD layout", "DCD & landlord NOC submittals", "6 acoustic meeting rooms", "12 frameless glass doors", "Branded vinyl manifestation", "Out-of-hours installation"]}
       materials={["10mm tempered glass — open areas", "6+12+6 acoustic double-glazed units", "Aluminium U-channel concealed framing", "Dorma BTS80 floor springs", "Brushed nickel hardware"]}
       challenge="The client occupied the floor during refurbishment and required the partition installation to happen without disrupting day-to-day operations or client visits."
-      solution="Glasser scheduled all glass installation across two consecutive weekends, working evening shifts to complete electrical penetrations and floor sealing. All glass was pre-cut and gasketed at our workshop so on-site time was minimised."
-      result="The full 280 sqm partition scope was delivered in 9 days, on budget and snag-free, with zero downtime for the operating team."
+      solution="Glasser scheduled all glass installation outside office hours, working weekend and evening shifts to complete electrical penetrations and floor sealing. All glass was pre-cut and gasketed at our workshop so on-site time was minimised."
+      result="The full 280 sqm partition scope was delivered on budget and snag-free, with zero downtime for the operating team."
       testimonial={{ quote: "Glasser handled the entire approvals process and installed our partitions in two weekends without our team losing a single working hour. The acoustic boardrooms perform beautifully.", author: "Operations Director, Al Qusais office" }}
       gallery={[
         { src: cabin.url, alt: "Frameless office glass partition with branded vinyl manifestation in Al Qusais" },

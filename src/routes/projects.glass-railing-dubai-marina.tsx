@@ -33,7 +33,7 @@ export const Route = createFileRoute("/projects/glass-railing-dubai-marina")({
       materials={["21.5mm (10+10) laminated tempered glass with SentryGlas interlayer", "Aluminium structural U-channel", "316 marine-grade stainless steel handrail"]}
       challenge="The balcony faces open sea exposure with high wind loads, and the building required engineered structural calculations for the cantilevered glass without a top rail visible."
       solution="We designed the railing using 21.5mm SentryGlas-interlayer laminated glass anchored in an aluminium U-channel grouted into the slab. Engineering calculations validated performance to building code with a discrete brushed stainless top rail for hand support."
-      result="The full 14 lm railing was installed in a single day with no visible fixings. Uninterrupted Marina skyline views with full safety compliance."
+      result="The full 14 lm railing was installed with no visible fixings. Uninterrupted Marina skyline views with full safety compliance."
       testimonial={{ quote: "Stunning glass railing — feels like the balcony has no edge. Engineering paperwork was perfect for building management.", author: "Owner, Marina apartment" }}
       gallery={[
         { src: villa.url, alt: "Frameless glass balustrade overlooking Dubai Marina" },

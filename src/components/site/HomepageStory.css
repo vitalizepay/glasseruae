@@ -230,7 +230,9 @@ html:has(.reference-home) {
   font-weight: 800;
 }
 .reference-home .flag {
-  background: linear-gradient(#00732f 0 33%, #fff 33% 66%, #000 66%);
+  background:
+    linear-gradient(90deg, #e00000 0 25%, #0000 25%),
+    linear-gradient(#00732f 0 33.34%, #fff 33.34% 66.67%, #000 66.67%);
   border-radius: 3px;
   flex: none;
   width: 26px;
@@ -238,15 +240,6 @@ html:has(.reference-home) {
   position: relative;
   overflow: hidden;
   box-shadow: 0 0 0 1px #0000001f;
-}
-.reference-home .flag:before {
-  content: "";
-  border: 9px solid #0000;
-  border-left: 10px solid #e00000;
-  border-right-width: 0;
-  position: absolute;
-  top: 0;
-  left: 0;
 }
 .reference-home .phone {
   white-space: nowrap;

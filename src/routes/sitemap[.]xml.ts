@@ -4,10 +4,10 @@ import type {} from "@tanstack/react-start";
 const BASE_URL = "https://www.glasseruae.com";
 
 const PATHS: { path: string; priority: string; lastmod?: string }[] = [
-  { path: "/", priority: "1.0" },
+  { path: "/", priority: "1.0", lastmod: "2026-12-27" },
   { path: "/about", priority: "0.8" },
   { path: "/services", priority: "0.9", lastmod: "2026-12-27" },
-  { path: "/glass-services", priority: "0.9" },
+  { path: "/glass-services", priority: "0.9", lastmod: "2026-12-27" },
   { path: "/areas-we-serve", priority: "0.8", lastmod: "2026-12-27" },
   { path: "/projects", priority: "0.8" },
   { path: "/blog", priority: "0.7" },
@@ -23,7 +23,7 @@ const PATHS: { path: string; priority: string; lastmod?: string }[] = [
 
   { path: "/glass-partition-dubai", priority: "0.95", lastmod: "2026-12-27" },
   { path: "/office-glass-partition-dubai", priority: "0.95", lastmod: "2026-12-27" },
-  { path: "/glass-solutions-interior-fit-out-dubai", priority: "0.95", lastmod: "2026-12-12" },
+  { path: "/glass-solutions-interior-fit-out-dubai", priority: "0.95", lastmod: "2026-12-27" },
   { path: "/aluminium-works-dubai", priority: "0.95", lastmod: "2026-12-27" },
   { path: "/aluminium-fabrication-dubai", priority: "0.9", lastmod: "2026-12-27" },
   { path: "/shower-glass-dubai", priority: "0.9", lastmod: "2026-12-27" },

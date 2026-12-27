@@ -299,7 +299,7 @@ function GlassServicesPage() {
                     180+ major projects in the last 5 years
                   </span>
                   <span className="px-5 py-2 rounded-full text-sm font-medium border" style={{ borderColor: NAVY, color: NAVY, background: "rgba(255,255,255,0.5)", backdropFilter: "blur(8px)" }}>
-                    Licensed UAE Contractor
+                    UAE Glass &amp; Aluminium Contractor
                   </span>
                 </div>
                 <div className="mt-10 flex gap-4">
@@ -517,7 +517,7 @@ function GlassServicesPage() {
               </a>
             </div>
             <div className="mt-8 flex flex-wrap gap-x-8 gap-y-2 justify-center text-sm" style={{ color: SUB }}>
-              <span>✓ Licensed UAE Contractor</span>
+              <span>✓ UAE Glass &amp; Aluminium Contractor</span>
               <span>✓ Free Quotation</span>
               <span>✓ All Emirates</span>
             </div>

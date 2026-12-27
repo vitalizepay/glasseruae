@@ -97,7 +97,7 @@ export function businessJsonLd(extra: Record<string, unknown> = {}) {
   };
 }
 
-export function serviceJsonLd(name: string, url: string, description: string) {
+export function serviceJsonLd(name: string, url: string, description: string, audience: string[] = []) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -106,6 +106,7 @@ export function serviceJsonLd(name: string, url: string, description: string) {
     description,
     provider: businessRef(),
     areaServed: { "@type": "Country", name: "United Arab Emirates" },
+    ...(audience.length ? { audience: audience.map((audienceType) => ({ "@type": "Audience", audienceType })) } : {}),
   };
 }
 

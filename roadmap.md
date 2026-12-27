@@ -99,5 +99,10 @@
 - [x] One business @id referenced from Service and BlogPosting; breadcrumbs, AboutPage, ContactPage added
 - [x] Custom mirrors page expanded; direct answers on ten service pages; FAQs on /services, /glass-services, /areas-we-serve
 - [x] Area paragraphs, project-to-location links, llms.txt Q&A, sitemap dates
-- [ ] Waits on owner: homepage FAQ answers shown on the page differ from the ones sent to search engines
+- [x] Homepage areas FAQ answer now identical on the page and in the data sent to search engines
 - [ ] Waits on publishing: Google Rich Results check on the live site
+
+## Final fixes and fit-out call-out (unpublished)
+- [x] Correct UAE flag, homepage areas FAQ aligned, "UAE Glass & Aluminium Contractor" label, durations removed from project page text (customer quotes untouched)
+- [x] Shared fit-out call-out on service, location and blog pages; fit-out page direct answer, question sections, audience in Service data; llms.txt and sitemap dates
+- [ ] Waits on owner: publish after review

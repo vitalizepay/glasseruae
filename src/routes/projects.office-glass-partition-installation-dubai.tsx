@@ -35,7 +35,7 @@ export const Route = createFileRoute("/projects/office-glass-partition-installat
         "Matte black aluminium framing system",
         "Frameless hinged glass door with hydraulic closer",
         "Acoustic perimeter sealing",
-        "Site survey, fabrication and install in 5 working days",
+        "Site survey, fabrication and installation",
       ]}
       materials={[
         "10mm clear tempered safety glass (DM-approved)",
@@ -44,7 +44,7 @@ export const Route = createFileRoute("/projects/office-glass-partition-installat
         "EPDM acoustic gaskets",
       ]}
       challenge="The client needed an executive cabin in a live working office, with minimal disruption and no visible silicone joints to maintain the premium black-frame design language."
-      solution="We pre-fabricated the full cabin at our Al Qusais workshop, delivered overnight and installed in a single working day using dry-jointed structural framing — eliminating wet silicone joints and curing time."
+      solution="We pre-fabricated the full cabin at our Al Qusais workshop, delivered it out of hours and installed it using dry-jointed structural framing — eliminating wet silicone joints and curing time."
       result="Delivered a fully functional private cabin with crisp sightlines, acoustic privacy and a sharp black-framed look that complements modern office interiors across Dubai."
       testimonial={{ quote: "Exactly the look we wanted — clean black frames, perfect glass alignment, installed without any disruption to our team.", author: "Operations Manager, Dubai office" }}
       gallery={[

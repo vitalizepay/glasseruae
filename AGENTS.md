@@ -17,3 +17,4 @@
 - Keep the supplied consent helper unchanged and coordinate optional event dispatch at the root; require explicit analytics acceptance and allowlisted event fields so private lead data never enters analytics.
 - Keep company permissions in protected user_roles and fetch/update leads through authenticated server functions and RLS; sign-in alone never grants company access.
 - Retire old public URLs with a server-handler 301 route file pointing at the closest current page; why: keeps visitors and search signals.
+- Render the fit-out call-out once from the shared Layout, with the page rule in a browser-safe module; why: every service, location and blog page gets it server-rendered without per-page edits, and the fit-out page and homepage stay excluded.

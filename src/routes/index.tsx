@@ -85,7 +85,7 @@ export const Route = createFileRoute("/")({
             {
               "@type": "Question",
               name: "Which areas in the UAE does Glasser serve?",
-              acceptedAnswer: { "@type": "Answer", text: "We deliver and install across all seven Emirates — Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain." },
+              acceptedAnswer: { "@type": "Answer", text: "We deliver and install across all seven Emirates — Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain — with most projects concentrated in Dubai and Abu Dhabi." },
             },
             {
               "@type": "Question",

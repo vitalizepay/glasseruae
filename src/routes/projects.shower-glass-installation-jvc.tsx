@@ -28,12 +28,12 @@ export const Route = createFileRoute("/projects/shower-glass-installation-jvc")(
       crumbs={[{ label: "Home", to: "/" }, { label: "Projects", to: "/projects" }, { label: "Shower Glass — JVC" }]}
       title="Shower Glass Installation — JVC"
       location="Jumeirah Village Circle, Dubai"
-      overview="Master and guest bathroom shower glass installation in a JVC villa. Two frameless walk-in enclosures with nano coating and a matching vanity mirror — installed in a single working day."
+      overview="Master and guest bathroom shower glass installation in a JVC villa. Two frameless walk-in enclosures with nano coating and a matching vanity mirror."
       scope={["Two frameless walk-in shower enclosures", "10mm tempered toughened glass", "Easy-clean nano coating", "Matte black hardware", "Vanity mirror with LED back-lighting"]}
       materials={["10mm tempered safety glass", "Matte black brass hardware", "Diamond Fusion nano coating", "Sanitary-grade neutral-cure silicone"]}
       challenge="The client wanted a luxury hotel-style frameless aesthetic with hardware that would not corrode in Dubai's hard water environment."
       solution="We specified PVD-coated matte black brass hardware (rather than powder-coated steel) for long-term finish stability and applied Diamond Fusion nano coating to all glass for hydrophobic mineral protection."
-      result="Both shower enclosures and the vanity mirror were installed, sealed and snagged in a single 6-hour visit. Client signed off the same day."
+      result="Both shower enclosures and the vanity mirror were installed, sealed and snagged, and the client signed off the work."
       testimonial={{ quote: "Spotless installation. The nano coating keeps the glass looking new — I just wipe it down once a week.", author: "Homeowner, JVC" }}
       gallery={[
         { src: bath.url, alt: "Luxury bathroom frameless shower glass installation in JVC villa" },

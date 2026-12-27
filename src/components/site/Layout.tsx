@@ -5,6 +5,7 @@ import { WhatsAppBot } from "./WhatsAppBot";
 import { SmoothScroll } from "./SmoothScroll";
 import { AutoReveal } from "./AutoReveal";
 import { ScrollProgress } from "./ScrollProgress";
+import { FitOutCallout } from "./FitOutCallout";
 
 export function Layout({ children, reference = false }: { children: ReactNode; reference?: boolean }) {
   if (reference) return <>{children}</>;
@@ -15,7 +16,7 @@ export function Layout({ children, reference = false }: { children: ReactNode; r
       <AutoReveal />
       <ScrollProgress />
       <Navbar />
-      <main className="flex-1">{children}</main>
+      <main className="flex-1">{children}<FitOutCallout /></main>
       <Footer />
       <WhatsAppBot />
     </div>
