@@ -37,6 +37,7 @@ export type Database = {
           traffic_medium: string | null
           traffic_source: string | null
         }
+        ComputedFields: never
         Insert: {
           campaign?: string | null
           company_name?: string | null
@@ -89,6 +90,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: string
@@ -106,7 +108,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      is_glasser_owner: { Args: never; Returns: boolean }
+      is_glasser_owner: { Args: Record<PropertyKey, never>; Returns: boolean }
     }
     Enums: {
       [_ in never]: never
