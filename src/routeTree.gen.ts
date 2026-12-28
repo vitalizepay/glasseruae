@@ -89,6 +89,7 @@ import { Route as ServicesAluminiumDoorsDubaiRouteImport } from './routes/servic
 import { Route as ServicesAluminiumWindowsDubaiRouteImport } from './routes/services.aluminium-windows-dubai'
 import { Route as ServicesCustomMirrorsDubaiRouteImport } from './routes/services.custom-mirrors-dubai'
 import { Route as ServicesFramelessGlassPartitionsDubaiRouteImport } from './routes/services.frameless-glass-partitions-dubai'
+import { Route as ServicesGlassDoorsRouteImport } from './routes/services.glass-doors'
 import { Route as ServicesGlassFacadesDubaiRouteImport } from './routes/services.glass-facades-dubai'
 import { Route as ServicesShowerEnclosuresDubaiRouteImport } from './routes/services.shower-enclosures-dubai'
 
@@ -532,6 +533,11 @@ const ServicesFramelessGlassPartitionsDubaiRoute =
     path: '/frameless-glass-partitions-dubai',
     getParentRoute: () => ServicesRoute,
   } as any)
+const ServicesGlassDoorsRoute = ServicesGlassDoorsRouteImport.update({
+  id: '/glass-doors',
+  path: '/glass-doors',
+  getParentRoute: () => ServicesRoute,
+} as any)
 const ServicesGlassFacadesDubaiRoute =
   ServicesGlassFacadesDubaiRouteImport.update({
     id: '/glass-facades-dubai',
@@ -622,6 +628,7 @@ export interface FileRoutesByFullPath {
   '/services/aluminium-windows-dubai': typeof ServicesAluminiumWindowsDubaiRoute
   '/services/custom-mirrors-dubai': typeof ServicesCustomMirrorsDubaiRoute
   '/services/frameless-glass-partitions-dubai': typeof ServicesFramelessGlassPartitionsDubaiRoute
+  '/services/glass-doors': typeof ServicesGlassDoorsRoute
   '/services/glass-facades-dubai': typeof ServicesGlassFacadesDubaiRoute
   '/services/shower-enclosures-dubai': typeof ServicesShowerEnclosuresDubaiRoute
   '/blog/': typeof BlogIndexRoute
@@ -702,6 +709,7 @@ export interface FileRoutesByTo {
   '/services/aluminium-windows-dubai': typeof ServicesAluminiumWindowsDubaiRoute
   '/services/custom-mirrors-dubai': typeof ServicesCustomMirrorsDubaiRoute
   '/services/frameless-glass-partitions-dubai': typeof ServicesFramelessGlassPartitionsDubaiRoute
+  '/services/glass-doors': typeof ServicesGlassDoorsRoute
   '/services/glass-facades-dubai': typeof ServicesGlassFacadesDubaiRoute
   '/services/shower-enclosures-dubai': typeof ServicesShowerEnclosuresDubaiRoute
   '/blog': typeof BlogIndexRoute
@@ -787,6 +795,7 @@ export interface FileRoutesById {
   '/services/aluminium-windows-dubai': typeof ServicesAluminiumWindowsDubaiRoute
   '/services/custom-mirrors-dubai': typeof ServicesCustomMirrorsDubaiRoute
   '/services/frameless-glass-partitions-dubai': typeof ServicesFramelessGlassPartitionsDubaiRoute
+  '/services/glass-doors': typeof ServicesGlassDoorsRoute
   '/services/glass-facades-dubai': typeof ServicesGlassFacadesDubaiRoute
   '/services/shower-enclosures-dubai': typeof ServicesShowerEnclosuresDubaiRoute
   '/blog/': typeof BlogIndexRoute
@@ -872,6 +881,7 @@ export interface FileRouteTypes {
     | '/services/aluminium-windows-dubai'
     | '/services/custom-mirrors-dubai'
     | '/services/frameless-glass-partitions-dubai'
+    | '/services/glass-doors'
     | '/services/glass-facades-dubai'
     | '/services/shower-enclosures-dubai'
     | '/blog/'
@@ -952,6 +962,7 @@ export interface FileRouteTypes {
     | '/services/aluminium-windows-dubai'
     | '/services/custom-mirrors-dubai'
     | '/services/frameless-glass-partitions-dubai'
+    | '/services/glass-doors'
     | '/services/glass-facades-dubai'
     | '/services/shower-enclosures-dubai'
     | '/blog'
@@ -1036,6 +1047,7 @@ export interface FileRouteTypes {
     | '/services/aluminium-windows-dubai'
     | '/services/custom-mirrors-dubai'
     | '/services/frameless-glass-partitions-dubai'
+    | '/services/glass-doors'
     | '/services/glass-facades-dubai'
     | '/services/shower-enclosures-dubai'
     | '/blog/'
@@ -1647,6 +1659,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesFramelessGlassPartitionsDubaiRouteImport
       parentRoute: typeof ServicesRoute
     }
+    '/services/glass-doors': {
+      id: '/services/glass-doors'
+      path: '/glass-doors'
+      fullPath: '/services/glass-doors'
+      preLoaderRoute: typeof ServicesGlassDoorsRouteImport
+      parentRoute: typeof ServicesRoute
+    }
     '/services/glass-facades-dubai': {
       id: '/services/glass-facades-dubai'
       path: '/glass-facades-dubai'
@@ -1788,6 +1807,7 @@ interface ServicesRouteChildren {
   ServicesAluminiumWindowsDubaiRoute: typeof ServicesAluminiumWindowsDubaiRoute
   ServicesCustomMirrorsDubaiRoute: typeof ServicesCustomMirrorsDubaiRoute
   ServicesFramelessGlassPartitionsDubaiRoute: typeof ServicesFramelessGlassPartitionsDubaiRoute
+  ServicesGlassDoorsRoute: typeof ServicesGlassDoorsRoute
   ServicesGlassFacadesDubaiRoute: typeof ServicesGlassFacadesDubaiRoute
   ServicesShowerEnclosuresDubaiRoute: typeof ServicesShowerEnclosuresDubaiRoute
   ServicesIndexRoute: typeof ServicesIndexRoute
@@ -1799,6 +1819,7 @@ const ServicesRouteChildren: ServicesRouteChildren = {
   ServicesCustomMirrorsDubaiRoute: ServicesCustomMirrorsDubaiRoute,
   ServicesFramelessGlassPartitionsDubaiRoute:
     ServicesFramelessGlassPartitionsDubaiRoute,
+  ServicesGlassDoorsRoute: ServicesGlassDoorsRoute,
   ServicesGlassFacadesDubaiRoute: ServicesGlassFacadesDubaiRoute,
   ServicesShowerEnclosuresDubaiRoute: ServicesShowerEnclosuresDubaiRoute,
   ServicesIndexRoute: ServicesIndexRoute,

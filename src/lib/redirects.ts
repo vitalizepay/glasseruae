@@ -3,6 +3,7 @@ export const RETIRED_PAGES = {
   "/services/frameless-glass-partitions-dubai": "/glass-partition-dubai",
   "/services/shower-enclosures-dubai": "/shower-glass-dubai",
   "/services/glass-facades-dubai": "/glass-facade-dubai",
+  "/services/glass-doors": "/glass-door-installation-dubai",
 } as const;
 
 export function permanentRedirect(request: Request, to: string): Response {

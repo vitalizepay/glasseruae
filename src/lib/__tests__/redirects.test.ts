@@ -7,6 +7,7 @@ describe("retired service pages", () => {
       "/services/frameless-glass-partitions-dubai": "/glass-partition-dubai",
       "/services/shower-enclosures-dubai": "/shower-glass-dubai",
       "/services/glass-facades-dubai": "/glass-facade-dubai",
+      "/services/glass-doors": "/glass-door-installation-dubai",
     });
     for (const [from, to] of Object.entries(RETIRED_PAGES)) {
       const res = permanentRedirect(new Request(`https://www.glasseruae.com${from}`), to);
