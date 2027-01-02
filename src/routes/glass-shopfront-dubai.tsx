@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { SERVICE_GALLERIES } from "@/content/page-galleries";
 
 const T = "Glass Shopfront Dubai | Retail & F&B Specialists | Glasser";
 const D = "Glass shopfront installation in Dubai for retail, F&B and showroom spaces. Frameless storefronts, sliding & pivot entries, branded vinyl & overnight install.";
@@ -64,6 +65,8 @@ export const Route = createFileRoute("/glass-shopfront-dubai")({
           "We service shopfront emergencies across Dubai — broken panels, failed floor springs, jammed sliders, vinyl replacements. Same-day boarding and next-day glass replacement is available for active retail tenants.",
         ] },
       ]}
+      gallery={SERVICE_GALLERIES["glass-shopfront-dubai"] ?? []}
+      galleryTitle="Commercial glass frontages"
       faqs={FAQS}
       areas={SERVICE_AREAS}
       relatedProjects={[...SEO_PROJECTS]}

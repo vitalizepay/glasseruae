@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { SERVICE_GALLERIES } from "@/content/page-galleries";
 
 const T = "Glass Facade Dubai | Curtain Walls & Structural Glazing";
 const D = "Architectural glass facades in Dubai — curtain walls, structural glazing, spider systems, ventilated facades. Engineered to UAE wind & thermal specs.";
@@ -68,6 +69,8 @@ export const Route = createFileRoute("/glass-facade-dubai")({
           "Beyond new build, we handle facade refurbishment scope: failed IGU replacement, gasket renewal, silicone re-application, broken pane replacement and full re-cladding programmes for aging towers in older Dubai districts.",
         ] },
       ]}
+      gallery={SERVICE_GALLERIES["glass-facade-dubai"] ?? []}
+      galleryTitle="Glass facade systems"
       faqs={FAQS}
       areas={SERVICE_AREAS}
       relatedProjects={[...SEO_PROJECTS]}

@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { SERVICE_GALLERIES } from "@/content/page-galleries";
 
 const T = "Aluminium Fabrication Dubai | Custom Workshop | Glasser UAE";
 const D = "Custom aluminium fabrication in Dubai — doors, windows, pergolas, louvres, cladding sub-frames and bespoke architectural work. In-house Al Qusais workshop.";
@@ -70,6 +71,8 @@ export const Route = createFileRoute("/aluminium-fabrication-dubai")({
           "Fabrication is priced by linear metre of finished profile or per assembled unit, depending on the scope. Turn-around depends on the scope, size and finish selection, and is confirmed in writing with your quotation. Express slots are sometimes available — ask for current capacity.",
         ] },
       ]}
+      gallery={SERVICE_GALLERIES["aluminium-fabrication-dubai"] ?? []}
+      galleryTitle="Aluminium fabrication work"
       faqs={FAQS}
       areas={SERVICE_AREAS}
       relatedProjects={[...SEO_PROJECTS]}

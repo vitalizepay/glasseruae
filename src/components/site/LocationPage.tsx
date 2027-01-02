@@ -1,4 +1,5 @@
 import { SeoLanding } from "@/components/site/SeoLanding";
+import { LOCATION_GALLERIES } from "@/content/page-galleries";
 import { SERVICE_AREAS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 
@@ -67,6 +68,8 @@ export function LocationPage(p: LocationProps) {
           "Confirm whether survey, drawings, supply, installation, removal, protection, cleaning and approvals are included. Ask for a written quotation stating assumptions and exclusions, and agree any warranty terms before appointment.",
         ] },
       ]}
+      gallery={LOCATION_GALLERIES[p.slug] ?? []}
+      galleryTitle="Glass and aluminium systems"
       faqs={FAQS}
       areas={SERVICE_AREAS}
       relatedProjects={p.projects}

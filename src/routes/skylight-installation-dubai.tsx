@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { SERVICE_GALLERIES } from "@/content/page-galleries";
 
 const T = "Skylight Installation Dubai | Glass Roof Lights | Glasser";
 const D = "Skylight installation in Dubai — fixed, vented and pyramid glass skylights for villas, atriums and commercial spaces. Laminated solar-control glazing.";
@@ -60,6 +61,8 @@ export const Route = createFileRoute("/skylight-installation-dubai")({
           "Skylights require careful upstand detailing — typically a 150–200mm concrete or steel upstand above the finished roof level with a continuous bituminous or liquid waterproofing membrane carried up the upstand and lapped under the skylight frame flashing. We coordinate this scope with the roofing contractor and inspect every junction before sign-off.",
         ] },
       ]}
+      gallery={SERVICE_GALLERIES["skylight-installation-dubai"] ?? []}
+      galleryTitle="Skylight and atrium glazing"
       faqs={FAQS}
       areas={SERVICE_AREAS}
       relatedProjects={[...SEO_PROJECTS]}

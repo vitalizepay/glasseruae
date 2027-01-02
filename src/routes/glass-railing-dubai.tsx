@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { SERVICE_GALLERIES } from "@/content/page-galleries";
 
 const T = "Glass Railing Dubai | Frameless Balustrades & Staircases";
 const D = "Frameless glass railings & balustrades in Dubai — balconies, staircases, pool surrounds, mezzanines. Structural laminated glass with U-channel or spigot fixing.";
@@ -63,6 +64,8 @@ export const Route = createFileRoute("/glass-railing-dubai")({
           "Handrails are available in 50mm round or 40x40mm square stainless steel, finished in polished, brushed satin or matte black powder coat. For pool surrounds and coastal villas we specify 316 marine-grade stainless to prevent corrosion. Glass options include clear, low-iron (ultra-clear), bronze tinted, grey tinted and frosted.",
         ] },
       ]}
+      gallery={SERVICE_GALLERIES["glass-railing-dubai"] ?? []}
+      galleryTitle="Glass railing systems"
       faqs={FAQS}
       areas={SERVICE_AREAS}
       relatedProjects={[...SEO_PROJECTS]}

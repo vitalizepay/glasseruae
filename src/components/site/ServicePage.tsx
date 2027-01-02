@@ -28,9 +28,11 @@ export interface ServicePageProps {
   guide?: { to: string; label: string };
   /** Longer guidance: question headings with paragraphs. */
   sections?: { heading: string; paragraphs: ReactNode[] }[];
+  gallery?: { src: string; alt: string; width: number; height: number }[];
+  galleryTitle?: string;
 }
 
-export function ServicePage({ h1, eyebrow, intro, featuresHeading, features, related, faqs, guide, sections }: ServicePageProps) {
+export function ServicePage({ h1, eyebrow, intro, featuresHeading, features, related, faqs, guide, sections, gallery, galleryTitle }: ServicePageProps) {
   return (
     <Layout>
       <section className="pt-32 pb-16 bg-surface">
@@ -76,6 +78,19 @@ export function ServicePage({ h1, eyebrow, intro, featuresHeading, features, rel
           )}
         </div>
       </section>
+
+      {gallery && gallery.length > 0 && (
+        <section data-content-gallery className="py-16 bg-surface">
+          <div className="container mx-auto px-6 max-w-6xl">
+            <h2 className="text-2xl md:text-3xl text-navy font-medium mb-8">{galleryTitle || "Service images"}</h2>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {gallery.map((g) => (
+                <img key={g.src} src={g.src} alt={g.alt} width={g.width} height={g.height} className="w-full aspect-[4/3] object-cover rounded-2xl border border-border" loading="lazy" />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {faqs && faqs.length > 0 && (
         <section className="py-20 bg-surface">

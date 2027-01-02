@@ -44,7 +44,8 @@ export interface SeoLandingProps {
   relatedProjects?: SeoRelated[];
   defaultService?: string;
   defaultLocation?: string;
-  gallery?: { src: string; alt: string }[];
+  gallery?: { src: string; alt: string; width?: number; height?: number }[];
+  galleryTitle?: string;
   primaryCtaLabel?: string;
   whatsAppUrl?: string;
   heroNote?: ReactNode;
@@ -124,10 +125,10 @@ export function SeoLanding(p: SeoLandingProps) {
       {p.gallery && p.gallery.length > 0 && (
         <section data-project-gallery className="py-16 bg-surface">
           <div className="container mx-auto px-6 max-w-6xl">
-            <h2 className="text-2xl md:text-3xl text-navy font-medium mb-8">Recent work</h2>
+            <h2 className="text-2xl md:text-3xl text-navy font-medium mb-8">{p.galleryTitle || "Recent work"}</h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {p.gallery.map((g) => (
-                <img key={g.src} src={g.src} alt={g.alt} className="w-full aspect-[4/3] object-cover rounded-2xl border border-border" loading="lazy" />
+                <img key={g.src} src={g.src} alt={g.alt} width={g.width} height={g.height} className="w-full aspect-[4/3] object-cover rounded-2xl border border-border" loading="lazy" />
               ))}
             </div>
           </div>

@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { SERVICE_GALLERIES } from "@/content/page-galleries";
 
 const T = "Shower Glass Dubai | Frameless Shower Enclosures | Glasser";
 const D = "Frameless shower glass installation in Dubai — walk-in enclosures, sliding doors, hinged screens and wet rooms. 10mm tempered glass, free survey.";
@@ -75,6 +76,8 @@ export const Route = createFileRoute("/shower-glass-dubai")({
           "Most residential shower glass jobs are completed in a single visit. Our installers protect floors and surrounding finishes, drill into wall tiles only where structurally necessary, and silicone-seal all junctions with neutral-cure sanitary-grade sealant. After 24 hours the enclosure can be used normally. We provide a written workmanship warranty plus the manufacturer's hardware warranty.",
         ] },
       ]}
+      gallery={SERVICE_GALLERIES["shower-glass-dubai"] ?? []}
+      galleryTitle="Shower glass systems"
       faqs={FAQS}
       areas={SERVICE_AREAS}
       relatedProjects={[...SEO_PROJECTS]}

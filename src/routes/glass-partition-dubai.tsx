@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { SERVICE_GALLERIES } from "@/content/page-galleries";
 
 const T = "Glass Partition Dubai | Frameless Offices | Glasser UAE";
 const D = "Glass partition installation in Dubai. Frameless, framed, acoustic & demountable systems for offices, clinics and retail. Free site survey across the UAE.";
@@ -82,6 +83,8 @@ export const Route = createFileRoute("/glass-partition-dubai")({
           "Our project managers handle building approvals, fit-out NOCs and post-installation snagging directly with your facilities team — so the partition project never becomes your problem to solve.",
         ] },
       ]}
+      gallery={SERVICE_GALLERIES["glass-partition-dubai"] ?? []}
+      galleryTitle="Glass partition systems"
       faqs={FAQS}
       areas={SERVICE_AREAS} showAreaLinks
       relatedProjects={[...SEO_PROJECTS]}

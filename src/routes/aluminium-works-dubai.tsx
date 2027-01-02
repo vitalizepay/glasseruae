@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { SERVICE_GALLERIES } from "@/content/page-galleries";
 
 const T = "Aluminium Works Dubai | Doors, Windows, Cladding | Glasser";
 const D = "Comprehensive aluminium works in Dubai — doors, windows, curtain walls, cladding and custom fabrication. Licensed contractor serving the UAE since 2019.";
@@ -71,6 +72,8 @@ export const Route = createFileRoute("/aluminium-works-dubai")({
           "Beyond doors, windows and facades, we handle bespoke aluminium scope: pergolas, louvres, balustrades, equipment screens, signage frames and architectural feature work. If it can be cut, machined and assembled from aluminium extrusion, we can fabricate it.",
         ] },
       ]}
+      gallery={SERVICE_GALLERIES["aluminium-works-dubai"] ?? []}
+      galleryTitle="Aluminium glazing and cladding"
       faqs={FAQS}
       areas={SERVICE_AREAS}
       relatedProjects={[...SEO_PROJECTS]}

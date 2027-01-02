@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SeoLanding } from "@/components/site/SeoLanding";
 import { SERVICE_AREAS, SEO_PROJECTS, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { SERVICE_GALLERIES } from "@/content/page-galleries";
 
 const T = "Glass Door Installation Dubai | Frameless & Pivot Doors";
 const D = "Frameless glass door installation in Dubai — single, double, pivot, sliding & automatic. Office, retail, villa & hotel applications. Free survey UAE-wide.";
@@ -63,6 +64,8 @@ export const Route = createFileRoute("/glass-door-installation-dubai")({
           "Door handles, push plates, pull bars, locks and patch fittings are available in polished chrome, brushed nickel, matte black, brushed gold and antique bronze. We supply Dorma, Geze, Hafele, FSB and custom-machined hardware on premium projects.",
         ] },
       ]}
+      gallery={SERVICE_GALLERIES["glass-door-installation-dubai"] ?? []}
+      galleryTitle="Glass door systems"
       faqs={FAQS}
       areas={SERVICE_AREAS}
       relatedProjects={[...SEO_PROJECTS]}

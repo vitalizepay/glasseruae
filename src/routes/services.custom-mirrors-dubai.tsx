@@ -3,6 +3,7 @@ import { ServicePage } from "@/components/site/ServicePage";
 import { relatedFor } from "@/lib/services";
 import { serviceJsonLd } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
+import { SERVICE_GALLERIES } from "@/content/page-galleries";
 
 const SLUG = "custom-mirrors-dubai";
 const T = "Custom Mirrors Dubai | Bespoke Mirror Installation | Glasser";
@@ -63,6 +64,8 @@ export const Route = createFileRoute("/services/custom-mirrors-dubai")({
           <>Interior designers and fit-out companies with several mirrors in one project can send drawings or a BOQ through our <Link to="/glass-solutions-interior-fit-out-dubai" className="text-navy underline underline-offset-4">glass solutions for interior fit-out</Link> page.</>,
         ] },
       ]}
+      gallery={SERVICE_GALLERIES[SLUG] ?? []}
+      galleryTitle="Custom mirror installations"
       related={relatedFor(SLUG)}
       guide={{ to: "/blog/mirror-suppliers-dubai", label: "Mirror Suppliers in Dubai — Complete Buyer's Guide" }}
       faqs={[
