@@ -13,6 +13,7 @@ import { SEO_LOCATIONS } from "@/lib/seo";
 export interface SeoSection {
   heading: string;
   paragraphs: string[];
+  links?: SeoRelated[];
 }
 
 export interface SeoFAQ {
@@ -91,6 +92,13 @@ export function SeoLanding(p: SeoLandingProps) {
               {s.paragraphs.map((para, j) => (
                 <p key={j} className="text-muted-foreground font-light leading-relaxed mb-4">{para}</p>
               ))}
+              {s.links && s.links.length > 0 && (
+                <div className="flex flex-wrap gap-x-5 gap-y-2 pt-1">
+                  {s.links.map((link) => (
+                    <Link key={link.to} to={link.to} className="text-sm text-navy underline underline-offset-4 hover:text-orange">{link.label}</Link>
+                  ))}
+                </div>
+              )}
             </article>
           ))}
         </div>
